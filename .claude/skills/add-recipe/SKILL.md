@@ -109,6 +109,49 @@ Key obligations (full spec in `CLAUDE.md`):
   (`": "`) in double quotes, or rephrase — otherwise YAML mis-parses it as a map.
 - Leave `hero:` out for now (the photo step adds it).
 
+### 2.5 Converting pasted recipe notes (do this automatically — never ask)
+
+Pasted recipes (Stephen's notes, ChatGPT write-ups, blog copy) usually arrive as a long
+Markdown document: a shopping list, H3 ingredient groups, a timeline table, numbered
+method sections with **bold**, inline "> Chef tip" callouts, a wine note. Convert it
+into the house shape **without being told to**. Same dish, same quantities; only the
+packaging changes:
+
+- **Title / slug:** keep the dish, tidy the title to house style (hyphenate "Sous-Vide",
+  use "&", name the side if it's part of the plate). Slug = short kebab of the title.
+- **Shopping list → drop it.** The site generates the list from `ingredients`. But
+  *read* it first: it often holds facts the ingredient lines leave out (sizes like
+  "about 8 oz each", "unsalted", "dry, not sweet", "low-sodium", the exact variety).
+  Fold those into the ingredient lines. "Already on hand" items still get ingredient lines.
+- **Ingredients:** keep the source's groups as `section:`s (main + side + sauce +
+  dressing all live in ONE recipe as sections). Make every line concrete and parseable:
+  a quantity, a unit, the name (`2 boneless skinless chicken breasts (about 8 oz each)`,
+  not `2 chicken breasts`; no comma inside the name — `boneless, skinless` splits the
+  line and the nutrition match fails). Add any ingredient the **method uses but the
+  list forgot** (e.g. "add 1 tbsp butter and the mushrooms" → a `1 tbsp unsalted butter,
+  for the mushrooms` line; a "splash of vinegar" for pickling onions). When the same
+  ingredient appears twice for different jobs, give each line a distinct `, for the …`
+  suffix so planSwaps can target one. Use `garden thyme` etc. for garden produce.
+  Put "optional" in the step ("…, if using"), not as `(optional)` on a measured line.
+- **Timeline table → a "Game plan" extra** (one line of clock times), never a step.
+- **Method → `steps` sections** of short imperative sentences (2–6 per section, ~10–16
+  total): no bold, no T-minus timers, no sub-bullets, no "Chef tip" blocks. Pro terms
+  stay in the text (monter au beurre, deglaze, fond).
+- **Inline chef tips / callouts → `tips`** (2–4 total; trim to one sentence each; add
+  your own if there are fewer than 2). Temperature alternatives, troubleshooting
+  ("if the sauce breaks…"), and buying advice ("dry Marsala, not cooking Marsala") go here.
+- **Wine / drink note → a "Pairs with" extra.** Weeknight shortcuts, make-ahead and
+  garden notes → their own extras. Add a "Gluten-free" extra if flour/soy/bread appears.
+- **Prose intro → `pitch`** (rewrite in house voice, one *italic* money line) plus a 1–3
+  sentence headnote below the frontmatter.
+- **Times:** `total` = the source's stated total (brines, baths, rests included); `prep`
+  = hands-on; `cook` = heat time.
+- **Photo hint:** if the protein is sliced/fanned or the method uses bags/planks/skewers,
+  write a `photo:` line.
+- After building, **check the copied shopping list** for the new recipe (spirits and
+  cooking wines by the bottle, no bare "tbsp X"); a new kind of good gets a `PURCHASE` /
+  `BOTTLE_RE` / `AISLE_RULES` row plus a test line in `test/lib.test.mjs`.
+
 ## 3. Build & validate
 
 ```bash
@@ -118,7 +161,10 @@ npm run build
 This runs `npm run validate` and `npm test`, then regenerates `docs/recipes.json` — the
 build won't complete if validation or any test fails. If it reports errors (e.g. an
 ingredient that became a YAML map because of an unquoted colon), fix the named fields and
-rebuild until clean. If your change touches site logic (not just recipe data), add or
+rebuild until clean. **Gotcha:** the `prebuild` tests read the *previous*
+`docs/recipes.json`, so after fixing a new recipe's data a data test can keep failing on
+the stale JSON — run `node scripts/build.mjs` once to regenerate it, then `npm run build`
+for the real test-gated build. If your change touches site logic (not just recipe data), add or
 update tests in `test/` per `CLAUDE.md` before committing.
 
 ## 3.5 Nutrition — teach the database any new ingredients

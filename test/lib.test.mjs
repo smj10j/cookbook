@@ -1173,6 +1173,8 @@ test('purchasable units: spirits, liqueurs and mixers are bought by the bottle',
   assert.deepEqual(buildShoppingList([{ qty: 0.75, rest: 'oz Kahlúa' }]).lines, ['1 bottle kahlua'], 'accents fold, the name survives');
   assert.deepEqual(buildShoppingList([{ qty: 1, rest: 'oz club soda' }]).lines, ['1 bottle club soda']);
   assert.deepEqual(buildShoppingList([{ qty: 1, rest: 'tbsp rice wine vinegar' }]).lines, ['rice wine vinegar'], 'vinegar is not a bottle of wine');
+  assert.deepEqual(buildShoppingList([{ qty: 0.75, rest: 'cup dry Marsala' }]).lines, ['1 bottle dry marsala'], 'fortified cooking wines are bottles too');
+  assert.equal(aisleFor('dry Marsala'), 'Bar');
 });
 
 test('purchasable units: pantry products named after produce are not the produce', () => {
