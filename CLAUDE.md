@@ -580,6 +580,13 @@ instead of build-time frontmatter:
 Both handle a URL, pasted text, or a from-scratch idea — normalizing to this format,
 naming it well, adding tips, then building. See `README.md` for the human-facing version.
 
+**Pasted recipes are always converted, never transcribed.** A pasted write-up (shopping
+list, timeline table, bold method, inline "Chef tip" callouts, wine note) gets reshaped
+into the house format automatically — shopping list folded into the ingredient lines then
+dropped, timeline → a "Game plan" extra, callouts → `tips`, wine → "Pairs with", method →
+short sectioned steps — without Stephen having to ask. The add-recipe skill's *Converting
+pasted recipe notes* section is the checklist (the add-drink skill follows it too).
+
 **Two pre-flight checks both skills run before writing (don't skip):**
 
 1. **Duplicate / near-duplicate.** Scan `recipes/` and `drinks/` for an existing item that's

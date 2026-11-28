@@ -3303,7 +3303,11 @@
     "aliases": [
       "parmesan cheese",
       "grated parmesan",
-      "shaved parmesan"
+      "shaved parmesan",
+      "parmigiano-reggiano",
+      "parmigiano",
+      "shaved parmigiano-reggiano",
+      "shaved parmigiano"
     ]
   },
   "parsley": {
@@ -5246,6 +5250,50 @@
       "chile crisp",
       "spicy chili crisp",
       "chili oil"
+    ]
+  },
+  "apple": {
+    "unit": "apple",
+    "g": 182,
+    "n": {
+      "kcal": 95,
+      "protein": 0.47,
+      "carb": 25.1,
+      "fat": 0.31,
+      "satfat": 0.05,
+      "fiber": 4.4,
+      "sugar": 18.9,
+      "sodium": 2
+    },
+    "density": 0.5,
+    "aliases": [
+      "apples",
+      "crisp apple",
+      "honeycrisp apple",
+      "pink lady apple",
+      "granny smith apple",
+      "fuji apple",
+      "gala apple"
+    ]
+  },
+  "dry marsala": {
+    "unit": "cup",
+    "g": 245,
+    "density": 1.03,
+    "n": {
+      "kcal": 372,
+      "protein": 0.5,
+      "carb": 28.6,
+      "fat": 0,
+      "satfat": 0,
+      "fiber": 0,
+      "sugar": 3.4,
+      "sodium": 22
+    },
+    "aliases": [
+      "marsala",
+      "marsala wine",
+      "dry marsala wine"
     ]
   }
 }
