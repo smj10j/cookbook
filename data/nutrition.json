@@ -1094,6 +1094,25 @@
     ],
     "each": 95
   },
+  "bone-in chicken thigh": {
+    "unit": "thigh",
+    "g": 145,
+    "n": {
+      "kcal": 139,
+      "protein": 22.6,
+      "carb": 0,
+      "fat": 4.7,
+      "satfat": 1.2,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 109
+    },
+    "aliases": [
+      "bone-in skinless chicken thighs",
+      "skinless bone-in chicken thighs",
+      "bone-in skinless chicken thigh"
+    ]
+  },
   "chickpeas": {
     "unit": "cup",
     "g": 164,
@@ -5294,6 +5313,27 @@
       "marsala",
       "marsala wine",
       "dry marsala wine"
+    ]
+  },
+  "egg noodles": {
+    "unit": "oz",
+    "g": 28,
+    "density": 0.16,
+    "n": {
+      "kcal": 109,
+      "protein": 4,
+      "carb": 20.2,
+      "fat": 1.25,
+      "satfat": 0.26,
+      "fiber": 0.9,
+      "sugar": 0.5,
+      "sodium": 6
+    },
+    "aliases": [
+      "wide egg noodles",
+      "dried egg noodles",
+      "extra-wide egg noodles",
+      "egg noodle"
     ]
   }
 }
