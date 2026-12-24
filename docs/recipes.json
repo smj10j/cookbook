@@ -5433,16 +5433,23 @@
       ],
       "steps": [
         {
+          "section": "Marinate (optional)",
+          "items": [
+            "Stir the soy, vinegar, garlic, bay, peppercorns, and brown sugar together in a large bowl. This is both the marinade and the braising liquid.",
+            "To marinate, turn the thighs in the bowl and refrigerate for 30 minutes, then lift them out and save every drop of the liquid. To skip it, set the bowl aside and go straight to browning."
+          ]
+        },
+        {
           "section": "Brown",
           "items": [
-            "Pat the thighs very dry. Heat the oil in the Instant Pot on Sauté (High) and brown them skin-side down in two batches, 4–5 minutes each, until deep golden. Lift out and pour off all but a thin film of fat.",
-            "Press Cancel. Pour in the vinegar and water and scrape up every browned bit from the bottom."
+            "Pat the thighs very dry, especially if they were marinated. Heat the oil in the Instant Pot on Sauté (High) and brown them skin-side down in two batches, 4–5 minutes each, until deep golden. Lift out and pour off all but a thin film of fat.",
+            "Press Cancel. Pour in the water and the soy-vinegar mixture and scrape the bottom completely clean — stuck browned bits are what trigger the Burn warning."
           ]
         },
         {
           "section": "Pressure cook",
           "items": [
-            "Stir in the soy, garlic, bay, peppercorns, and brown sugar. Nestle the chicken back in, skin-side up.",
+            "Nestle the chicken back into the liquid, skin-side up.",
             "Lock the lid, set the valve to Sealing, and pressure cook on High for 10 minutes. Let the pressure release naturally for 10 minutes, then vent the rest."
           ]
         },
@@ -5455,8 +5462,8 @@
         }
       ],
       "tips": [
+        "Marinate or don't — 30 minutes seasons the chicken a little deeper, but the pressure cooker drives in plenty of flavor without it. Marinated thighs brown faster because of the sugar, so watch them. The extra 30 minutes isn't counted in the total time.",
         "Don't skip the reduction. A sealed pot traps the vinegar's sharpness and all the chicken's juices, so the open boil at the end is what mellows and thickens the sauce.",
-        "Scrape the bottom completely clean before the lid goes on — stuck browned bits are what trigger the Burn warning.",
         "For crispy skin, broil the cooked thighs skin-side up on a sheet pan for 3–4 minutes while the sauce reduces.",
         "It genuinely improves overnight as the garlic and soy deepen — a great make-ahead, and the chilled fat lifts right off."
       ],
