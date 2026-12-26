@@ -82,6 +82,24 @@
       "whole wheat flour"
     ]
   },
+  "allspice": {
+    "unit": "tsp",
+    "g": 1.9,
+    "n": {
+      "kcal": 5,
+      "protein": 0.12,
+      "carb": 1.37,
+      "fat": 0.17,
+      "satfat": 0.05,
+      "fiber": 0.41,
+      "sugar": 0,
+      "sodium": 1
+    },
+    "aliases": [
+      "ground allspice",
+      "allspice berries"
+    ]
+  },
   "allulose": {
     "unit": "tsp",
     "g": 4,
@@ -397,6 +415,26 @@
       "beef short rib"
     ]
   },
+  "lean ground beef": {
+    "unit": "oz",
+    "g": 28,
+    "n": {
+      "kcal": 43,
+      "protein": 5.9,
+      "carb": 0,
+      "fat": 2,
+      "satfat": 0.82,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 19
+    },
+    "aliases": [
+      "93% lean ground beef",
+      "ground beef (93% lean)",
+      "extra-lean ground beef",
+      "lean beef"
+    ]
+  },
   "beef broth": {
     "unit": "cup",
     "g": 240,
@@ -667,13 +705,26 @@
       "sodium": 27
     },
     "aliases": [
-      "unsalted butter",
       "cold butter",
       "softened butter",
       "melted butter",
       "garlic-herb butter",
       "garlic herb butter"
     ]
+  },
+  "unsalted butter": {
+    "unit": "tsp",
+    "g": 4.7,
+    "n": {
+      "kcal": 34,
+      "protein": 0.04,
+      "carb": 0,
+      "fat": 3.8,
+      "satfat": 2.4,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0.5
+    }
   },
   "butter lettuce": {
     "unit": "head",
@@ -759,6 +810,28 @@
       "diced tomatoes"
     ]
   },
+  "no-salt-added canned tomatoes": {
+    "unit": "can",
+    "g": 411,
+    "density": 1,
+    "n": {
+      "kcal": 82,
+      "protein": 4.1,
+      "carb": 18.5,
+      "fat": 0.4,
+      "satfat": 0,
+      "fiber": 4.5,
+      "sugar": 11,
+      "sodium": 100
+    },
+    "aliases": [
+      "no-salt-added crushed tomatoes",
+      "no-salt-added diced tomatoes",
+      "no-salt-added whole tomatoes",
+      "no salt added crushed tomatoes",
+      "no salt added diced tomatoes"
+    ]
+  },
   "capers": {
     "unit": "tbsp",
     "g": 9,
@@ -835,7 +908,7 @@
       "fat": 0.3,
       "satfat": 0.07,
       "fiber": 2.1,
-      "sugar": 2.0,
+      "sugar": 2,
       "sodium": 32
     },
     "aliases": [
@@ -1020,6 +1093,25 @@
       "skinless chicken thighs"
     ],
     "each": 95
+  },
+  "bone-in chicken thigh": {
+    "unit": "thigh",
+    "g": 145,
+    "n": {
+      "kcal": 139,
+      "protein": 22.6,
+      "carb": 0,
+      "fat": 4.7,
+      "satfat": 1.2,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 109
+    },
+    "aliases": [
+      "bone-in skinless chicken thighs",
+      "skinless bone-in chicken thighs",
+      "bone-in skinless chicken thigh"
+    ]
   },
   "chickpeas": {
     "unit": "cup",
@@ -1651,7 +1743,7 @@
     "n": {
       "kcal": 19,
       "protein": 0.27,
-      "carb": 5.0,
+      "carb": 5,
       "fat": 0.04,
       "satfat": 0,
       "fiber": 0.6,
@@ -2358,6 +2450,25 @@
       "sugar": 5,
       "sodium": 258
     }
+  },
+  "harissa powder": {
+    "unit": "tsp",
+    "g": 2.5,
+    "n": {
+      "kcal": 8,
+      "protein": 0.3,
+      "carb": 1.3,
+      "fat": 0.4,
+      "satfat": 0.05,
+      "fiber": 0.7,
+      "sugar": 0.2,
+      "sodium": 15
+    },
+    "aliases": [
+      "harissa",
+      "harissa seasoning",
+      "harissa spice"
+    ]
   },
   "honey": {
     "unit": "tsp",
@@ -3257,7 +3368,11 @@
     "aliases": [
       "parmesan cheese",
       "grated parmesan",
-      "shaved parmesan"
+      "shaved parmesan",
+      "parmigiano-reggiano",
+      "parmigiano",
+      "shaved parmigiano-reggiano",
+      "shaved parmigiano"
     ]
   },
   "parsley": {
@@ -3362,6 +3477,27 @@
       "hulled pumpkin seeds"
     ]
   },
+  "pickled jalapeños": {
+    "unit": "tbsp",
+    "g": 11,
+    "n": {
+      "kcal": 3,
+      "protein": 0.1,
+      "carb": 0.62,
+      "fat": 0.1,
+      "satfat": 0,
+      "fiber": 0.29,
+      "sugar": 0.35,
+      "sodium": 184
+    },
+    "aliases": [
+      "pickled jalapeño",
+      "pickled jalapeño slices",
+      "pickled jalapeños, sliced",
+      "sliced pickled jalapeños",
+      "jarred jalapeños"
+    ]
+  },
   "pine nuts": {
     "unit": "cup",
     "g": 135,
@@ -3442,8 +3578,8 @@
       "carb": 5.6,
       "fat": 0.2,
       "satfat": 0.03,
-      "fiber": 2.0,
-      "sugar": 3.0,
+      "fiber": 2,
+      "sugar": 3,
       "sodium": 4
     },
     "aliases": [
@@ -3692,6 +3828,23 @@
       "sugar": 0.1,
       "sodium": 1
     }
+  },
+  "sherry vinegar": {
+    "unit": "tbsp",
+    "g": 15,
+    "n": {
+      "kcal": 3,
+      "protein": 0,
+      "carb": 0.1,
+      "fat": 0,
+      "satfat": 0,
+      "fiber": 0,
+      "sugar": 0.1,
+      "sodium": 1
+    },
+    "aliases": [
+      "vinagre de jerez"
+    ]
   },
   "rice vinegar": {
     "unit": "tbsp",
@@ -4142,7 +4295,11 @@
       "fiber": 0.1,
       "sugar": 0.1,
       "sodium": 879
-    }
+    },
+    "aliases": [
+      "tamari",
+      "gluten-free tamari"
+    ]
   },
   "spaghetti": {
     "unit": "oz",
@@ -4877,6 +5034,352 @@
       "artisan bread",
       "crusty sourdough or ciabatta",
       "day-old sourdough or ciabatta"
+    ]
+  },
+  "cashews": {
+    "unit": "cup",
+    "g": 137,
+    "density": 0.5,
+    "n": {
+      "kcal": 786,
+      "protein": 21,
+      "carb": 45,
+      "fat": 63.6,
+      "satfat": 12.6,
+      "fiber": 4.1,
+      "sugar": 6.9,
+      "sodium": 22
+    },
+    "aliases": [
+      "cashew",
+      "roasted cashews",
+      "cashew nuts"
+    ]
+  },
+  "lavash": {
+    "unit": "lavash",
+    "g": 90,
+    "each": 90,
+    "n": {
+      "kcal": 240,
+      "protein": 8,
+      "carb": 48,
+      "fat": 1.5,
+      "satfat": 0.3,
+      "fiber": 2,
+      "sugar": 1.5,
+      "sodium": 460
+    },
+    "aliases": [
+      "lavash flatbread",
+      "lavash flatbreads",
+      "lavash bread"
+    ]
+  },
+  "ketchup": {
+    "unit": "tbsp",
+    "g": 17,
+    "n": {
+      "kcal": 17,
+      "protein": 0.2,
+      "carb": 4.5,
+      "fat": 0,
+      "satfat": 0,
+      "fiber": 0.1,
+      "sugar": 3.7,
+      "sodium": 154
+    }
+  },
+  "gochugaru": {
+    "unit": "tsp",
+    "g": 2,
+    "n": {
+      "kcal": 6,
+      "protein": 0.3,
+      "carb": 1.1,
+      "fat": 0.3,
+      "satfat": 0.05,
+      "fiber": 0.7,
+      "sugar": 0.2,
+      "sodium": 5
+    },
+    "aliases": [
+      "korean chile flakes",
+      "kimchi chile flakes",
+      "gochugaru (korean chile flakes)"
+    ]
+  },
+  "udon noodles": {
+    "unit": "oz",
+    "g": 28,
+    "n": {
+      "kcal": 36,
+      "protein": 1.1,
+      "carb": 7.8,
+      "fat": 0.1,
+      "satfat": 0,
+      "fiber": 0.4,
+      "sugar": 0.1,
+      "sodium": 90
+    },
+    "aliases": [
+      "udon",
+      "cooked udon",
+      "cooked udon noodles",
+      "fresh udon"
+    ]
+  },
+  "chickpea flour": {
+    "unit": "tbsp",
+    "g": 7.5,
+    "n": {
+      "kcal": 29,
+      "protein": 1.6,
+      "carb": 4.4,
+      "fat": 0.5,
+      "satfat": 0.05,
+      "fiber": 0.8,
+      "sugar": 0.8,
+      "sodium": 5
+    },
+    "aliases": [
+      "besan",
+      "gram flour",
+      "garbanzo flour"
+    ]
+  },
+  "nectarine": {
+    "unit": "nectarine",
+    "g": 140,
+    "density": 0.6,
+    "each": 140,
+    "n": {
+      "kcal": 63,
+      "protein": 1.5,
+      "carb": 15.1,
+      "fat": 0.5,
+      "satfat": 0.04,
+      "fiber": 2.4,
+      "sugar": 11.2,
+      "sodium": 0
+    },
+    "aliases": [
+      "nectarines",
+      "peach",
+      "peaches",
+      "plum",
+      "plums",
+      "pluot",
+      "pluots",
+      "stone fruit"
+    ]
+  },
+  "spinach": {
+    "unit": "cup",
+    "g": 30,
+    "density": 0.25,
+    "n": {
+      "kcal": 7,
+      "protein": 0.9,
+      "carb": 1.1,
+      "fat": 0.1,
+      "satfat": 0.02,
+      "fiber": 0.7,
+      "sugar": 0.1,
+      "sodium": 24
+    },
+    "aliases": [
+      "baby spinach",
+      "fresh spinach"
+    ]
+  },
+  "cornmeal": {
+    "unit": "cup",
+    "g": 157,
+    "n": {
+      "kcal": 581,
+      "protein": 11.1,
+      "carb": 124.8,
+      "fat": 2.8,
+      "satfat": 0.4,
+      "fiber": 6.1,
+      "sugar": 1,
+      "sodium": 11
+    },
+    "aliases": [
+      "yellow cornmeal",
+      "fine yellow cornmeal",
+      "fine cornmeal"
+    ]
+  },
+  "yeast": {
+    "unit": "tsp",
+    "g": 3.1,
+    "n": {
+      "kcal": 10,
+      "protein": 1.25,
+      "carb": 1.28,
+      "fat": 0.24,
+      "satfat": 0.03,
+      "fiber": 0.83,
+      "sugar": 0,
+      "sodium": 2
+    },
+    "aliases": [
+      "instant yeast",
+      "active dry yeast",
+      "dry yeast"
+    ]
+  },
+  "giardiniera": {
+    "unit": "tbsp",
+    "g": 14,
+    "density": 0.93,
+    "n": {
+      "kcal": 60,
+      "protein": 0.1,
+      "carb": 1,
+      "fat": 6,
+      "satfat": 1,
+      "fiber": 0.3,
+      "sugar": 0.3,
+      "sodium": 120
+    },
+    "aliases": [
+      "hot giardiniera",
+      "mild giardiniera"
+    ]
+  },
+  "rice noodles": {
+    "unit": "oz",
+    "g": 28,
+    "n": {
+      "kcal": 103,
+      "protein": 1.7,
+      "carb": 22.7,
+      "fat": 0.16,
+      "satfat": 0.04,
+      "fiber": 0.45,
+      "sugar": 0.03,
+      "sodium": 52
+    },
+    "aliases": [
+      "wide rice noodles",
+      "dry rice noodles",
+      "rice stick noodles",
+      "rice sticks",
+      "pad thai noodles",
+      "rice noodle",
+      "rice vermicelli",
+      "dry rice vermicelli"
+    ]
+  },
+  "peanuts": {
+    "unit": "tbsp",
+    "g": 9,
+    "density": 0.61,
+    "n": {
+      "kcal": 53,
+      "protein": 2.2,
+      "carb": 1.9,
+      "fat": 4.5,
+      "satfat": 0.62,
+      "fiber": 0.76,
+      "sugar": 0.44,
+      "sodium": 37
+    },
+    "aliases": [
+      "roasted peanuts",
+      "dry-roasted peanuts",
+      "salted peanuts",
+      "peanut",
+      "chopped peanuts"
+    ]
+  },
+  "chili crisp": {
+    "unit": "tsp",
+    "g": 5,
+    "density": 1,
+    "n": {
+      "kcal": 35,
+      "protein": 0.33,
+      "carb": 0.5,
+      "fat": 3.5,
+      "satfat": 0.33,
+      "fiber": 0.33,
+      "sugar": 0.17,
+      "sodium": 47
+    },
+    "aliases": [
+      "chili crunch",
+      "chile crisp",
+      "spicy chili crisp",
+      "chili oil"
+    ]
+  },
+  "apple": {
+    "unit": "apple",
+    "g": 182,
+    "n": {
+      "kcal": 95,
+      "protein": 0.47,
+      "carb": 25.1,
+      "fat": 0.31,
+      "satfat": 0.05,
+      "fiber": 4.4,
+      "sugar": 18.9,
+      "sodium": 2
+    },
+    "density": 0.5,
+    "aliases": [
+      "apples",
+      "crisp apple",
+      "honeycrisp apple",
+      "pink lady apple",
+      "granny smith apple",
+      "fuji apple",
+      "gala apple"
+    ]
+  },
+  "dry marsala": {
+    "unit": "cup",
+    "g": 245,
+    "density": 1.03,
+    "n": {
+      "kcal": 372,
+      "protein": 0.5,
+      "carb": 28.6,
+      "fat": 0,
+      "satfat": 0,
+      "fiber": 0,
+      "sugar": 3.4,
+      "sodium": 22
+    },
+    "aliases": [
+      "marsala",
+      "marsala wine",
+      "dry marsala wine"
+    ]
+  },
+  "egg noodles": {
+    "unit": "oz",
+    "g": 28,
+    "density": 0.16,
+    "n": {
+      "kcal": 109,
+      "protein": 4,
+      "carb": 20.2,
+      "fat": 1.25,
+      "satfat": 0.26,
+      "fiber": 0.9,
+      "sugar": 0.5,
+      "sodium": 6
+    },
+    "aliases": [
+      "wide egg noodles",
+      "dried egg noodles",
+      "extra-wide egg noodles",
+      "egg noodle"
     ]
   }
 }

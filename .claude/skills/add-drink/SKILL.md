@@ -46,6 +46,11 @@ Before writing anything, read:
 
 ## 3. Normalize to the house drink format
 
+> **Pasted write-ups are converted automatically, never transcribed.** Apply the
+> add-recipe skill's *2.5 Converting pasted recipe notes* checklist (shopping list folded
+> into the ingredient lines then dropped, callouts → `tips`, pairing notes → extras,
+> short plain steps, a check of the copied shopping list) without being asked.
+
 Create `drinks/<slug>.md` with frontmatter exactly like the golden daiquiri:
 
 - **Name it well** — the real cocktail name, appetizing, not a chat title.

@@ -80,6 +80,13 @@ for (const id of planIds) {
   if (!pass) allPass = false;
   const p = EATING_PLANS.find((x) => x.id === id);
   console.log(`   ${pass ? 'PASS' : 'FAIL'}  ${p.icon} ${id.padEnd(14)} ${was} -> ${now}${vn.unmatched.length ? '   UNMATCHED: ' + vn.unmatched.join(', ') : ''}`);
+  if (!pass) {
+    // Show what the variant still blows, so the next candidate knows what to fix.
+    const vp = vn.perServing;
+    const ve = vev.find((e) => e.plan.id === id);
+    const still = (ve?.limits || []).filter((l) => l.tier === 'avoid').map((l) => `${l.key} ${Math.round(l.value * 10) / 10}/>${l.ok}`);
+    console.log(`           variant: ${Math.round(vp.kcal)} kcal · ${vp.protein.toFixed(0)}g pro · ${vp.carb.toFixed(0)}g carb · sat ${vp.satfat.toFixed(1)}g · sugar ${vp.sugar.toFixed(1)}g · sodium ${Math.round(vp.sodium)}mg${still.length ? '   still: ' + still.join(', ') : ''}`);
+  }
 }
 console.log(allPass ? '\n  ✓ all declared plans lift — safe to author\n' : '\n  ✗ some plans do NOT lift — this would FAIL npm test\n');
 process.exit(allPass ? 0 : 1);

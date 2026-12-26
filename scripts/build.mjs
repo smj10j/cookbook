@@ -7,10 +7,12 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { readAllRecipes } from './lib/parse.mjs';
 import {
-  validateRecipe, applyPlanSwaps, VOCAB, PROTEIN_META, METHOD_META, TIME_BUCKETS, CUISINE_GROUPS,
+  validateRecipe, applyPlanSwaps, VOCAB, PROTEIN_META, METHOD_META, TIME_BUCKETS, CUISINE_GROUPS, PROTEIN_GROUPS,
   BASE_META, FAMILY_META, STRENGTH_META,
 } from './lib/schema.mjs';
 import { recipeStubHtml, ogImageUrl } from './lib/stub.mjs';
+import { auraFeed } from './lib/aura.mjs';
+import { themeCss } from './lib/theme.mjs';
 import { loadDb, buildIndex, recipeNutrition } from './lib/nutrition.mjs';
 import { resolveSwapCollisions } from '../docs/lib.js';
 
@@ -119,6 +121,7 @@ const payload = {
   meta: { protein: PROTEIN_META, method: METHOD_META, base: BASE_META, family: FAMILY_META, strength: STRENGTH_META },
   timeBuckets: TIME_BUCKETS,
   cuisineGroups: CUISINE_GROUPS,
+  proteinGroups: PROTEIN_GROUPS,
   facets: { cuisines, tags: allTags },
   // `_file` and `photo` are build-time-only (source path, photo-pipeline hint) — keep them out of the client feed.
   recipes: recipes.map(({ _file, photo, ...r }) => r),
@@ -127,6 +130,15 @@ const payload = {
 mkdirSync(dirname(outFile), { recursive: true });
 writeFileSync(outFile, JSON.stringify(payload, null, 2) + '\n');
 console.log(`✓ Built ${recipes.length} recipes -> docs/recipes.json`);
+
+// The same food recipes as a small plain-text feed for a private home screen.
+const aura = auraFeed(recipes, (p) => existsSync(join(root, 'docs', p)));
+writeFileSync(join(root, 'docs', 'aura.json'), JSON.stringify(aura, null, 2) + '\n');
+console.log(`✓ Wrote ${aura.dishes.length} dishes -> docs/aura.json`);
+
+// Generate the palette stylesheet from the single-source-of-truth token file.
+writeFileSync(join(root, 'docs', 'theme.css'), themeCss());
+console.log('✓ Wrote palette -> docs/theme.css');
 
 // Per-recipe share pages (/r/<slug>/) carrying Open Graph link-preview tags.
 const rDir = join(root, 'docs', 'r');
