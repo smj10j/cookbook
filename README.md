@@ -137,6 +137,7 @@ committed API keys and refuses to deploy if it finds one.
 recipes/      ← the food recipes (edit these)
 drinks/       ← the cocktails (kind: drink)
 docs/         ← the published site (Pages serves this)
+  aura.json   ← generated: the food recipes as plain text, for a private home screen that reads them
 scripts/      ← build, validate, and photo tooling
 CLAUDE.md     ← the format spec + house style (for Claude and for you)
 ```
