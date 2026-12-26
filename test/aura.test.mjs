@@ -4,12 +4,13 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { pictureMark } from '../scripts/lib/picture-mark.mjs';
 import { auraFeed, splitLine, AISLE_NAMES, LIMITS } from '../scripts/lib/aura.mjs';
 import { AISLES } from '../docs/lib.js';
 
 const docs = join(dirname(fileURLToPath(import.meta.url)), '..', 'docs');
 const { recipes } = JSON.parse(readFileSync(join(docs, 'recipes.json'), 'utf8'));
-const feed = auraFeed(recipes, (p) => existsSync(join(docs, p)));
+const feed = auraFeed(recipes, pictureMark(docs));
 
 test('aura feed: every food recipe, no drinks, inside the size limits', () => {
   assert.equal(feed.version, 1);
@@ -25,11 +26,11 @@ test('aura feed: every dish has the agreed shape', () => {
   };
   const aisles = new Set(Object.values(AISLE_NAMES));
   for (const d of feed.dishes) {
-    assert.deepEqual(Object.keys(d).filter((k) => !['about', 'picture'].includes(k)),
+    assert.deepEqual(Object.keys(d).filter((k) => !['about', 'picture', 'mark'].includes(k)),
       ['id', 'title', 'serves', 'minutes', 'tags', 'buy', 'steps'], d.id);
     text(d.title, LIMITS.title, d.id);
     if ('about' in d) text(d.about, LIMITS.about, d.id);
-    if ('picture' in d) assert.ok(/^images\/[a-z0-9-]+\.webp$/.test(d.picture) && existsSync(join(docs, d.picture)), d.picture);
+    if ('picture' in d) assert.ok(/^images\/[a-z0-9-]+\.webp$/.test(d.picture) && existsSync(join(docs, d.picture)) && /^[0-9a-f]{8}$/.test(d.mark), d.picture);
     assert.ok(Number.isInteger(d.serves) && d.serves > 0 && Number.isInteger(d.minutes) && d.minutes > 0, d.id);
     assert.ok(d.tags.length && d.tags.length <= LIMITS.tags, d.id);
     for (const t of d.tags) text(t, LIMITS.tag, d.id);

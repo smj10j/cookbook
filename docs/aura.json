@@ -6,6 +6,7 @@
       "title": "Achiote & Citrus Wood-Fired Chicken with Black Beans & Mexican Rice",
       "about": "Fresa's-style spatchcocked bird in a brick-red achiote-citrus marinade, grilled over wood with beans, rice, and blistered onions.",
       "picture": "images/achiote-citrus-wood-fired-chicken.webp",
+      "mark": "b3f06939",
       "serves": 4,
       "minutes": 315,
       "tags": [
@@ -115,6 +116,7 @@
       "title": "Blackened Steak Salad with Blue Cheese & Blistered Tomatoes",
       "about": "A Cajun-crusted sirloin over cool greens, blistered tomatoes, and sharp blue cheese.",
       "picture": "images/blackened-steak-salad.webp",
+      "mark": "6595700d",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -206,6 +208,7 @@
       "title": "Broccoli Rabe with Garlic & Chili",
       "about": "Ina Garten's quick skillet broccoli rabe with golden garlic and red pepper.",
       "picture": "images/broccoli-rabe-garlic.webp",
+      "mark": "7dcc631c",
       "serves": 2,
       "minutes": 25,
       "tags": [
@@ -242,6 +245,7 @@
       "title": "Broiled Fish with Citrus & Herb Sauce",
       "about": "A fast broiled fillet under a glossy reduced orange-tarragon sauce.",
       "picture": "images/broiled-fish-citrus-herbs.webp",
+      "mark": "7712eedd",
       "serves": 2,
       "minutes": 25,
       "tags": [
@@ -284,6 +288,7 @@
       "title": "Broiled Sea Bass with Citrus, Olive & Caper Sauce",
       "about": "Fast-broiled sea bass under a bright raw sauce of lemon, Kalamata, and capers.",
       "picture": "images/sea-bass-citrus-olive-caper.webp",
+      "mark": "f2b2f4a8",
       "serves": 2,
       "minutes": 25,
       "tags": [
@@ -334,6 +339,7 @@
       "title": "Brown Butter Banana Bread with Coconut & Chocolate",
       "about": "Nutty browned butter, dark chocolate chunks, and a tropical hit of coconut in one ridiculously good loaf.",
       "picture": "images/brown-butter-banana-bread.webp",
+      "mark": "e4fa91a3",
       "serves": 10,
       "minutes": 100,
       "tags": [
@@ -391,6 +397,7 @@
       "title": "Brown Butter Sugar Cookies",
       "about": "Crackly-topped sugar cookies with a deep, toffee-nutty brown butter backbone.",
       "picture": "images/brown-butter-sugar-cookies.webp",
+      "mark": "f2cfe0ed",
       "serves": 24,
       "minutes": 80,
       "tags": [
@@ -433,6 +440,7 @@
       "title": "Brown Sugar Sweet Potato Casserole",
       "about": "Silky brown-sugar sweet potatoes under a crunchy pecan-streusel crown.",
       "picture": "images/sweet-potato-casserole.webp",
+      "mark": "cd1a19f5",
       "serves": 8,
       "minutes": 55,
       "tags": [
@@ -485,6 +493,7 @@
       "title": "Burmese Coconut Curry with Chicken & Udon Noodles",
       "about": "Turmeric-gold coconut curry over slippery udon, finished with jammy egg and lime.",
       "picture": "images/burmese-coconut-curry-chicken-udon.webp",
+      "mark": "07f3d539",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -583,6 +592,7 @@
       "title": "Butter Chicken (Murgh Makhani)",
       "about": "Charred yogurt-marinated chicken in a velvety tomato-cream-butter gravy with warm spice.",
       "picture": "images/butter-chicken-murgh-makhani.webp",
+      "mark": "ec13d1ba",
       "serves": 4,
       "minutes": 75,
       "tags": [
@@ -680,6 +690,7 @@
       "title": "Caribbean Jerk Snapper with Coconut Rice & Black Beans",
       "about": "Jerk-spiced snapper seared crisp over creamy coconut rice and black beans, with an avocado-cucumber salad.",
       "picture": "images/caribbean-jerk-snapper-coconut-rice-black-beans.webp",
+      "mark": "4cdd2cd2",
       "serves": 2,
       "minutes": 50,
       "tags": [
@@ -778,6 +789,7 @@
       "title": "Cast-Iron Chicago Deep Dish, Half Beef Sausage & Giardiniera, Half Garden…",
       "about": "A buttery, flaky cornmeal crust holding two pizzas in one pan, sauce on top.",
       "picture": "images/chicago-deep-dish-half-and-half.webp",
+      "mark": "21062d88",
       "serves": 6,
       "minutes": 210,
       "tags": [
@@ -909,6 +921,7 @@
       "title": "Cedar Plank Brown Sugar Salmon Salad with Raspberry Vinaigrette",
       "about": "Brown-sugar-and-ancho salmon, plank-smoked, over greens, orange, goat cheese, and almonds with raspberry vinaigrette.",
       "picture": "images/cedar-plank-brown-sugar-salmon-salad.webp",
+      "mark": "3c3fbfe3",
       "serves": 2,
       "minutes": 95,
       "tags": [
@@ -1010,6 +1023,7 @@
       "title": "Charred Eggplant Steaks with Romesco",
       "about": "Thick eggplant planks grilled until custardy, over a smoky almond-and-red-pepper romesco.",
       "picture": "images/eggplant-steaks-romesco.webp",
+      "mark": "c64620c2",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -1077,6 +1091,7 @@
       "title": "Chicken & Ginger Lettuce Wraps with Sesame-Lime Drizzle",
       "about": "Hot gingery chicken crumbles in cold butter-lettuce cups, built at the table.",
       "picture": "images/chicken-ginger-lettuce-wraps.webp",
+      "mark": "4da3a3e2",
       "serves": 2,
       "minutes": 25,
       "tags": [
@@ -1153,6 +1168,7 @@
       "title": "Chicken Piccata with Thin Spaghetti & Lemon-Caper Pan Sauce",
       "about": "Golden chicken cutlets in a buttery lemon-caper sauce, tangled with thin spaghetti.",
       "picture": "images/chicken-piccata.webp",
+      "mark": "1a24e3ee",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -1216,6 +1232,7 @@
       "title": "Chicken Shawarma with Garlic Toum",
       "about": "Spice-marinated chicken thighs roasted with char, piled into pita with fluffy garlic toum.",
       "picture": "images/chicken-shawarma-toum.webp",
+      "mark": "317c729d",
       "serves": 4,
       "minutes": 75,
       "tags": [
@@ -1302,6 +1319,7 @@
       "title": "Chunky Mango-Habanero Salsa",
       "about": "Sweet-heat tropical salsa — ripe mango, cool cucumber, and a slow habanero burn.",
       "picture": "images/mango-tropical-salsa.webp",
+      "mark": "dd6bb67e",
       "serves": 4,
       "minutes": 35,
       "tags": [
@@ -1385,6 +1403,7 @@
       "title": "Cioppino — Build-Your-Own Seafood Stew",
       "about": "A garlicky saffron-fennel-tomato broth loaded with white fish and your pick of shellfish.",
       "picture": "images/cioppino-seafood-stew.webp",
+      "mark": "74e262f7",
       "serves": 4,
       "minutes": 60,
       "tags": [
@@ -1495,6 +1514,7 @@
       "title": "Citrus Salmon with Blistered Asparagus",
       "about": "Bright, weeknight-easy salmon and asparagus with a glossy citrus finish.",
       "picture": "images/salmon-asparagus-citrus.webp",
+      "mark": "1dd6bcf5",
       "serves": 2,
       "minutes": 33,
       "tags": [
@@ -1546,6 +1566,7 @@
       "title": "Classic Chicken Noodle Soup with Lemon & Dill",
       "about": "Bone-in thighs, a golden fond, and egg noodles cooked apart so they never go soggy.",
       "picture": "images/classic-chicken-noodle-soup.webp",
+      "mark": "26a1ac17",
       "serves": 6,
       "minutes": 80,
       "tags": [
@@ -1635,6 +1656,7 @@
       "title": "Classic Pumpkin Pie from Fresh Pumpkin",
       "about": "A from-scratch roasted-pumpkin custard in a buttery, flaky crust — the real Thanksgiving thing.",
       "picture": "images/classic-pumpkin-pie.webp",
+      "mark": "9260b7f5",
       "serves": 8,
       "minutes": 240,
       "tags": [
@@ -1701,6 +1723,7 @@
       "title": "Coconut Chicken Soup (Tom Kha Gai)",
       "about": "A silky coconut-lime broth with poached chicken, mushrooms, and a hit of fresh chile.",
       "picture": "images/coconut-chicken-soup.webp",
+      "mark": "a092d06a",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -1773,6 +1796,7 @@
       "title": "Creamy Jalapeño-Cilantro Salsa (Inspired by Fresa's)",
       "about": "A smooth, dairy-free green salsa with a serious kick — charred peppers blended creamy with cilantro and lime.",
       "picture": "images/creamy-jalapeno-cilantro-salsa.webp",
+      "mark": "3c26a3ca",
       "serves": 6,
       "minutes": 50,
       "tags": [
@@ -1822,6 +1846,7 @@
       "title": "Crispy Broiled Salmon with Charred Broccoli & Lemon-Herb Brown Butter",
       "about": "Shatter-crisp broiled salmon skin over charred broccoli and blistered tomatoes, with a lemon-caper brown butter.",
       "picture": "images/crispy-broiled-salmon-charred-broccoli.webp",
+      "mark": "4ad8ac23",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -1889,6 +1914,7 @@
       "title": "Crispy Oven Kale Chips",
       "about": "Shatter-crisp, salty kale leaves baked low and slow into a snackable chip.",
       "picture": "images/kale-chips.webp",
+      "mark": "5bc9dfd1",
       "serves": 4,
       "minutes": 32,
       "tags": [
@@ -1920,6 +1946,7 @@
       "title": "Crispy-Skin Sea Bass with Tomato-Jalapeño Confit & Herbed Cucumber Salad",
       "about": "Shatteringly crisp sea bass over warm, sweet-spicy tomato confit.",
       "picture": "images/crispy-skin-sea-bass-tomato-jalapeno-confit.webp",
+      "mark": "2cd8c94d",
       "serves": 2,
       "minutes": 45,
       "tags": [
@@ -1997,6 +2024,7 @@
       "title": "Filipino Chicken Adobo",
       "about": "Instant Pot chicken thighs braised in soy, vinegar, garlic, and bay until glossy and falling apart.",
       "picture": "images/filipino-chicken-adobo.webp",
+      "mark": "65f8b6ef",
       "serves": 4,
       "minutes": 55,
       "tags": [
@@ -2056,6 +2084,7 @@
       "title": "Flaked Salmon Panzanella Salad with Arugula, Heirloom Tomatoes & Crispy Skin",
       "about": "Flaked crispy salmon tossed through Tuscan panzanella with arugula, tomatoes, and crackling skin.",
       "picture": "images/crispy-salmon-panzanella.webp",
+      "mark": "aecc0821",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -2137,6 +2166,7 @@
       "title": "Fresh Pumpkin Bread (Spiced & Nutty)",
       "about": "Roasted-from-scratch pumpkin, a warm spice cabinet, and toasted nuts in one deeply moist loaf.",
       "picture": "images/fresh-pumpkin-bread.webp",
+      "mark": "2234272d",
       "serves": 10,
       "minutes": 150,
       "tags": [
@@ -2207,6 +2237,7 @@
       "title": "Greek Orzo Salad with Arugula, Tomato & Red Onion",
       "about": "Cool orzo tossed with juicy tomatoes, peppery arugula, and a sharp red-wine vinaigrette.",
       "picture": "images/greek-orzo-salad.webp",
+      "mark": "5eb0b26d",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -2285,6 +2316,7 @@
       "title": "Greek Salmon Salad with Lemon-Oregano Dressing",
       "about": "Warm oregano-rubbed salmon flaked over a classic Greek salad with a bright lemon-oregano dressing.",
       "picture": "images/greek-salad-with-salmon.webp",
+      "mark": "66efbef5",
       "serves": 2,
       "minutes": 23,
       "tags": [
@@ -2356,6 +2388,7 @@
       "title": "Greek Snapper with Lemon-Herb Orzo & Blistered Tomatoes",
       "about": "Pan-seared snapper over lemony orzo with blistered cherry tomatoes and crumbled feta.",
       "picture": "images/greek-snapper-lemon-orzo-blistered-tomatoes.webp",
+      "mark": "86356fa4",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -2428,6 +2461,7 @@
       "title": "Grilled Everything-Bagel Tuna with Creamy Horseradish Sauce & Charred Lemon…",
       "about": "Seared-rare tuna with a toasty sesame crust, cool horseradish cream, and smoky lemon.",
       "picture": "images/everything-bagel-tuna-horseradish-broccolini.webp",
+      "mark": "deeb6ddb",
       "serves": 2,
       "minutes": 22,
       "tags": [
@@ -2493,6 +2527,7 @@
       "title": "Grilled Fish Tacos with Lime Crema & Quick Slaw",
       "about": "Chili-lime grilled white fish in warm tortillas with crunchy slaw and smoky lime crema.",
       "picture": "images/grilled-fish-tacos-lime-crema.webp",
+      "mark": "82be2327",
       "serves": 2,
       "minutes": 28,
       "tags": [
@@ -2573,6 +2608,7 @@
       "title": "Grilled Leafy Greens with Spicy Garlic Oil",
       "about": "Hearty greens massaged in chili-garlic oil and charred fast on the grill.",
       "picture": "images/leafy-greens-spicy-garlic-oil.webp",
+      "mark": "0d00a284",
       "serves": 2,
       "minutes": 20,
       "tags": [
@@ -2609,6 +2645,7 @@
       "title": "Grilled Lemon-Herb Chicken with Garden Vegetables",
       "about": "Lemon-and-rosemary marinated chicken grilled alongside charred summer vegetables.",
       "picture": "images/grilled-lemon-herb-chicken.webp",
+      "mark": "701a6c0a",
       "serves": 2,
       "minutes": 60,
       "tags": [
@@ -2666,6 +2703,7 @@
       "title": "Grilled New York Strip with Charred Corn",
       "about": "A two-zone grilled strip with buttery, blistered corn on the cob for two.",
       "picture": "images/grilled-ny-strip-charred-corn.webp",
+      "mark": "50a5433f",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -2703,6 +2741,7 @@
       "title": "Grilled Salmon Salad with Dijon-Balsamic Vinaigrette",
       "about": "Warm grilled salmon over cool spring mix, garden cucumber and tomato, with a tangy Dijon-balsamic vinaigrette.",
       "picture": "images/grilled-salmon-salad-dijon-balsamic.webp",
+      "mark": "760dfd1f",
       "serves": 2,
       "minutes": 28,
       "tags": [
@@ -2776,6 +2815,7 @@
       "title": "Grilled Shrimp & Summer Squash Skewers with Charred Lime",
       "about": "Snappy shrimp and squash off a hot grill, finished with smoky charred lime.",
       "picture": "images/grilled-shrimp-squash-skewers.webp",
+      "mark": "ac368439",
       "serves": 2,
       "minutes": 30,
       "tags": [
@@ -2828,6 +2868,7 @@
       "title": "Grilled Snapper with Charred Pineapple-Jalapeño Salsa",
       "about": "Blistered snapper under a smoky-sweet pineapple salsa with garden jalapeño heat.",
       "picture": "images/grilled-snapper-pineapple-jalapeno-salsa.webp",
+      "mark": "472ec973",
       "serves": 2,
       "minutes": 27,
       "tags": [
@@ -2885,6 +2926,7 @@
       "title": "Grilled Steak & Stone Fruit Salad with Walnuts and Ginger-Basil Dressing",
       "about": "Charred steak and blistered summer stone fruit over greens in a punchy ginger-basil dressing.",
       "picture": "images/steak-stonefruit-salad.webp",
+      "mark": "7067b1e7",
       "serves": 2,
       "minutes": 32,
       "tags": [
@@ -2957,6 +2999,7 @@
       "title": "Grove-Style Spicy Ginger Noodles with Broccoli, Peanuts & Crispy Tofu",
       "about": "Wok-tossed rice noodles in a bright ginger-garlic tamari glaze, loaded with vegetables and peanut crunch.",
       "picture": "images/grove-spicy-ginger-noodles.webp",
+      "mark": "83d15278",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -3067,6 +3110,7 @@
       "title": "Hainanese Chicken Rice",
       "about": "Gently poached silky chicken with fragrant schmaltz rice and a trio of bright sauces.",
       "picture": "images/hainanese-chicken-rice.webp",
+      "mark": "9f203bfc",
       "serves": 4,
       "minutes": 70,
       "tags": [
@@ -3145,6 +3189,7 @@
       "title": "Herb-Butter Swordfish",
       "about": "Meaty swordfish steaks basted in a melting garden-herb compound butter.",
       "picture": "images/herb-butter-swordfish.webp",
+      "mark": "0ced28d9",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -3199,6 +3244,7 @@
       "title": "Herbed Rice Pilaf with Blistered Green Beans & a Jammy Egg",
       "about": "A golden shallot pilaf under charred green beans, crowned with a seven-minute egg.",
       "picture": "images/herbed-pilaf-green-beans-jammy-egg.webp",
+      "mark": "b8e3ac7e",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -3265,6 +3311,7 @@
       "title": "Korean Gochujang-Glazed Salmon with Sesame Bok Choy",
       "about": "Broiled salmon lacquered in sweet-spicy gochujang over fast sesame-charred bok choy.",
       "picture": "images/korean-gochujang-salmon-bok-choy.webp",
+      "mark": "5d3be97c",
       "serves": 2,
       "minutes": 22,
       "tags": [
@@ -3339,6 +3386,7 @@
       "title": "Lemon-Caper Deviled Eggs",
       "about": "Classic deviled eggs brightened with lemon zest, capers, and grated garlic.",
       "picture": "images/lemon-caper-deviled-eggs.webp",
+      "mark": "65d3b5fc",
       "serves": 12,
       "minutes": 55,
       "tags": [
@@ -3400,6 +3448,7 @@
       "title": "Lemongrass Chicken Rice-Noodle Bowls with Garden Herbs",
       "about": "Grilled lemongrass chicken over cool noodles, crisp vegetables, and a light nuoc cham.",
       "picture": "images/lemongrass-chicken-noodle-bowls.webp",
+      "mark": "0160b9ad",
       "serves": 2,
       "minutes": 60,
       "tags": [
@@ -3472,6 +3521,7 @@
       "title": "Linguine alle Vongole (Linguine with Clams)",
       "about": "Linguine finished in a briny garlic-white-wine clam sauce with chili and lemon.",
       "picture": "images/linguine-alle-vongole.webp",
+      "mark": "77ff0cf7",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -3531,6 +3581,7 @@
       "title": "Maple Pumpkin-Spice Pepitas",
       "about": "Hulled pumpkin seeds tossed with maple and pumpkin spice, roasted crisp.",
       "picture": "images/pumpkin-spice-pepitas.webp",
+      "mark": "86e7ec65",
       "serves": 8,
       "minutes": 20,
       "tags": [
@@ -3566,6 +3617,7 @@
       "title": "Mediterranean Fresh Tuna with Blistered Tomatoes, Olives & Basil",
       "about": "Seared tuna simmered in a quick garlic-tomato sauce with Kalamata and torn basil.",
       "picture": "images/mediterranean-tuna-blistered-tomatoes.webp",
+      "mark": "70eda6cc",
       "serves": 2,
       "minutes": 25,
       "tags": [
@@ -3620,6 +3672,7 @@
       "title": "Mediterranean Stuffed Peppers with Quinoa, Chickpeas & Feta",
       "about": "Sweet roasted bell peppers packed with herbed quinoa, chickpeas, and melty feta.",
       "picture": "images/mediterranean-veg.webp",
+      "mark": "0d788968",
       "serves": 2,
       "minutes": 60,
       "tags": [
@@ -3705,6 +3758,7 @@
       "title": "Miso-Glazed Black Cod with Charred Bok Choy & Ginger-Scallion Oil",
       "about": "Nobu-style lacquered cod, smoky bok choy, and a sizzling aromatic oil.",
       "picture": "images/miso-black-cod-bok-choy.webp",
+      "mark": "10bb95ef",
       "serves": 2,
       "minutes": 285,
       "tags": [
@@ -3793,6 +3847,7 @@
       "title": "Miso-Glazed Eggplant with Sesame Rice (Nasu Dengaku)",
       "about": "Broiler-lacquered eggplant, custardy inside, under a sweet-savory miso glaze.",
       "picture": "images/miso-glazed-eggplant-sesame-rice.webp",
+      "mark": "144cb055",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -3846,6 +3901,7 @@
       "title": "Moroccan Chicken Tagine with Green Olives & Preserved Lemon",
       "about": "Spice-rubbed chicken thighs braised with saffron, green olives, and preserved lemon over couscous.",
       "picture": "images/moroccan-chicken-tagine.webp",
+      "mark": "02f06c0a",
       "serves": 4,
       "minutes": 70,
       "tags": [
@@ -3944,6 +4000,7 @@
       "title": "Moroccan Vegetable Tagine with Apricots over Couscous",
       "about": "An Instant Pot tagine — warm-spiced vegetables gone glossy, with slivers of apricot.",
       "picture": "images/moroccan-vegetable-tagine-apricots.webp",
+      "mark": "04e26ee8",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -4042,6 +4099,7 @@
       "title": "Orzo Bowls with Broccoli, Sun-Dried Tomatoes & Basil Pistou",
       "about": "Toasty orzo and just-tender broccoli tangled with sun-dried tomatoes and a raw basil-garlic pistou.",
       "picture": "images/orzo-bowls-broccoli-sundried-tomato-pistou.webp",
+      "mark": "75e1f88c",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -4120,6 +4178,7 @@
       "title": "Pan-Seared Halibut with Charred Corn & Cherry-Tomato Succotash",
       "about": "A crisp-seared halibut fillet over warm charred-corn succotash, finished with nutty brown butter.",
       "picture": "images/pan-seared-halibut-corn-succotash.webp",
+      "mark": "e9169483",
       "serves": 2,
       "minutes": 30,
       "tags": [
@@ -4184,6 +4243,7 @@
       "title": "Peruvian Pollo a la Brasa with Green Ají Sauce",
       "about": "Spatchcocked roast chicken with a deep cumin-paprika marinade and the addictive green ají verde.",
       "picture": "images/peruvian-pollo-a-la-brasa.webp",
+      "mark": "f9cab72b",
       "serves": 4,
       "minutes": 260,
       "tags": [
@@ -4261,6 +4321,7 @@
       "title": "Poached Cod in Saffron Tomato Broth",
       "about": "Cod gently poached in a garlicky, saffron-scented tomato broth.",
       "picture": "images/poached-cod-tomato-saffron.webp",
+      "mark": "335ce81e",
       "serves": 2,
       "minutes": 30,
       "tags": [
@@ -4318,6 +4379,7 @@
       "title": "Reverse-Sear New York Strip with Garlic-Herb Broccoli",
       "about": "A low-and-slow strip finished with a screaming butter-baste, beside charred garden broccoli.",
       "picture": "images/reverse-sear-ny-strip.webp",
+      "mark": "aadb00e0",
       "serves": 2,
       "minutes": 75,
       "tags": [
@@ -4374,6 +4436,7 @@
       "title": "Roasted Fennel with Olives & Garlic",
       "about": "Fennel wedges roasted until caramelized and sweet with garlic and Kalamata.",
       "picture": "images/roasted-fennel-olives-garlic.webp",
+      "mark": "2885c321",
       "serves": 2,
       "minutes": 55,
       "tags": [
@@ -4411,6 +4474,7 @@
       "title": "Roasted Poblanos Stuffed with Cilantro-Lime Rice & Corn",
       "about": "Blistered poblanos packed with citrusy rice, sweet corn, and a whisper of queso fresco.",
       "picture": "images/stuffed-poblanos-cilantro-lime-rice.webp",
+      "mark": "2cb8cc13",
       "serves": 2,
       "minutes": 55,
       "tags": [
@@ -4477,6 +4541,7 @@
       "title": "Roasted Salmon & Broccoli with Almond-Date Tapenade",
       "about": "Sheet-pan salmon and charred broccoli under a sweet-savory almond-date relish, with a harissa-tahini drizzle.",
       "picture": "images/roasted-salmon-broccoli-almond-date-tapenade.webp",
+      "mark": "719a0859",
       "serves": 2,
       "minutes": 25,
       "tags": [
@@ -4548,6 +4613,7 @@
       "title": "Salata Baladi with Toasted Cumin Vinaigrette",
       "about": "Egypt's everyday chopped salad, cucumber, tomato and herbs in a warm cumin-lemon dressing.",
       "picture": "images/salata-baladi-cumin-vinaigrette.webp",
+      "mark": "072a5606",
       "serves": 2,
       "minutes": 20,
       "tags": [
@@ -4624,6 +4690,7 @@
       "title": "Seared Scallops over Silky Potato Purée with Brown Butter & Charred Lemon",
       "about": "Caramel-crusted sea scallops on a buttery potato purée, with nutty brown butter and charred lemon.",
       "picture": "images/seared-scallops-potato-puree.webp",
+      "mark": "02ab0716",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -4672,6 +4739,7 @@
       "title": "Serrano-Spiced Chicken with Lemon-Tahini & Date-Almond Tapenade",
       "about": "Spice-rubbed chicken under a sweet-savory date-almond tapenade, drizzled with cool lemon-tahini.",
       "picture": "images/serrano-chicken-lemon-tahini-tapenade.webp",
+      "mark": "d049e83a",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -4765,6 +4833,7 @@
       "title": "Sheet-Pan Brown Sugar & Paprika Salmon with Charred Broccolini",
       "about": "A sweet-smoky caramelized crust on roasted salmon with blistered broccolini — one pan, twenty minutes.",
       "picture": "images/brown-sugar-paprika-salmon-broccolini.webp",
+      "mark": "7730e1a7",
       "serves": 2,
       "minutes": 25,
       "tags": [
@@ -4811,6 +4880,7 @@
       "title": "Sichuan Spicy Beef Noodle Soup",
       "about": "A big-batch mala beef soup — doubanjiang broth, tender beef, fresh noodles, built to order.",
       "picture": "images/sichuan-beef-noodle-soup.webp",
+      "mark": "f27f418c",
       "serves": 8,
       "minutes": 110,
       "tags": [
@@ -4914,6 +4984,7 @@
       "title": "Slow-Roasted Cod with Melted Leeks & Tarragon",
       "about": "Cod roasted low until it barely holds together, over leeks cooked to silk.",
       "picture": "images/slow-roasted-cod-melted-leeks.webp",
+      "mark": "3df09315",
       "serves": 2,
       "minutes": 45,
       "tags": [
@@ -4962,6 +5033,7 @@
       "title": "Smoky Sous-Vide Chicken Tinga Tacos",
       "about": "Silky sous-vide chicken in a glossy chipotle-tomato glaze, crisped and piled into warm tortillas.",
       "picture": "images/chicken-tinga-tacos.webp",
+      "mark": "00387b29",
       "serves": 2,
       "minutes": 165,
       "tags": [
@@ -5052,6 +5124,7 @@
       "title": "Snapper en Papillote with Fennel, Cherry Tomato & Lemon Couscous",
       "about": "Snapper steamed in parchment over shaved fennel and tomatoes, spooned over lemon couscous.",
       "picture": "images/snapper-en-papillote-fennel-couscous.webp",
+      "mark": "b01eb8b5",
       "serves": 2,
       "minutes": 33,
       "tags": [
@@ -5123,6 +5196,7 @@
       "title": "Snapper Veracruz over White Rice",
       "about": "Snapper braised in a briny tomato sauce of green olives, capers, and pickled jalapeño over rice.",
       "picture": "images/snapper-veracruz-white-rice.webp",
+      "mark": "084a2cba",
       "serves": 2,
       "minutes": 40,
       "tags": [
@@ -5212,6 +5286,7 @@
       "title": "Sous-Vide Chicken Marsala with Shaved Brussels Sprout & Apple Salad",
       "about": "Bath-tender chicken in a glossy mushroom Marsala, with a crisp shaved-sprout salad.",
       "picture": "images/sous-vide-chicken-marsala-brussels-sprout-salad.webp",
+      "mark": "a4169fec",
       "serves": 2,
       "minutes": 135,
       "tags": [
@@ -5324,6 +5399,7 @@
       "title": "Sous-Vide Halibut with Cucumber-Herb Salad & Lemon Oil",
       "about": "Halibut at a perfect 130°F with a cold, crackly cucumber salad and bright lemon oil.",
       "picture": "images/sous-vide-halibut-cucumber-herb-salad.webp",
+      "mark": "c4bc3038",
       "serves": 2,
       "minutes": 55,
       "tags": [
@@ -5381,6 +5457,7 @@
       "title": "Sous-Vide Salmon with Brown-Butter Citrus Glaze, Charred Asparagus & Herbed…",
       "about": "Silky bath-cooked salmon under a nutty brown-butter citrus glaze, with charred asparagus and herbed couscous.",
       "picture": "images/sous-vide-salmon-brown-butter-citrus.webp",
+      "mark": "edf152f3",
       "serves": 2,
       "minutes": 70,
       "tags": [
@@ -5456,6 +5533,7 @@
       "title": "Sous-Vide Salmon with Smoky Romesco, Salmon-Skin Crackling & Blackened Brussels…",
       "about": "Silky 122°F salmon over fire-blistered pepper romesco, with glassy crackling and charred sprouts.",
       "picture": "images/sous-vide-salmon-romesco-blackened-brussels.webp",
+      "mark": "7edbb677",
       "serves": 2,
       "minutes": 90,
       "tags": [
@@ -5545,6 +5623,7 @@
       "title": "Soy-Hoisin Steak Kebabs",
       "about": "Sticky-glazed sirloin skewers with sweet peppers and onion, charred over a hot grill.",
       "picture": "images/soy-hoisin-steak-kebabs.webp",
+      "mark": "4eb03de3",
       "serves": 2,
       "minutes": 150,
       "tags": [
@@ -5632,6 +5711,7 @@
       "title": "Spice-Crusted Roasted Salmon & Blistered Asparagus",
       "about": "A make-ahead dry-brined salmon with a smoky spice crust, roasted on one sheet with charred asparagus.",
       "picture": "images/spice-crusted-salmon-asparagus.webp",
+      "mark": "0c8cd186",
       "serves": 2,
       "minutes": 375,
       "tags": [
@@ -5693,6 +5773,7 @@
       "title": "Sriracha-Honey Salmon with Crispy Kale Chips",
       "about": "Sous-vide salmon lacquered in sweet-heat glaze, grill-charred, with shattering spiced kale.",
       "picture": "images/sriracha-honey-salmon-kale-chips.webp",
+      "mark": "44f5ed94",
       "serves": 2,
       "minutes": 70,
       "tags": [
@@ -5765,6 +5846,7 @@
       "title": "Steak au Poivre with Cognac-Peppercorn Cream",
       "about": "A peppercorn-crusted steak seared in cast iron, finished with a silky cognac-cream pan sauce.",
       "picture": "images/steak-au-poivre.webp",
+      "mark": "3abc63db",
       "serves": 2,
       "minutes": 25,
       "tags": [
@@ -5816,6 +5898,7 @@
       "title": "Summer Caprese Pasta with Roasted Squash Ribbons & Burst Tomatoes",
       "about": "Spaghetti tangled with charred squash ribbons, jammy tomatoes, basil, and torn mozzarella.",
       "picture": "images/summer-pasta.webp",
+      "mark": "1e7772fd",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -5879,6 +5962,7 @@
       "title": "Sweet-and-Sour Eggplant Wraps with Spiced Cashews & Bok Choy Slaw",
       "about": "Silky glazed eggplant, crunchy chile cashews, and a lime-bright slaw rolled up in lavash.",
       "picture": "images/sweet-sour-eggplant-wraps.webp",
+      "mark": "ce94ec29",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -5965,6 +6049,7 @@
       "title": "Thai Grilled Beef \"Crying Tiger\" Salad (Nam Tok)",
       "about": "Charred grilled beef sliced thin over herbs in a fierce lime, fish sauce, and toasted-rice dressing.",
       "picture": "images/thai-crying-tiger-beef-salad.webp",
+      "mark": "c9d786ae",
       "serves": 2,
       "minutes": 60,
       "tags": [
@@ -6058,6 +6143,7 @@
       "title": "Thai Red Curry with Crispy Tofu & Garden Vegetables",
       "about": "A coconut red curry full of garden vegetables, finished with golden crisp-fried tofu.",
       "picture": "images/thai-red-curry-crispy-tofu.webp",
+      "mark": "9f467806",
       "serves": 4,
       "minutes": 35,
       "tags": [
@@ -6138,6 +6224,7 @@
       "title": "Tilapia Piccata with Fettuccine & Broccoli",
       "about": "Crisp-seared tilapia in a glossy lemon-caper pan sauce over fettuccine and charred broccoli.",
       "picture": "images/tilapia-piccata-fettuccine-broccoli.webp",
+      "mark": "d5996a4f",
       "serves": 2,
       "minutes": 32,
       "tags": [
@@ -6209,6 +6296,7 @@
       "title": "Tomato-Basil Chicken Fettuccine with Fresh Mozzarella",
       "about": "Seared chicken and a quick fresh-tomato sauce tossed with fettuccine and melty mozzarella.",
       "picture": "images/italian-chicken-pasta.webp",
+      "mark": "a07d13ae",
       "serves": 2,
       "minutes": 35,
       "tags": [
@@ -6261,6 +6349,7 @@
       "title": "Vegetarian Mapo Tofu",
       "about": "Silky tofu in a fiery, numbing doubanjiang sauce with hard-seared mushrooms standing in for pork.",
       "picture": "images/vegetarian-mapo-tofu.webp",
+      "mark": "cc57717b",
       "serves": 2,
       "minutes": 30,
       "tags": [
@@ -6335,6 +6424,7 @@
       "title": "Vegetarian New Orleans Red Beans & Rice",
       "about": "Creamy smoked-paprika red beans over fluffy rice — all the Cajun soul, no meat.",
       "picture": "images/red-beans-and-rice.webp",
+      "mark": "1b5b4a00",
       "serves": 2,
       "minutes": 615,
       "tags": [
@@ -6432,6 +6522,7 @@
       "title": "Vietnamese Shaking Beef (Bò Lúc Lắc)",
       "about": "Seared cubes of garlicky beef tossed over watercress with a bright lime-pepper dip.",
       "picture": "images/vietnamese-shaking-beef.webp",
+      "mark": "f2766175",
       "serves": 2,
       "minutes": 45,
       "tags": [
@@ -6504,6 +6595,7 @@
       "title": "Watercress Salad with Mustard Vinaigrette",
       "about": "Peppery watercress in a sharp Dijon–red wine vinaigrette, ready in minutes.",
       "picture": "images/watercress-salad-mustard-vinaigrette.webp",
+      "mark": "3701b09a",
       "serves": 2,
       "minutes": 10,
       "tags": [
@@ -6544,6 +6636,7 @@
       "title": "Wild Mushroom Risotto",
       "about": "Toasted arborio coaxed creamy with warm broth, seared wild mushrooms, parmesan, and thyme.",
       "picture": "images/wild-mushroom-risotto.webp",
+      "mark": "265fef1e",
       "serves": 2,
       "minutes": 45,
       "tags": [

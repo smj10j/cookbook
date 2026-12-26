@@ -12,6 +12,7 @@ import {
 } from './lib/schema.mjs';
 import { recipeStubHtml, ogImageUrl } from './lib/stub.mjs';
 import { auraFeed } from './lib/aura.mjs';
+import { pictureMark } from './lib/picture-mark.mjs';
 import { themeCss } from './lib/theme.mjs';
 import { loadDb, buildIndex, recipeNutrition } from './lib/nutrition.mjs';
 import { resolveSwapCollisions } from '../docs/lib.js';
@@ -132,7 +133,7 @@ writeFileSync(outFile, JSON.stringify(payload, null, 2) + '\n');
 console.log(`✓ Built ${recipes.length} recipes -> docs/recipes.json`);
 
 // The same food recipes as a small plain-text feed for a private home screen.
-const aura = auraFeed(recipes, (p) => existsSync(join(root, 'docs', p)));
+const aura = auraFeed(recipes, pictureMark(join(root, 'docs')));
 writeFileSync(join(root, 'docs', 'aura.json'), JSON.stringify(aura, null, 2) + '\n');
 console.log(`✓ Wrote ${aura.dishes.length} dishes -> docs/aura.json`);
 

@@ -51,15 +51,17 @@ function tagsFor(r) {
   return [...new Set(words.filter(Boolean).map((t) => fit(t, LIMITS.tag)))].slice(0, LIMITS.tags);
 }
 
-// `hasFile(path)` says whether a picture exists beside the published file.
-export function auraFeed(recipes, hasFile) {
+// `markOf(path)` is a short fingerprint of a picture beside the published file, or '' if there is none.
+// It changes when the photo does, so the reader fetches a picture again only then.
+export function auraFeed(recipes, markOf) {
   const dishes = recipes.filter((r) => r.kind !== 'drink').slice(0, LIMITS.dishes).map((r) => {
     const about = fit(r.tagline, LIMITS.about);
+    const mark = r.hero ? markOf(r.hero) : '';
     return {
       id: r.slug,
       title: fit(r.title, LIMITS.title),
       ...(about && { about }),
-      ...(r.hero && hasFile(r.hero) && { picture: r.hero }),
+      ...(mark && { picture: r.hero, mark }),
       serves: r.serves,
       minutes: r.times.total,
       tags: tagsFor(r),
