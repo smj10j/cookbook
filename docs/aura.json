@@ -6606,6 +6606,113 @@
         "Off the heat, beat in the butter and parmesan until glossy, then fold in most of the mushrooms. Season with salt and pepper.",
         "Spoon into shallow bowls and top with the reserved mushrooms, parsley, and more parmesan."
       ]
+    },
+    {
+      "id": "zaatar-fattoush-salad",
+      "title": "Za'atar's Fattoush with Crispy Pita & Pickled Radishes",
+      "about": "The San Francisco restaurant's fattoush — shattering pita chips, quick-pickled radishes, and a za'atar-sumac lemon dressing.",
+      "picture": "images/zaatar-fattoush-salad.webp",
+      "serves": 2,
+      "minutes": 35,
+      "tags": [
+        "Main",
+        "Salad",
+        "Vegetarian",
+        "Middle Eastern",
+        "Make ahead",
+        "Summer"
+      ],
+      "buy": [
+        {
+          "words": "Arugula",
+          "amount": "1 bunch",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "Cherry tomatoes",
+          "amount": "1 pint",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "English cucumber",
+          "amount": "1",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "Garlic",
+          "amount": "1 bulb (≈1 clove)",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "Lemon",
+          "amount": "1",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "Mint",
+          "amount": "1 bunch",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "Parsley",
+          "amount": "1 bunch",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "Radishes",
+          "amount": "6",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "Scallion",
+          "amount": "1 bunch",
+          "aisle": "Fruit and veg"
+        },
+        {
+          "words": "Feta",
+          "amount": "1 package",
+          "aisle": "Dairy and eggs"
+        },
+        {
+          "words": "Plain greek yogurt",
+          "aisle": "Dairy and eggs"
+        },
+        {
+          "words": "Pita bread",
+          "amount": "1 package",
+          "aisle": "Bakery"
+        },
+        {
+          "words": "Kalamata olives",
+          "amount": "1 jar",
+          "aisle": "Cupboard"
+        },
+        {
+          "words": "Pomegranate molasses",
+          "aisle": "Cupboard"
+        },
+        {
+          "words": "Red wine vinegar",
+          "aisle": "Cupboard"
+        },
+        {
+          "words": "Sumac",
+          "aisle": "Cupboard"
+        },
+        {
+          "words": "Za atar"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 400°F. Toss the torn pita with the olive oil, sumac, and salt until evenly coated, then spread in a single layer on a sheet pan.",
+        "Bake 10–12 minutes, tossing once, until deep golden and crisp all the way through. Cool on the pan — they crisp further as they sit.",
+        "Warm the vinegar, water, sugar, and salt just until the sugar dissolves (a few seconds in the microwave is fine). Pour over the sliced radishes and let them sit at least 10 minutes, stirring once; drain before serving.",
+        "Whisk or jar-shake the vinaigrette ingredients until emulsified. Taste and adjust — it should be bright and a little tart.",
+        "If using, stir together the Greek yogurt, lemon juice, sumac, and salt; loosen with a splash of water to a drizzling consistency.",
+        "In a wide bowl, combine the arugula, tomatoes, cucumber, scallions, parsley, and mint. Add most of the drained pickled radishes and about three-quarters of the pita.",
+        "Pour the dressing around the edges and toss well, so the pita starts to soak up just enough. Add the feta and olives and toss once more, gently.",
+        "Pile onto plates, top with the remaining pita and radishes, and drizzle with the sumac yogurt. Finish with an extra pinch of sumac and serve right away."
+      ]
     }
   ]
 }

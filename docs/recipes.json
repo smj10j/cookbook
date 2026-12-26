@@ -1,7 +1,7 @@
 {
-  "count": 125,
+  "count": 126,
   "counts": {
-    "food": 93,
+    "food": 94,
     "drink": 32
   },
   "vocab": {
@@ -409,8 +409,8 @@
       "make-ahead",
       "meal-prep",
       "meatless",
-      "mezze",
       "meatless-monday",
+      "mezze",
       "no-cook",
       "noodle-bowl",
       "one-packet",
@@ -17781,6 +17781,7 @@
       "category": "main",
       "headnote": "Fattoush is the Levantine answer to \"what do we do with day-old pita\" — and Za'atar\nin San Francisco turns it into the best thing on the table. The move that makes it\ntheirs is the quick-pickled radish: sliced thin, dunked in vinegar while the pita\nbakes, and scattered on hot-pink at the end so every few bites lands sharp and cold\nagainst the crunch.",
       "equipment": [],
+      "hero": "images/zaatar-fattoush-salad.webp",
       "nutrition": {
         "perServing": {
           "kcal": 710,
