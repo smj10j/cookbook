@@ -7,8 +7,28 @@
 // cook, difficulty, course, category, protein, cuisine, methods, heat, occasions,
 // ingredients, tips, goes_with, source, added. The reader ignores a field it does not
 // know, so fields are only ever added: none is renamed, removed or given a new meaning.
-import { aisleFor, cap, FOOD_OCCASIONS, groupByAisle, occasionLabel, shopSectionsForRecipe } from '../../docs/lib.js';
-import { METHOD_META, PROTEIN_META } from './schema.mjs';
+//
+// Finding a dish is the page's business too, so the file carries the page's answers and a
+// reader needs no filter rules of its own:
+//   filters   (top level) the groups of the page's filter sheet for food, in its order:
+//             { key, label, match, strict?, options: [{ key, label, more? }] }. `more: true`
+//             marks a chip the page keeps folded behind "More…". `match` says how several
+//             chosen chips of ONE group combine: 'any' = a dish under any of them passes,
+//             'all' = only a dish under every one of them. Between groups it is always
+//             "and": a dish must pass every group that has a chip chosen. `strict: true`
+//             means each chip of the group has a second, stricter setting (on the page: tap
+//             the chip again, "great fits only"; a third tap clears it).
+//   in        (per dish) group key -> the keys of the chips this dish is under.
+//   in_strict (per dish) the same for a chip in its stricter setting; only `strict` groups.
+//   keywords  (per dish) the recipe's tags, as the page's search looks through them. Its
+//             suggestions rank a match in the name first, then a tag, then the cuisine, then
+//             an ingredient line.
+// A dish passes when, for every group with chips chosen, `in[group]` (or `in_strict[group]`
+// for a chip set to strict) has any / all of them, as `match` says.
+import {
+  aisleFor, buildPlanVerdicts, cap, filterGroups, FOOD_OCCASIONS, groupByAisle, occasionLabel, recipeMatches, shopSectionsForRecipe, shownFilterGroup,
+} from '../../docs/lib.js';
+import { CUISINE_GROUPS, METHOD_META, PROTEIN_GROUPS, PROTEIN_META, TIME_BUCKETS, VOCAB } from './schema.mjs';
 
 // The reader refuses anything longer, so longer text is cut at a word and ends in "…".
 // `label` is every short label (difficulty, course, category, protein, cuisine, heat, and
@@ -17,6 +37,7 @@ export const LIMITS = {
   dishes: 500, title: 80, about: 300, tags: 6, tag: 24, buy: 60, words: 80, amount: 40, steps: 40, step: 600,
   description: 1500, label: 24, methods: 4, occasions: 8, sections: 12, lines: 40, heading: 60, line: 160,
   tips: 12, tip: 400, goes_with: 8, goes: 160, source: 80, url: 300, note: 600,
+  groups: 16, options: 60, key: 32, keywords: 24, keyword: 32, // a group's and a chip's label is a `label`
 };
 
 // The site's aisles -> the reader's. 'Other' has no counterpart: the aisle is left out.
@@ -115,9 +136,49 @@ function more(r) {
   return Object.fromEntries(Object.entries(fields).filter(([, v]) => (Array.isArray(v) ? v.length : v)));
 }
 
+// What the page's filter sheet and its filtering read from recipes.json: scripts/build.mjs
+// writes these same values there, and a test compares the two.
+const SITE = {
+  vocab: VOCAB, meta: { protein: PROTEIN_META, method: METHOD_META }, timeBuckets: TIME_BUCKETS,
+  cuisineGroups: CUISINE_GROUPS, proteinGroups: PROTEIN_GROUPS,
+};
+// A key is passed on only as it stands, so it has to be short and plain: words of letters
+// and digits, with single spaces or - _ ' & . between them ("one-pan", "Middle Eastern").
+const KEY = /^[\p{L}\p{M}\p{N}]+(?:[ _'&.-][\p{L}\p{M}\p{N}]+)*$/u;
+const isKey = (s) => typeof s === 'string' && s.length <= LIMITS.key && KEY.test(s);
+
+// The groups the page's sheet shows for these recipes (filterGroups and shownFilterGroup
+// in docs/lib.js decide which, in what order and under what labels), every chip included:
+// the ones the page folds behind "More…" are marked, not dropped.
+function filtersFor(food) {
+  return filterGroups(food, SITE, 'food').filter((g) => isKey(g.key) && shownFilterGroup(g)).map((g) => ({
+    key: g.key,
+    label: fit(g.label, LIMITS.label),
+    match: g.every ? 'all' : 'any',
+    ...(g.strict && { strict: true }),
+    options: g.values.filter(isKey).map((v) => ({ key: v, label: fit(g.labelFor(v), LIMITS.label), ...(g.more?.includes(v) && { more: true }) }))
+      .filter((o) => o.label).slice(0, LIMITS.options),
+  })).filter((g) => g.label && g.options.length).slice(0, LIMITS.groups);
+}
+
+// What finds a dish: its search words, and the chips it is under. The page's own
+// recipeMatches is asked about one chip at a time, so umbrellas ("Seafood", "Asian"), time
+// buckets and plan verdicts come out as on the page. A `strict` group's chosen chips each
+// carry a setting ('ok' | 'great'), which is how the page holds them.
+function found(r, filters, page) {
+  const under = (setting) => Object.fromEntries(filters.filter((g) => setting === 'ok' || g.strict).map((g) => [g.key, g.options.map((o) => o.key)
+    .filter((v) => recipeMatches(r, { ...page, q: '', filters: { [g.key]: g.strict ? new Map([[v, setting]]) : new Set([v]) } }))])
+    .filter(([, keys]) => keys.length));
+  const fields = { keywords: texts(r.tags, LIMITS.keywords, LIMITS.keyword), in: under('ok'), in_strict: under('great') };
+  return Object.fromEntries(Object.entries(fields).filter(([, v]) => Object.keys(v).length));
+}
+
 // `hasFile(path)` says whether a picture exists beside the published file.
 export function auraFeed(recipes, hasFile) {
-  const dishes = recipes.filter((r) => r.kind !== 'drink').slice(0, LIMITS.dishes).map((r) => {
+  const food = recipes.filter((r) => r.kind !== 'drink').slice(0, LIMITS.dishes);
+  const filters = filtersFor(food);
+  const page = { ...SITE, planVerdicts: buildPlanVerdicts(food) };
+  const dishes = food.map((r) => {
     const about = fit(r.tagline, LIMITS.about);
     return {
       id: r.slug,
@@ -130,7 +191,8 @@ export function auraFeed(recipes, hasFile) {
       buy: toBuy(r),
       steps: r.steps.flatMap((s) => s.items).slice(0, LIMITS.steps).map((s) => fit(s, LIMITS.step)),
       ...more(r),
+      ...found(r, filters, page),
     };
   });
-  return { version: 1, dishes };
+  return { version: 1, filters, dishes };
 }

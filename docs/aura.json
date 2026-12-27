@@ -1,5 +1,374 @@
 {
   "version": 1,
+  "filters": [
+    {
+      "key": "category",
+      "label": "Course",
+      "match": "any",
+      "options": [
+        {
+          "key": "main",
+          "label": "Main"
+        },
+        {
+          "key": "side",
+          "label": "Side"
+        },
+        {
+          "key": "dessert",
+          "label": "Dessert"
+        }
+      ]
+    },
+    {
+      "key": "protein",
+      "label": "Protein",
+      "match": "any",
+      "options": [
+        {
+          "key": "Seafood",
+          "label": "Seafood"
+        },
+        {
+          "key": "beef",
+          "label": "Beef"
+        },
+        {
+          "key": "chicken",
+          "label": "Chicken"
+        },
+        {
+          "key": "fish",
+          "label": "Fish"
+        },
+        {
+          "key": "seafood",
+          "label": "Shellfish"
+        },
+        {
+          "key": "vegetarian",
+          "label": "Vegetarian"
+        },
+        {
+          "key": "vegan",
+          "label": "Vegan"
+        }
+      ]
+    },
+    {
+      "key": "time",
+      "label": "Time",
+      "match": "any",
+      "options": [
+        {
+          "key": "under-30",
+          "label": "Under 30 min"
+        },
+        {
+          "key": "30-45",
+          "label": "30–45 min"
+        },
+        {
+          "key": "45-60",
+          "label": "45–60 min"
+        },
+        {
+          "key": "over-60",
+          "label": "Over 60 min"
+        }
+      ]
+    },
+    {
+      "key": "tags",
+      "label": "Occasion",
+      "match": "any",
+      "options": [
+        {
+          "key": "weeknight",
+          "label": "Weeknight"
+        },
+        {
+          "key": "quick",
+          "label": "Quick"
+        },
+        {
+          "key": "one-pan",
+          "label": "One pan"
+        },
+        {
+          "key": "make-ahead",
+          "label": "Make ahead"
+        },
+        {
+          "key": "date-night",
+          "label": "Date night"
+        },
+        {
+          "key": "summer",
+          "label": "Summer"
+        },
+        {
+          "key": "comfort",
+          "label": "Comfort"
+        }
+      ]
+    },
+    {
+      "key": "course",
+      "label": "Dish",
+      "match": "any",
+      "options": [
+        {
+          "key": "salad",
+          "label": "Salad"
+        },
+        {
+          "key": "soup",
+          "label": "Soup"
+        },
+        {
+          "key": "sauce",
+          "label": "Sauce"
+        },
+        {
+          "key": "pasta",
+          "label": "Pasta"
+        },
+        {
+          "key": "taco",
+          "label": "Taco"
+        },
+        {
+          "key": "snack",
+          "label": "Snack"
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "label": "Method",
+      "match": "any",
+      "options": [
+        {
+          "key": "grill",
+          "label": "Grill"
+        },
+        {
+          "key": "stove",
+          "label": "Stove"
+        },
+        {
+          "key": "oven",
+          "label": "Oven"
+        },
+        {
+          "key": "broiler",
+          "label": "Broiler"
+        },
+        {
+          "key": "sous-vide",
+          "label": "Sous Vide"
+        },
+        {
+          "key": "instant-pot",
+          "label": "Instant Pot"
+        },
+        {
+          "key": "no-cook",
+          "label": "No-Cook"
+        }
+      ]
+    },
+    {
+      "key": "heat",
+      "label": "Heat",
+      "match": "any",
+      "options": [
+        {
+          "key": "mild",
+          "label": "Mild"
+        },
+        {
+          "key": "medium",
+          "label": "Medium"
+        },
+        {
+          "key": "hot",
+          "label": "Hot"
+        }
+      ]
+    },
+    {
+      "key": "cuisine",
+      "label": "Cuisine",
+      "match": "any",
+      "options": [
+        {
+          "key": "Asian",
+          "label": "Asian"
+        },
+        {
+          "key": "American",
+          "label": "American"
+        },
+        {
+          "key": "French",
+          "label": "French"
+        },
+        {
+          "key": "Greek",
+          "label": "Greek"
+        },
+        {
+          "key": "Italian",
+          "label": "Italian"
+        },
+        {
+          "key": "Italian-American",
+          "label": "Italian-American"
+        },
+        {
+          "key": "Japanese",
+          "label": "Japanese"
+        },
+        {
+          "key": "Mediterranean",
+          "label": "Mediterranean"
+        },
+        {
+          "key": "Mexican",
+          "label": "Mexican"
+        },
+        {
+          "key": "Middle Eastern",
+          "label": "Middle Eastern"
+        },
+        {
+          "key": "Moroccan",
+          "label": "Moroccan"
+        },
+        {
+          "key": "Sichuan",
+          "label": "Sichuan"
+        },
+        {
+          "key": "Spanish",
+          "label": "Spanish"
+        },
+        {
+          "key": "Thai",
+          "label": "Thai"
+        },
+        {
+          "key": "Vietnamese",
+          "label": "Vietnamese"
+        },
+        {
+          "key": "Asian-American",
+          "label": "Asian-American",
+          "more": true
+        },
+        {
+          "key": "Burmese",
+          "label": "Burmese",
+          "more": true
+        },
+        {
+          "key": "Cajun",
+          "label": "Cajun",
+          "more": true
+        },
+        {
+          "key": "Caribbean",
+          "label": "Caribbean",
+          "more": true
+        },
+        {
+          "key": "Chinese",
+          "label": "Chinese",
+          "more": true
+        },
+        {
+          "key": "Egyptian",
+          "label": "Egyptian",
+          "more": true
+        },
+        {
+          "key": "Filipino",
+          "label": "Filipino",
+          "more": true
+        },
+        {
+          "key": "Indian",
+          "label": "Indian",
+          "more": true
+        },
+        {
+          "key": "Korean",
+          "label": "Korean",
+          "more": true
+        },
+        {
+          "key": "Peruvian",
+          "label": "Peruvian",
+          "more": true
+        },
+        {
+          "key": "Singaporean",
+          "label": "Singaporean",
+          "more": true
+        }
+      ]
+    },
+    {
+      "key": "plan",
+      "label": "Good for",
+      "match": "all",
+      "strict": true,
+      "options": [
+        {
+          "key": "dash",
+          "label": "🩺 DASH"
+        },
+        {
+          "key": "mind",
+          "label": "🧠 MIND"
+        },
+        {
+          "key": "mediterranean",
+          "label": "🫒 Med"
+        },
+        {
+          "key": "tlc",
+          "label": "📉 TLC"
+        },
+        {
+          "key": "heart",
+          "label": "❤️ Heart"
+        },
+        {
+          "key": "diabetes",
+          "label": "🩸 Diabetes"
+        },
+        {
+          "key": "kidney",
+          "label": "🫘 Kidney"
+        },
+        {
+          "key": "lowcarb",
+          "label": "🥑 Low-Carb"
+        },
+        {
+          "key": "lowsugar",
+          "label": "🍬 Low Sugar"
+        },
+        {
+          "key": "balance",
+          "label": "⚖️ Cal-Smart"
+        }
+      ]
+    }
+  ],
   "dishes": [
     {
       "id": "achiote-citrus-wood-fired-chicken",
@@ -208,7 +577,49 @@
         "name": "Inspired by Fresa's Chicken al Carbon",
         "url": "https://www.fresaschicken.com/"
       },
-      "added": "2026-07-03"
+      "added": "2026-07-03",
+      "keywords": [
+        "wood-fired",
+        "al carbon",
+        "family-style",
+        "gluten-free",
+        "date-night",
+        "garden",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "date-night"
+        ],
+        "methods": [
+          "grill",
+          "stove"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Mexican"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "blackened-steak-salad",
@@ -381,7 +792,44 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "steakhouse",
+        "summer",
+        "gluten-free-option",
+        "date-night",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "lowcarb"
+        ]
+      }
     },
     {
       "id": "broccoli-rabe-garlic",
@@ -456,7 +904,59 @@
         "name": "Food Network — Ina Garten",
         "url": "https://www.foodnetwork.com/recipes/ina-garten/broccoli-rabe-with-garlic-recipe-2109135"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "side",
+        "vegan",
+        "gluten-free",
+        "italian",
+        "quick"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "quick"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Italian"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "mediterranean",
+          "tlc",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "broiled-fish-citrus-herbs",
@@ -543,7 +1043,51 @@
         "name": "Whole Foods Market",
         "url": "https://www.wholefoodsmarket.com/recipes/how-cook-broiled-fish-citrus-and-herbs"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "quick",
+        "weeknight",
+        "gluten-free",
+        "dairy-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "quick"
+        ],
+        "methods": [
+          "stove",
+          "broiler"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "balance"
+        ]
+      }
     },
     {
       "id": "sea-bass-citrus-olive-caper",
@@ -637,7 +1181,56 @@
       "source": {
         "name": "Epicurious — Liza Schoenfein"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "quick",
+        "weeknight",
+        "gluten-free",
+        "dairy-free",
+        "date-night"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "quick",
+          "date-night"
+        ],
+        "methods": [
+          "broiler"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "brown-butter-banana-bread",
@@ -756,7 +1349,45 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "dessert",
+        "make-ahead",
+        "fall",
+        "baking"
+      ],
+      "in": {
+        "category": [
+          "dessert"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "methods": [
+          "stove",
+          "oven"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "diabetes",
+          "kidney",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "kidney",
+          "balance"
+        ]
+      }
     },
     {
       "id": "brown-butter-sugar-cookies",
@@ -852,7 +1483,53 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "dessert",
+        "baking",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "dessert"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "methods": [
+          "stove",
+          "oven"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "tlc",
+          "diabetes",
+          "kidney",
+          "balance"
+        ]
+      }
     },
     {
       "id": "sweet-potato-casserole",
@@ -961,7 +1638,52 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "holiday",
+        "thanksgiving",
+        "make-ahead",
+        "vegetarian",
+        "comfort"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "comfort"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "diabetes",
+          "kidney",
+          "balance"
+        ]
+      }
     },
     {
       "id": "burmese-coconut-curry-chicken-udon",
@@ -1126,7 +1848,45 @@
         "name": "Sunbasket",
         "url": "https://sunbasket.com/recipe/burmese-coconut-curry-with-chicken-and-udon-noodles"
       },
-      "added": "2026-08-14"
+      "added": "2026-08-14",
+      "keywords": [
+        "noodle-bowl",
+        "coconut-curry",
+        "comfort",
+        "weeknight",
+        "sun-basket"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "comfort"
+        ],
+        "course": [
+          "soup"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Burmese"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "butter-chicken-murgh-makhani",
@@ -1298,7 +2058,49 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "make-ahead",
+        "comfort",
+        "gluten-free-option"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "comfort"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Asian",
+          "Indian"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "caribbean-jerk-snapper-coconut-rice-black-beans",
@@ -1467,7 +2269,41 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-09-15"
+      "added": "2026-09-15",
+      "keywords": [
+        "spicy",
+        "date-night",
+        "gluten-free-option"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "hot"
+        ],
+        "cuisine": [
+          "Caribbean"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "chicago-deep-dish-half-and-half",
@@ -1700,7 +2536,42 @@
       "source": {
         "name": "Developed with Claude for Stephen"
       },
-      "added": "2026-10-04"
+      "added": "2026-10-04",
+      "keywords": [
+        "chicago-style",
+        "pizza",
+        "weekend-project",
+        "make-ahead",
+        "garden",
+        "crowd-pleaser"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "methods": [
+          "stove",
+          "oven"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Italian-American"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "cedar-plank-brown-sugar-salmon-salad",
@@ -1876,7 +2747,42 @@
         "name": "Inspired by Cafe Blue, Bee Cave/Lakeway, TX (Brown Sugar Salmon Salad)",
         "url": "https://cafebluetx.com"
       },
-      "added": "2026-07-03"
+      "added": "2026-07-03",
+      "keywords": [
+        "restaurant-copycat",
+        "summer",
+        "gluten-free",
+        "date-night",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ]
+      }
     },
     {
       "id": "eggplant-steaks-romesco",
@@ -2005,7 +2911,38 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "vegan",
+        "vegetarian",
+        "garden",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "methods": [
+          "grill",
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Spanish"
+        ],
+        "plan": [
+          "lowcarb",
+          "balance"
+        ]
+      }
     },
     {
       "id": "chicken-ginger-lettuce-wraps",
@@ -2142,7 +3079,56 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "weeknight",
+        "low-carb"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Chinese"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "heart",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "chicken-piccata",
@@ -2269,7 +3255,45 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "date-night",
+        "weeknight",
+        "garden",
+        "lemon"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "date-night"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Italian"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "chicken-shawarma-toum",
@@ -2427,7 +3451,45 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "garden",
+        "date-night",
+        "meal-prep"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "grill",
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Middle Eastern"
+        ],
+        "plan": [
+          "lowcarb",
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "mango-tropical-salsa",
@@ -2555,7 +3617,62 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "salsa",
+        "vegan",
+        "garden",
+        "summer",
+        "no-cook"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "summer"
+        ],
+        "course": [
+          "sauce"
+        ],
+        "methods": [
+          "no-cook"
+        ],
+        "heat": [
+          "hot"
+        ],
+        "cuisine": [
+          "Mexican"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mediterranean",
+          "tlc",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "balance"
+        ]
+      }
     },
     {
       "id": "cioppino-seafood-stew",
@@ -2736,7 +3853,59 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "batch",
+        "date-night",
+        "gluten-free-option",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "seafood"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "date-night"
+        ],
+        "course": [
+          "soup"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Italian-American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "salmon-asparagus-citrus",
@@ -2846,7 +4015,54 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "weeknight",
+        "quick",
+        "gluten-free",
+        "date-night",
+        "garden",
+        "one-pan"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "quick",
+          "one-pan",
+          "date-night"
+        ],
+        "methods": [
+          "grill",
+          "stove",
+          "oven"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "classic-chicken-noodle-soup",
@@ -2999,7 +4215,56 @@
       "source": {
         "name": "Tonight's Menu house recipe"
       },
-      "added": "2026-12-19"
+      "added": "2026-12-19",
+      "keywords": [
+        "comfort",
+        "make-ahead",
+        "winter",
+        "garden",
+        "gluten-free-option"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "comfort"
+        ],
+        "course": [
+          "soup"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "classic-pumpkin-pie",
@@ -3130,7 +4395,43 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "dessert",
+        "fall",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "dessert"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "diabetes",
+          "kidney",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "kidney",
+          "balance"
+        ]
+      }
     },
     {
       "id": "coconut-chicken-soup",
@@ -3259,7 +4560,45 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "cozy",
+        "quick",
+        "garden",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "quick"
+        ],
+        "course": [
+          "soup"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Thai"
+        ],
+        "plan": [
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "creamy-jalapeno-cilantro-salsa",
@@ -3347,7 +4686,66 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "salsa",
+        "dairy-free",
+        "garden",
+        "make-ahead",
+        "spicy"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "course": [
+          "sauce"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "hot"
+        ],
+        "cuisine": [
+          "Mexican"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "crispy-broiled-salmon-charred-broccoli",
@@ -3480,7 +4878,52 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "weeknight",
+        "gluten-free",
+        "date-night",
+        "garden",
+        "one-pan"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "one-pan",
+          "date-night"
+        ],
+        "methods": [
+          "oven",
+          "broiler"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "kale-chips",
@@ -3547,7 +4990,66 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "snack",
+        "vegan",
+        "gluten-free",
+        "make-ahead",
+        "healthy"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "course": [
+          "snack"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "crispy-skin-sea-bass-tomato-jalapeno-confit",
@@ -3696,7 +5198,55 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "summer",
+        "gluten-free",
+        "date-night",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "filipino-chicken-adobo",
@@ -3808,7 +5358,52 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "make-ahead",
+        "one-pan",
+        "gluten-free-option",
+        "batch"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "one-pan",
+          "make-ahead"
+        ],
+        "methods": [
+          "instant-pot"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Filipino"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "crispy-salmon-panzanella",
@@ -3958,7 +5553,42 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-07-09"
+      "added": "2026-07-09",
+      "keywords": [
+        "summer",
+        "garden",
+        "date-night",
+        "weeknight"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "date-night",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "Italian"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "fresh-pumpkin-bread",
@@ -4099,7 +5729,46 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "dessert",
+        "fall",
+        "make-ahead",
+        "baking"
+      ],
+      "in": {
+        "category": [
+          "dessert"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "tlc",
+          "diabetes",
+          "kidney",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "tlc",
+          "kidney",
+          "balance"
+        ]
+      }
     },
     {
       "id": "greek-orzo-salad",
@@ -4234,7 +5903,48 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "summer",
+        "make-ahead",
+        "vegetarian",
+        "garden",
+        "picnic"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "make-ahead",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "Greek"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "kidney",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "greek-salad-with-salmon",
@@ -4367,7 +6077,51 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "summer",
+        "gluten-free",
+        "light",
+        "garden",
+        "weeknight"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "Greek"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "greek-snapper-lemon-orzo-blistered-tomatoes",
@@ -4493,7 +6247,45 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-09-15"
+      "added": "2026-09-15",
+      "keywords": [
+        "weeknight",
+        "garden",
+        "date-night"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "date-night"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "Greek"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "everything-bagel-tuna-horseradish-broccolini",
@@ -4626,7 +6418,58 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "quick",
+        "high-protein",
+        "gluten-free",
+        "date-night",
+        "summer"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "quick",
+          "date-night",
+          "summer"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mediterranean",
+          "tlc",
+          "balance"
+        ]
+      }
     },
     {
       "id": "grilled-fish-tacos-lime-crema",
@@ -4778,7 +6621,49 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "summer",
+        "weeknight",
+        "gluten-free",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "summer"
+        ],
+        "course": [
+          "taco"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Mexican"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "leafy-greens-spicy-garlic-oil",
@@ -4854,7 +6739,64 @@
         "name": "Bon Appétit — Chris Morocco",
         "url": "https://www.bonappetit.com/recipe/leafy-greens-with-spicy-garlic-oil"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "vegan",
+        "gluten-free",
+        "side",
+        "quick",
+        "grill"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "quick"
+        ],
+        "methods": [
+          "grill",
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "grilled-lemon-herb-chicken",
@@ -4973,7 +6915,51 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "summer",
+        "grilling",
+        "gluten-free",
+        "garden",
+        "healthy"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "summer"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "grilled-ny-strip-charred-corn",
@@ -5060,7 +7046,45 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "summer",
+        "date-night",
+        "gluten-free",
+        "cookout",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "grilled-salmon-salad-dijon-balsamic",
@@ -5192,7 +7216,45 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "summer",
+        "gluten-free",
+        "date-night",
+        "garden",
+        "light"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "grilled-shrimp-squash-skewers",
@@ -5293,7 +7355,53 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "summer",
+        "garden",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "seafood"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "summer"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "heart",
+          "kidney",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "grilled-snapper-pineapple-jalapeno-salsa",
@@ -5403,7 +7511,57 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "summer",
+        "garden",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "summer"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Mexican"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "heart",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "steak-stonefruit-salad",
@@ -5537,7 +7695,45 @@
         "name": "Sunbasket",
         "url": "https://sunbasket.com/recipe/grilled-steak-and-peach-salad-with-kale-and-ginger-basil-dressing"
       },
-      "added": "2026-08-14"
+      "added": "2026-08-14",
+      "keywords": [
+        "summer",
+        "stone-fruit",
+        "gluten-free",
+        "date-night",
+        "garden",
+        "sun-basket"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "grill",
+          "stove"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "balance"
+        ]
+      }
     },
     {
       "id": "grove-spicy-ginger-noodles",
@@ -5723,7 +7919,43 @@
       "source": {
         "name": "Inspired by The Grove Wine Bar & Kitchen (Lakeway, TX)"
       },
-      "added": "2026-10-24"
+      "added": "2026-10-24",
+      "keywords": [
+        "copycat",
+        "weeknight",
+        "vegan",
+        "gluten-free",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "hainanese-chicken-rice",
@@ -5879,7 +8111,44 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "comfort",
+        "gluten-free-option",
+        "batch"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "comfort"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Singaporean"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "herb-butter-swordfish",
@@ -5990,7 +8259,51 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "date-night",
+        "gluten-free",
+        "garden",
+        "summer"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "methods": [
+          "grill",
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "diabetes",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "herbed-pilaf-green-beans-jammy-egg",
@@ -6109,7 +8422,52 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "weeknight",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "French"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "kidney",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "korean-gochujang-salmon-bok-choy",
@@ -6246,7 +8604,50 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "weeknight",
+        "gluten-free-option",
+        "spicy",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "methods": [
+          "stove",
+          "broiler"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Asian",
+          "Korean"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "balance"
+        ]
+      }
     },
     {
       "id": "lemon-caper-deviled-eggs",
@@ -6351,7 +8752,62 @@
         "name": "Food Network — Katie Lee Biegel",
         "url": "https://www.foodnetwork.com/recipes/katie-lee/lemon-caper-deviled-eggs-12342896"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "appetizer",
+        "make-ahead",
+        "gluten-free",
+        "party",
+        "spring"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "course": [
+          "snack"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "lemongrass-chicken-noodle-bowls",
@@ -6487,7 +8943,52 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "summer",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "summer"
+        ],
+        "methods": [
+          "grill",
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Vietnamese"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "balance"
+        ]
+      }
     },
     {
       "id": "linguine-alle-vongole",
@@ -6595,7 +9096,48 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "date-night",
+        "weeknight",
+        "seafood"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "seafood"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "date-night"
+        ],
+        "course": [
+          "pasta"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Italian"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "pumpkin-spice-pepitas",
@@ -6667,7 +9209,64 @@
         "name": "Eating Bird Food — Brittany Mullins",
         "url": "https://www.eatingbirdfood.com/roasted-pumpkin-seeds/"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "snack",
+        "fall",
+        "vegan",
+        "gluten-free",
+        "make-ahead",
+        "meal-prep"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "course": [
+          "snack"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "mediterranean-tuna-blistered-tomatoes",
@@ -6763,7 +9362,58 @@
         "name": "SideChef — The Fit Mediterranean",
         "url": "https://www.sidechef.com/recipes/9991/fresh_tuna_fillet_with_mediterranean_sauce/"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "quick",
+        "weeknight",
+        "one-pan",
+        "gluten-free",
+        "dairy-free",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "quick",
+          "one-pan"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "heart",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "mediterranean-veg",
@@ -6914,7 +9564,45 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "vegetarian",
+        "make-ahead",
+        "meal-prep",
+        "garden",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "kidney",
+          "balance"
+        ]
+      }
     },
     {
       "id": "miso-black-cod-bok-choy",
@@ -7083,7 +9771,47 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "make-ahead",
+        "date-night",
+        "umami",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "date-night"
+        ],
+        "methods": [
+          "grill",
+          "broiler"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Japanese"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "miso-glazed-eggplant-sesame-rice",
@@ -7188,7 +9916,51 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "weeknight",
+        "summer"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "summer"
+        ],
+        "methods": [
+          "stove",
+          "broiler"
+        ],
+        "cuisine": [
+          "Asian",
+          "Japanese"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "tlc",
+          "kidney"
+        ]
+      }
     },
     {
       "id": "moroccan-chicken-tagine",
@@ -7361,7 +10133,53 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "make-ahead",
+        "one-pan",
+        "batch",
+        "gluten-free-option"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "one-pan",
+          "make-ahead"
+        ],
+        "methods": [
+          "stove",
+          "oven",
+          "instant-pot"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Moroccan"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "moroccan-vegetable-tagine-apricots",
@@ -7526,7 +10344,50 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "weeknight",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "make-ahead"
+        ],
+        "methods": [
+          "stove",
+          "instant-pot"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Moroccan"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "kidney",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "tlc",
+          "kidney"
+        ]
+      }
     },
     {
       "id": "orzo-bowls-broccoli-sundried-tomato-pistou",
@@ -7658,7 +10519,54 @@
         "name": "Sunbasket (pistou adapted from Cairncrest Farm)",
         "url": "https://sunbasket.com/recipe/orzo-bowls-with-broccoli-sun-dried-tomatoes-and-pistou"
       },
-      "added": "2026-08-05"
+      "added": "2026-08-05",
+      "keywords": [
+        "vegetarian",
+        "weeknight",
+        "garden",
+        "meatless-monday"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "course": [
+          "pasta"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "kidney",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "pan-seared-halibut-corn-succotash",
@@ -7786,7 +10694,43 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "summer",
+        "gluten-free",
+        "date-night",
+        "garden",
+        "one-pan"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "one-pan",
+          "date-night",
+          "summer"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "peruvian-pollo-a-la-brasa",
@@ -7936,7 +10880,47 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "garden",
+        "gluten-free-option",
+        "batch",
+        "date-night"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "grill",
+          "oven"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Peruvian"
+        ],
+        "plan": [
+          "lowcarb",
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "poached-cod-tomato-saffron",
@@ -8038,7 +11022,60 @@
       "source": {
         "name": "Epicurious / Bon Appétit — Alison Roman"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "weeknight",
+        "one-pan",
+        "gluten-free",
+        "dairy-free",
+        "date-night"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "one-pan",
+          "date-night"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "heart",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "reverse-sear-ny-strip",
@@ -8160,7 +11197,47 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "steakhouse",
+        "date-night",
+        "gluten-free",
+        "garden",
+        "low-carb"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "stove",
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "lowcarb",
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "roasted-fennel-olives-garlic",
@@ -8237,7 +11314,57 @@
       "source": {
         "name": "Epicurious — Molly Stevens"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "side",
+        "vegan",
+        "gluten-free",
+        "roasted",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "stuffed-poblanos-cilantro-lime-rice",
@@ -8364,7 +11491,54 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "garden",
+        "weeknight"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "methods": [
+          "stove",
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Mexican"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "kidney",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "roasted-salmon-broccoli-almond-date-tapenade",
@@ -8496,7 +11670,57 @@
         "name": "Sunbasket",
         "url": "https://sunbasket.com/recipe/roasted-salmon-and-broccoli-with-almond-date-tapenade"
       },
-      "added": "2026-09-17"
+      "added": "2026-09-17",
+      "keywords": [
+        "sheet-pan",
+        "one-pan",
+        "gluten-free",
+        "dairy-free",
+        "weeknight",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "one-pan",
+          "make-ahead"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "diabetes"
+        ]
+      }
     },
     {
       "id": "salata-baladi-cumin-vinaigrette",
@@ -8627,7 +11851,69 @@
       "source": {
         "name": "Inspired by the baladi salad at KG BBQ, Austin"
       },
-      "added": "2026-11-29"
+      "added": "2026-11-29",
+      "keywords": [
+        "quick",
+        "summer",
+        "weeknight",
+        "vegan",
+        "gluten-free",
+        "garden",
+        "side",
+        "bbq"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "quick",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "stove",
+          "no-cook"
+        ],
+        "cuisine": [
+          "Egyptian"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "seared-scallops-potato-puree",
@@ -8732,7 +12018,41 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "date-night",
+        "gluten-free",
+        "elegant"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "seafood"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "French"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "serrano-chicken-lemon-tahini-tapenade",
@@ -8896,7 +12216,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "date-night",
+        "garden",
+        "meal-prep"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "stove",
+          "oven"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Mediterranean"
+        ],
+        "plan": [
+          "tlc",
+          "diabetes"
+        ]
+      }
     },
     {
       "id": "brown-sugar-paprika-salmon-broccolini",
@@ -8996,7 +12349,52 @@
       "source": {
         "name": "Adapted from Stephen's weeknight cooking notes"
       },
-      "added": "2026-09-04"
+      "added": "2026-09-04",
+      "keywords": [
+        "weeknight",
+        "one-pan",
+        "gluten-free",
+        "quick",
+        "healthy"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight",
+          "quick",
+          "one-pan"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "balance"
+        ]
+      }
     },
     {
       "id": "sichuan-beef-noodle-soup",
@@ -9191,7 +12589,51 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "make-ahead",
+        "batch-cooking",
+        "spicy",
+        "comfort",
+        "leftovers"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "comfort"
+        ],
+        "course": [
+          "soup"
+        ],
+        "methods": [
+          "stove",
+          "instant-pot"
+        ],
+        "heat": [
+          "hot"
+        ],
+        "cuisine": [
+          "Asian",
+          "Sichuan"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "slow-roasted-cod-melted-leeks",
@@ -9289,7 +12731,54 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "date-night",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "stove",
+          "oven"
+        ],
+        "cuisine": [
+          "French"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "heart",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "chicken-tinga-tacos",
@@ -9461,7 +12950,44 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "taco-night",
+        "make-ahead",
+        "garden",
+        "spicy"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead"
+        ],
+        "course": [
+          "taco"
+        ],
+        "methods": [
+          "stove",
+          "sous-vide"
+        ],
+        "heat": [
+          "hot"
+        ],
+        "cuisine": [
+          "Mexican"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean"
+        ]
+      }
     },
     {
       "id": "snapper-en-papillote-fennel-couscous",
@@ -9585,7 +13111,54 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-09-15"
+      "added": "2026-09-15",
+      "keywords": [
+        "weeknight",
+        "garden",
+        "date-night",
+        "one-packet"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "date-night"
+        ],
+        "methods": [
+          "oven"
+        ],
+        "cuisine": [
+          "French"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "snapper-veracruz-white-rice",
@@ -9736,7 +13309,49 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-09-15"
+      "added": "2026-09-15",
+      "keywords": [
+        "weeknight",
+        "saucy",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Mexican"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "sous-vide-chicken-marsala-brussels-sprout-salad",
@@ -9935,7 +13550,43 @@
       "source": {
         "name": "Stephen's recipe notes"
       },
-      "added": "2026-11-28"
+      "added": "2026-11-28",
+      "keywords": [
+        "date-night",
+        "fall",
+        "garden",
+        "gluten-free-option"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "stove",
+          "sous-vide",
+          "no-cook"
+        ],
+        "cuisine": [
+          "Italian-American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "diabetes",
+          "lowcarb"
+        ]
+      }
     },
     {
       "id": "sous-vide-halibut-cucumber-herb-salad",
@@ -10050,7 +13701,56 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "keywords": [
+        "date-night",
+        "summer",
+        "garden",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "methods": [
+          "sous-vide"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "heart",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "sous-vide-salmon-brown-butter-citrus",
@@ -10200,7 +13900,39 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "date-night",
+        "elegant",
+        "make-ahead",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "date-night"
+        ],
+        "methods": [
+          "stove",
+          "sous-vide"
+        ],
+        "cuisine": [
+          "French"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "sous-vide-salmon-romesco-blackened-brussels",
@@ -10366,7 +14098,46 @@
       "source": {
         "name": "Stephen's recipe notes"
       },
-      "added": "2026-11-27"
+      "added": "2026-11-27",
+      "keywords": [
+        "date-night",
+        "elegant",
+        "gluten-free-option",
+        "garden",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "date-night"
+        ],
+        "methods": [
+          "grill",
+          "stove",
+          "oven",
+          "sous-vide"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Spanish"
+        ],
+        "plan": [
+          "lowcarb",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "soy-hoisin-steak-kebabs",
@@ -10516,7 +14287,43 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "summer",
+        "date-night",
+        "cookout",
+        "garden",
+        "make-ahead"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "date-night",
+          "summer"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Asian-American"
+        ],
+        "plan": [
+          "lowcarb"
+        ]
+      }
     },
     {
       "id": "spice-crusted-salmon-asparagus",
@@ -10637,7 +14444,57 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-07-09"
+      "added": "2026-07-09",
+      "keywords": [
+        "make-ahead",
+        "sheet-pan",
+        "gluten-free",
+        "dairy-free",
+        "date-night",
+        "garden",
+        "one-pan"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "one-pan",
+          "make-ahead",
+          "date-night"
+        ],
+        "methods": [
+          "oven",
+          "broiler"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "sriracha-honey-salmon-kale-chips",
@@ -10771,7 +14628,49 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "sweet-heat",
+        "date-night",
+        "gluten-free-option",
+        "make-ahead",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "date-night"
+        ],
+        "methods": [
+          "grill",
+          "sous-vide"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Asian"
+        ],
+        "plan": [
+          "lowcarb",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "balance"
+        ]
+      }
     },
     {
       "id": "steak-au-poivre",
@@ -10877,7 +14776,46 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "date-night",
+        "steakhouse",
+        "gluten-free"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "date-night"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "French"
+        ],
+        "plan": [
+          "diabetes",
+          "lowcarb",
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowcarb",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "summer-pasta",
@@ -11001,7 +14939,42 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "summer",
+        "vegetarian",
+        "garden",
+        "date-night",
+        "meatless"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "course": [
+          "pasta"
+        ],
+        "methods": [
+          "stove",
+          "oven"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Italian"
+        ]
+      }
     },
     {
       "id": "sweet-sour-eggplant-wraps",
@@ -11158,7 +15131,41 @@
         "name": "Sunbasket",
         "url": "https://sunbasket.com/recipe/sweet-and-sour-eggplant-wraps-with-spiced-cashews-and-bok-choy-slaw"
       },
-      "added": "2026-08-14"
+      "added": "2026-08-14",
+      "keywords": [
+        "vegan",
+        "vegetarian",
+        "meatless",
+        "weeknight",
+        "handheld",
+        "sun-basket"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian"
+        ],
+        "plan": [
+          "balance"
+        ]
+      }
     },
     {
       "id": "thai-crying-tiger-beef-salad",
@@ -11319,7 +15326,54 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "summer",
+        "gluten-free-option",
+        "date-night",
+        "garden",
+        "spicy"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "45-60"
+        ],
+        "tags": [
+          "date-night",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "grill"
+        ],
+        "heat": [
+          "hot"
+        ],
+        "cuisine": [
+          "Asian",
+          "Thai"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "balance"
+        ]
+      }
     },
     {
       "id": "thai-red-curry-crispy-tofu",
@@ -11458,7 +15512,41 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "vegan",
+        "vegetarian",
+        "garden",
+        "gluten-free-option"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Asian",
+          "Thai"
+        ],
+        "plan": [
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "tilapia-piccata-fettuccine-broccoli",
@@ -11594,7 +15682,41 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "date-night",
+        "weeknight",
+        "lemon",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "Seafood",
+          "fish"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "date-night"
+        ],
+        "course": [
+          "pasta"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "Italian"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "italian-chicken-pasta",
@@ -11692,7 +15814,46 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "weeknight",
+        "date-night",
+        "garden",
+        "summer"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "chicken"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "weeknight",
+          "date-night",
+          "summer"
+        ],
+        "course": [
+          "pasta"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "Italian"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "vegetarian-mapo-tofu",
@@ -11828,7 +15989,51 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "vegetarian",
+        "spicy",
+        "weeknight"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "weeknight"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "hot"
+        ],
+        "cuisine": [
+          "Asian",
+          "Sichuan"
+        ],
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "mind",
+          "mediterranean",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "red-beans-and-rice",
@@ -11991,7 +16196,56 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "vegetarian",
+        "comfort",
+        "make-ahead",
+        "budget",
+        "garden"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "over-60"
+        ],
+        "tags": [
+          "make-ahead",
+          "comfort"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "medium"
+        ],
+        "cuisine": [
+          "Cajun"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "vietnamese-shaking-beef",
@@ -12136,7 +16390,43 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "date-night",
+        "quick",
+        "gluten-free-option",
+        "stir-fry"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "beef"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "quick",
+          "date-night"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "heat": [
+          "mild"
+        ],
+        "cuisine": [
+          "Asian",
+          "Vietnamese"
+        ],
+        "plan": [
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "watercress-salad-mustard-vinaigrette",
@@ -12214,7 +16504,64 @@
         "name": "Bon Appétit",
         "url": "https://www.bonappetit.com/recipe/watercress-salad-with-mustard-vinaigrette"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "keywords": [
+        "no-cook",
+        "quick",
+        "vegan",
+        "gluten-free",
+        "side",
+        "spring"
+      ],
+      "in": {
+        "category": [
+          "side"
+        ],
+        "protein": [
+          "vegan"
+        ],
+        "time": [
+          "under-30"
+        ],
+        "tags": [
+          "quick"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "no-cook"
+        ],
+        "cuisine": [
+          "American"
+        ],
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "dash",
+          "mind",
+          "mediterranean",
+          "tlc",
+          "heart",
+          "diabetes",
+          "kidney",
+          "lowcarb",
+          "lowsugar",
+          "balance"
+        ]
+      }
     },
     {
       "id": "wild-mushroom-risotto",
@@ -12338,7 +16685,42 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "keywords": [
+        "vegetarian",
+        "comfort",
+        "garden",
+        "date-night"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "date-night",
+          "comfort"
+        ],
+        "methods": [
+          "stove"
+        ],
+        "cuisine": [
+          "Italian"
+        ],
+        "plan": [
+          "lowsugar"
+        ]
+      },
+      "in_strict": {
+        "plan": [
+          "lowsugar"
+        ]
+      }
     },
     {
       "id": "zaatar-fattoush-salad",
@@ -12529,7 +16911,43 @@
         "name": "Inspired by Za'atar (San Francisco)",
         "url": "https://www.zaatarsf.com/menu"
       },
-      "added": "2026-07-09"
+      "added": "2026-07-09",
+      "keywords": [
+        "vegetarian",
+        "summer",
+        "make-ahead",
+        "garden",
+        "mezze",
+        "meatless"
+      ],
+      "in": {
+        "category": [
+          "main"
+        ],
+        "protein": [
+          "vegetarian"
+        ],
+        "time": [
+          "30-45"
+        ],
+        "tags": [
+          "make-ahead",
+          "summer"
+        ],
+        "course": [
+          "salad"
+        ],
+        "methods": [
+          "oven",
+          "no-cook"
+        ],
+        "cuisine": [
+          "Middle Eastern"
+        ],
+        "plan": [
+          "balance"
+        ]
+      }
     }
   ]
 }

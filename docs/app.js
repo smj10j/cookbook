@@ -5,10 +5,10 @@
 import {
   esc, inlineMd, cap, fmtMin,
   clampServes,
-  formatShoppingList, recipeMatches, searchSuggestions, cuisineChipValues, proteinChipValues, shopSectionsForRecipe,
+  formatShoppingList, recipeMatches, searchSuggestions, shopSectionsForRecipe,
   hashForKind, parseHash, nutritionPanelHtml, EATING_PLANS, buildPlanVerdicts,
   encodeRouteQuery, decodeRouteQuery, activeFilterEntries, SORTS, sortRecipes, laneFor,
-  FOOD_OCCASIONS, occasionLabel, splitCuisineChips, SHELVES, buildShelves, groupByAisle, buildAisleList,
+  SHELVES, buildShelves, groupByAisle, buildAisleList, filterGroups, shownFilterGroup,
   recipeVariants, applyVariantToSections, variantLabel, variantTitle, variantsConflict, combineVariants,
   isIOSSafari,
 } from './lib.js';
@@ -50,9 +50,6 @@ const state = {
   showAll: false,          // Food: the flat "everything in one list" view instead of shelves
   displayList: [],         // what's on screen, in screen order — the reader pages through this
 };
-
-// Curated flavor tags that become the Drinks "Flavor" filter (kept tight on purpose).
-const DRINK_FLAVORS = ['citrusy', 'tropical', 'creamy', 'fruity', 'herbal', 'smoky', 'spicy', 'dessert', 'refreshing', 'boozy'];
 
 const SELECT_KEY = 'tm-selected';
 const FORMAT_KEY = 'tm-copyformat';
@@ -229,48 +226,15 @@ function setDate() {
 }
 
 // ── filters ─────────────────────────────────────────────────────────────────
-// Lane colour for a Protein chip (umbrella "seafood" + both sea lanes share fish blue).
-const PROTEIN_LANE = { Seafood: 'fish', seafood: 'fish', fish: 'fish', chicken: 'chicken', beef: 'beef', vegetarian: 'veg', vegan: 'veg' };
-
+// Which groups there are, their chips and labels come from filterGroups (lib.js), the one
+// definition the build also publishes in docs/aura.json. Only what is open and pressed is here.
 function buildFilters() {
-  const { data } = state;
-  const kindRecipes = state.all.filter((r) => (r.kind || 'food') === state.kind);
-  const present = (vocab, pluck) => {
-    const found = new Set();
-    kindRecipes.forEach((r) => [].concat(pluck(r)).filter((v) => v != null).forEach((v) => found.add(v)));
-    return vocab.filter((v) => found.has(v));
-  };
-  const tagsPresent = new Set(kindRecipes.flatMap((r) => r.tags || []));
-  // "Good for" (eating plans) applies to both kinds. Tap cycle per chip:
-  // off -> great+okay -> great-only (✓) -> off. Selections AND together.
-  const planGroup = { key: 'plan', label: 'Good for', values: EATING_PLANS.map((p) => p.id), labelFor: (id) => `${PLAN_BY_ID[id].icon} ${PLAN_BY_ID[id].short}` };
-  const cuisines = splitCuisineChips(cuisineChipValues(kindRecipes, data.cuisineGroups || {}), kindRecipes, data.cuisineGroups || {});
+  const groups = filterGroups(state.all, state.data, state.kind);
   // Keep the long tail open while one of its cuisines is selected, so it stays visible.
-  const moreOpen = state.cuisineMore || cuisines.more.some((v) => state.filters.cuisine.has(v));
-  const groups = state.kind === 'drink'
-    ? [
-        { key: 'base', label: 'Base', values: present(data.vocab.base, (r) => r.base), labelFor: (v) => data.meta.base[v]?.label || cap(v) },
-        { key: 'family', label: 'Style', values: present(data.vocab.family, (r) => r.family), labelFor: (v) => data.meta.family[v]?.label || cap(v) },
-        { key: 'strength', label: 'Strength', values: present(data.vocab.strength, (r) => r.strength), labelFor: (v) => data.meta.strength[v]?.label || cap(v) },
-        { key: 'tags', label: 'Flavor', values: DRINK_FLAVORS.filter((f) => tagsPresent.has(f)), labelFor: cap },
-        { key: 'heat', label: 'Heat', values: present(data.vocab.heat, (r) => r.heat).filter((h) => h !== 'none'), labelFor: cap },
-        planGroup,
-      ]
-    : [
-        { key: 'category', label: 'Course', values: present(data.vocab.category, (r) => r.category), labelFor: cap },
-        { key: 'protein', label: 'Protein', values: proteinChipValues(kindRecipes, data.vocab.protein, data.proteinGroups || {}), labelFor: (v) => data.meta.protein[v]?.label || cap(v), lane: (v) => PROTEIN_LANE[v] },
-        { key: 'time', label: 'Time', values: data.timeBuckets.map((b) => b.key), labelFor: (k) => data.timeBuckets.find((b) => b.key === k).label },
-        { key: 'tags', label: 'Occasion', values: FOOD_OCCASIONS.filter((t) => tagsPresent.has(t)), labelFor: occasionLabel },
-        { key: 'course', label: 'Dish', values: present(data.vocab.course, (r) => r.course).filter((c) => !['main', 'side', 'dessert'].includes(c)), labelFor: cap },
-        { key: 'methods', label: 'Method', values: present(data.vocab.methods, (r) => r.methods), labelFor: (v) => data.meta.method[v]?.label || cap(v) },
-        { key: 'heat', label: 'Heat', values: present(data.vocab.heat, (r) => r.heat).filter((h) => h !== 'none'), labelFor: cap },
-        { key: 'cuisine', label: 'Cuisine', values: moreOpen ? [...cuisines.primary, ...cuisines.more] : cuisines.primary,
-          labelFor: (v) => v, more: !moreOpen && cuisines.more.length ? cuisines.more.length : 0 },
-        planGroup,
-      ];
+  const open = (g) => state.cuisineMore || (g.more || []).some((v) => state.filters[g.key].has(v));
   state.filterLabels = Object.fromEntries(groups.map((g) => [g.key, g.labelFor]));
   $('#filter-groups').innerHTML = groups
-    .filter((g) => g.values.length > 1 || g.key === 'time')
+    .map((g) => shownFilterGroup(g, open(g))).filter(Boolean)
     .map((g) => `
     <div class="filter-group" data-group="${g.key}">
       <span class="filter-group-label">${g.label}</span>
