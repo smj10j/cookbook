@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { auraFeed, splitLine, AISLE_NAMES, LIMITS } from '../scripts/lib/aura.mjs';
+import { auraFeed, splitLine, AISLE_NAMES, LIMITS, sure } from '../scripts/lib/aura.mjs';
 import { AISLES, EATING_PLANS, buildPlanVerdicts, filterGroups, recipeMatches, shownFilterGroup } from '../docs/lib.js';
 
 const docs = join(dirname(fileURLToPath(import.meta.url)), '..', 'docs');
@@ -263,6 +263,9 @@ test('aura feed: the filter groups a small menu would show on the page, and the 
     ['b', ['summer'], { category: ['side'], protein: ['vegan'], time: ['30-45'], tags: ['summer'], methods: ['no-cook'], cuisine: ['Mexican'] }, undefined],
     ['c', ['quick'], { category: ['main'], protein: ['beef'], time: ['over-60'], tags: ['quick'], methods: ['stove'], heat: ['mild'], cuisine: ['Asian', 'Thai'] }, undefined],
   ]);
+  // The same dish on a thin estimate is under no plan, as its page shows no verdict for it.
+  const thin = auraFeed([{ ...a, nutrition: { ...a.nutrition, confidence: 'medium' } }], () => false).dishes[0];
+  assert.ok(!sure({ nutrition: { confidence: 'medium' } }) && !('plan' in thin.in) && !('in_strict' in thin), JSON.stringify([thin.in, thin.in_strict]));
 });
 
 test('aura feed: a chip whose key is not a short plain word is left out, and the lists are capped', () => {
@@ -315,7 +318,7 @@ test('aura feed: the filter groups are the ones the page shows, under its labels
 
 test('aura feed: a dish is under a chip exactly when the page\'s recipeMatches passes it for that chip alone', () => {
   const food = recipes.filter((r) => r.kind !== 'drink');
-  const page = { ...site, planVerdicts: buildPlanVerdicts(food) };
+  const page = { ...site, planVerdicts: buildPlanVerdicts(food.filter(sure)) }; // as the dish's page: only on a high-confidence estimate
   for (const g of feed.filters) for (const o of g.options) {
     const passes = (mode) => food.filter((r) => recipeMatches(r, { ...chosen(g, o.key, mode), planVerdicts: page.planVerdicts })).map((r) => r.slug);
     const under = feed.dishes.filter((d) => d.in?.[g.key]?.includes(o.key)).map((d) => d.id);

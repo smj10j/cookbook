@@ -173,11 +173,15 @@ function found(r, filters, page) {
   return Object.fromEntries(Object.entries(fields).filter(([, v]) => Object.keys(v).length));
 }
 
+export const sure = (r) => r?.nutrition?.confidence === 'high';
+
 // `hasFile(path)` says whether a picture exists beside the published file.
 export function auraFeed(recipes, hasFile) {
   const food = recipes.filter((r) => r.kind !== 'drink').slice(0, LIMITS.dishes);
   const filters = filtersFor(food);
-  const page = { ...SITE, planVerdicts: buildPlanVerdicts(food) };
+  // The page judges a dish against an eating plan only on a high-confidence estimate (a thin
+  // one leans every limit toward "fits"): a dish without one is under no plan here either.
+  const page = { ...SITE, planVerdicts: buildPlanVerdicts(food.filter(sure)) };
   const dishes = food.map((r) => {
     const about = fit(r.tagline, LIMITS.about);
     return {
