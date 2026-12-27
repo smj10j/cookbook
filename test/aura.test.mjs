@@ -18,14 +18,19 @@ test('aura feed: every food recipe, no drinks, inside the size limits', () => {
   assert.ok(Buffer.byteLength(JSON.stringify(feed, null, 2)) < 2_000_000);
 });
 
+const text = (s, max, where) => {
+  assert.ok(typeof s === 'string' && s && s.length <= max, `${where}: "${s}"`);
+  assert.doesNotMatch(s, /\p{C}|<\/?[a-z]|\*\S|&[a-z]+;|\]\(/iu, `${where}: not plain text`);
+};
+// What a dish always had, and what the dish's page adds: all of the second list is optional.
+const BASE = ['id', 'title', 'about', 'picture', 'serves', 'minutes', 'tags', 'buy', 'steps'];
+const MORE = ['description', 'note', 'prep', 'cook', 'difficulty', 'course', 'category', 'protein', 'cuisine', 'methods', 'heat',
+  'occasions', 'ingredients', 'tips', 'goes_with', 'source', 'added', 'updated', 'step_sections', 'extras'];
+
 test('aura feed: every dish has the agreed shape', () => {
-  const text = (s, max, where) => {
-    assert.ok(typeof s === 'string' && s && s.length <= max, `${where}: "${s}"`);
-    assert.doesNotMatch(s, /\p{C}|<\/?[a-z]|\*\S|&[a-z]+;|\]\(/iu, `${where}: not plain text`);
-  };
   const aisles = new Set(Object.values(AISLE_NAMES));
   for (const d of feed.dishes) {
-    assert.deepEqual(Object.keys(d).filter((k) => !['about', 'picture'].includes(k)),
+    assert.deepEqual(Object.keys(d).filter((k) => !['about', 'picture', ...MORE].includes(k)),
       ['id', 'title', 'serves', 'minutes', 'tags', 'buy', 'steps'], d.id);
     text(d.title, LIMITS.title, d.id);
     if ('about' in d) text(d.about, LIMITS.about, d.id);
@@ -83,4 +88,159 @@ test('aura feed: what the shopping list leaves unchecked is marked `have`, and n
   // Every dish in the real feed: `have` is true or absent, and what is marked is what classify() calls pantry.
   for (const dish of feed.dishes) for (const b of dish.buy) assert.ok(b.have === undefined || b.have === true, `${dish.id}: ${b.words}`);
   assert.ok(feed.dishes.some((dish) => dish.buy.some((b) => b.have)), 'no dish has a staple');
+});
+
+// A recipe with everything the dish's page shows, and what the feed says of it.
+const everything = () => ({
+  kind: 'food', slug: 'z', title: 'Grilled Fish Tacos', tagline: 'Short.', pitch: 'A *long* pitch,\nover two lines.', headnote: 'A closing note.',
+  category: 'main', course: 'taco', protein: 'seafood', cuisine: 'Mexican', difficulty: 'easy', heat: 'medium', methods: ['grill', 'sous-vide'],
+  serves: 2, times: { prep: 10, cook: 15, total: 40 }, tags: ['quick', 'date-night', 'nonsense'],
+  ingredients: [{ section: 'Fish & rub', items: ['2 cod fillets (about 6 oz each)', '1 tsp *smoked* paprika'] }, { section: null, items: ['2 limes'] }],
+  steps: [{ section: 'Cook', items: ['Grill.'] }], tips: ['Rest it *briefly*.', 'Serve hot.'],
+  extras: [{ label: 'From the garden', note: 'Cilantro.' }, { label: 'Pairs with', note: 'A cold lager. Warm tortillas on the side.' }],
+  source: { name: 'A Cookbook', url: 'https://example.com/fish' }, created: '2026-07-03T00:00:00.000Z', updated: '2026-07-06T00:00:00.000Z',
+});
+const dish = (r) => auraFeed([r], () => false).dishes[0];
+
+test('aura feed: a recipe with everything yields every new field, after the old ones', () => {
+  const d = dish(everything());
+  assert.deepEqual(Object.keys(d), BASE.filter((k) => k !== 'picture').concat(MORE));
+  assert.deepEqual(Object.fromEntries(MORE.map((k) => [k, d[k]])), {
+    description: 'A long pitch, over two lines.', note: 'A closing note.', prep: 10, cook: 15, difficulty: 'Easy',
+    course: 'Taco', category: 'Main', protein: 'Shellfish', cuisine: 'Mexican',
+    methods: ['Grill', 'Sous Vide'], heat: 'Medium', occasions: ['Quick', 'Date night'],
+    ingredients: [{ heading: 'Fish & rub', lines: ['2 cod fillets (about 6 oz each)', '1 tsp smoked paprika'] }, { lines: ['2 limes'] }],
+    tips: ['Rest it briefly.', 'Serve hot.'], goes_with: ['A cold lager.', 'Warm tortillas on the side.'],
+    source: { name: 'A Cookbook', url: 'https://example.com/fish' }, added: '2026-07-03', updated: '2026-07-06',
+    step_sections: [{ heading: 'Cook', count: 1 }],
+    extras: [{ label: 'From the garden', note: 'Cilantro.' }, { label: 'Pairs with', note: 'A cold lager. Warm tortillas on the side.' }],
+  });
+  // The old fields say what they said before.
+  assert.deepEqual([d.id, d.title, d.about, d.serves, d.minutes, d.tags, d.steps],
+    ['z', 'Grilled Fish Tacos', 'Short.', 2, 40, ['Main', 'Taco', 'Shellfish', 'Mexican', 'Quick', 'Date night'], ['Grill.']]);
+  // The build hands over a Date where the published recipes.json has a string: the day is the same.
+  assert.equal(dish({ ...everything(), created: new Date('2026-07-03T00:00:00.000Z') }).added, '2026-07-03');
+});
+
+test('aura feed: a recipe with none of it yields none of the new keys', () => {
+  const bare = { kind: 'food', slug: 'bare', title: 'Bare', serves: 2, times: { total: 5 }, tags: [], ingredients: [], steps: [{ items: ['Stir.'] }] };
+  assert.deepEqual(dish(bare), { id: 'bare', title: 'Bare', serves: 2, minutes: 5, tags: [], buy: [], steps: ['Stir.'] });
+  // Present but empty is the same as absent: no empty strings, no empty lists, no nulls, no zeros.
+  const empty = { ...bare, pitch: ' ', times: { prep: 0, cook: 0, total: 5 }, difficulty: '', heat: 'none', methods: [], cuisine: '',
+    ingredients: [{ section: 'Nothing', items: [] }], tips: [' '], extras: [{ label: 'Pairs with', note: '' }, { label: '', note: 'Cod.' }],
+    source: { name: '', url: 'https://example.com/' }, created: 'last summer' };
+  assert.deepEqual(Object.keys(dish(empty)), Object.keys(dish(bare)));
+  for (const created of ['2026-13-45', '2026-02-31', '03/07/2026', 20260703, new Date('nonsense'), null]) {
+    assert.ok(!('added' in dish({ ...bare, created })), String(created));
+  }
+});
+
+test('aura feed: step_sections groups the flat steps the way the page does, and only when it has headings', () => {
+  const of = (steps) => dish({ ...everything(), steps });
+  const items = (n) => Array.from({ length: n }, (_, i) => `Step ${i + 1}.`);
+  assert.ok(!('step_sections' in of([{ section: null, items: items(3) }])));
+  assert.deepEqual(of([{ items: items(1) }, { section: 'Sauce', items: items(2) }]).step_sections, [{ count: 1 }, { heading: 'Sauce', count: 2 }]);
+  // Steps past the limit are dropped from the counts too, and so is a section left with none.
+  const d = of([{ section: 'A', items: items(LIMITS.steps - 1) }, { section: 'B', items: items(5) }, { section: 'C', items: items(5) }]);
+  assert.deepEqual(d.step_sections, [{ heading: 'A', count: LIMITS.steps - 1 }, { heading: 'B', count: 1 }]);
+  assert.equal(d.steps.length, LIMITS.steps);
+});
+
+test('aura feed: new text is cut at a word, counts are capped, an unsafe link is left out', () => {
+  const many = (n, s = 'word') => Array.from({ length: n }, (_, i) => `${s} ${i + 1}`);
+  const long = (n) => 'several plain words '.repeat(Math.ceil(n / 20) + 1);
+  const d = dish({ ...everything(), pitch: long(1500), headnote: long(LIMITS.note), cuisine: 'A cuisine with a very long name', methods: ['grill', 'stove', 'oven', 'broiler', 'smoker', 'no-cook'],
+    ingredients: [{ section: long(60), items: [long(160), ...many(44, '1 lime')] }, ...many(13).map((section) => ({ section, items: ['1 lime'] }))],
+    tips: [long(400), ...many(12, 'Tip')], extras: [{ label: 'Pairs with', note: `${long(LIMITS.goes).trim()}. ${many(8, 'Bread').join('. ')}.` }],
+    source: { name: long(80), url: 'http://example.com/fish' } });
+  const cut = (s, max) => assert.ok(s.length <= max && /several…$|plain…$|words…$/.test(s), `${s.length} > ${max}: "${s}"`);
+  cut(d.description, LIMITS.description);
+  cut(d.note, LIMITS.note);
+  assert.equal(d.cuisine, 'A cuisine with a very…');
+  assert.deepEqual(d.methods, ['Grill', 'Stove', 'Oven', 'Broiler']);
+  assert.equal(d.ingredients.length, LIMITS.sections);
+  assert.equal(d.ingredients[0].lines.length, LIMITS.lines);
+  cut(d.ingredients[0].heading, LIMITS.heading);
+  cut(d.ingredients[0].lines[0], LIMITS.line);
+  assert.equal(d.tips.length, LIMITS.tips);
+  cut(d.tips[0], LIMITS.tip);
+  assert.equal(d.goes_with.length, LIMITS.goes_with);
+  cut(d.goes_with[0], LIMITS.goes);
+  cut(d.source.name, LIMITS.source);
+  assert.deepEqual(Object.keys(d.source), ['name']);
+  // https only, whole, and no longer than the limit: a link is never cut.
+  const link = (url) => dish({ ...everything(), source: { name: 'A Cookbook', url } }).source;
+  const at = (n) => 'https://example.com/'.padEnd(n, 'a');
+  assert.deepEqual(link(at(LIMITS.url)), { name: 'A Cookbook', url: at(LIMITS.url) });
+  for (const url of [at(LIMITS.url + 1), 'http://example.com/', 'HTTPS://example.com/', 'https://example.com/a b', 'https://example.com/\n', 'javascript:alert(1)', null, 7]) {
+    assert.deepEqual(link(url), { name: 'A Cookbook' }, String(url));
+  }
+});
+
+test('aura feed: every new field of every dish has the agreed type and size', () => {
+  const food = new Map(recipes.map((r) => [r.slug, r]));
+  const label = (s, where) => text(s, LIMITS.label, where);
+  const listOf = (a, max, each, where) => {
+    assert.ok(Array.isArray(a) && a.length && a.length <= max, where);
+    for (const s of a) text(s, each, where);
+  };
+  for (const d of feed.dishes) {
+    // The old keys come first and in the old order, then only the new ones, in theirs.
+    const keys = Object.keys(d);
+    assert.deepEqual(keys, [...BASE, ...MORE].filter((k) => k in d), d.id);
+    for (const k of MORE) assert.ok(!(k in d) || (d[k] !== null && d[k] !== '' && d[k].length !== 0), `${d.id}: empty ${k}`);
+    if ('description' in d) text(d.description, LIMITS.description, d.id);
+    if ('note' in d) text(d.note, LIMITS.note, d.id);
+    for (const k of ['prep', 'cook']) if (k in d) assert.ok(Number.isInteger(d[k]) && d[k] > 0, `${d.id}: ${k}`);
+    for (const k of ['difficulty', 'course', 'category', 'protein', 'cuisine', 'heat']) if (k in d) label(d[k], `${d.id}: ${k}`);
+    if ('methods' in d) listOf(d.methods, LIMITS.methods, LIMITS.label, `${d.id}: methods`);
+    if ('occasions' in d) listOf(d.occasions, LIMITS.occasions, LIMITS.label, `${d.id}: occasions`);
+    // The same words `tags` is made of, each under its own name.
+    assert.deepEqual(d.tags, [...new Set([d.category, d.course, d.protein, d.cuisine, ...(d.occasions ?? [])].filter(Boolean))].slice(0, LIMITS.tags), d.id);
+    if ('ingredients' in d) {
+      assert.ok(Array.isArray(d.ingredients) && d.ingredients.length && d.ingredients.length <= LIMITS.sections, d.id);
+      for (const s of d.ingredients) {
+        assert.deepEqual(Object.keys(s).filter((k) => k !== 'heading'), ['lines'], d.id);
+        if ('heading' in s) text(s.heading, LIMITS.heading, d.id);
+        listOf(s.lines, LIMITS.lines, LIMITS.line, `${d.id}: ingredients`);
+      }
+      // As written, in the recipe's order: nothing rescaled, nothing reworded.
+      const bare = (l) => l.replace(/[*_…]/g, '').replace(/\s+/g, ' ').trim();
+      const written = food.get(d.id).ingredients.filter((s) => s.items.length).slice(0, LIMITS.sections);
+      assert.deepEqual(d.ingredients.map((s) => s.lines.length), written.map((s) => Math.min(s.items.length, LIMITS.lines)), d.id);
+      d.ingredients.forEach((s, i) => {
+        assert.ok('heading' in s ? bare(written[i].section).startsWith(bare(s.heading)) : !written[i].section, `${d.id}: "${s.heading}"`);
+        s.lines.forEach((l, j) => assert.ok(bare(written[i].items[j]).startsWith(bare(l)), `${d.id}: "${l}"`));
+      });
+    }
+    if ('tips' in d) listOf(d.tips, LIMITS.tips, LIMITS.tip, `${d.id}: tips`);
+    if ('goes_with' in d) listOf(d.goes_with, LIMITS.goes_with, LIMITS.goes, `${d.id}: goes_with`);
+    if ('source' in d) {
+      assert.deepEqual(Object.keys(d.source).filter((k) => k !== 'url'), ['name'], d.id);
+      text(d.source.name, LIMITS.source, d.id);
+      if ('url' in d.source) assert.ok(/^https:\/\/[^\s\p{C}]+$/u.test(d.source.url) && d.source.url.length <= LIMITS.url, d.source.url);
+    }
+    for (const k of ['added', 'updated']) if (k in d) assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(d[k]) && new Date(d[k]).toISOString().startsWith(d[k]), `${d.id}: ${d[k]}`);
+    if ('step_sections' in d) {
+      assert.equal(d.step_sections.reduce((n, s) => n + s.count, 0), d.steps.length, d.id);
+      for (const s of d.step_sections) if ('heading' in s) text(s.heading, LIMITS.heading, d.id);
+    }
+    // Every "Make It Yours" note reaches the feed (a gluten-free or fish swap matters).
+    assert.deepEqual((d.extras ?? []).length, (food.get(d.id).extras ?? []).length, `${d.id}: extras`);
+    for (const x of d.extras ?? []) {
+      assert.deepEqual(Object.keys(x), ['label', 'note'], d.id);
+      text(x.label, LIMITS.heading, d.id);
+      text(x.note, LIMITS.extra, d.id);
+    }
+  }
+  // The site requires these of every food recipe, so every dish in the feed has them.
+  for (const k of ['description', 'difficulty', 'course', 'category', 'protein', 'cuisine', 'methods', 'ingredients']) {
+    assert.deepEqual(feed.dishes.filter((d) => !(k in d)).map((d) => d.id), [], `dishes without ${k}`);
+  }
+});
+
+test('aura feed: the published file stays well under what the reader accepts', () => {
+  const MAX = 1_500_000; // the reader refuses the whole file above 2,000,000 bytes
+  assert.ok(Buffer.byteLength(JSON.stringify(feed, null, 2) + '\n') < MAX);
+  assert.ok(readFileSync(join(docs, 'aura.json')).length < MAX);
 });
