@@ -1239,6 +1239,18 @@ test('every recipe\'s copied list is buyable at ½×, 1× and 2× servings', () 
   }
 });
 
+test('buildPlanVerdicts: a recipe whose page shows no verdict (a thin estimate) is under no "Good for" chip', () => {
+  const r = { ...sampleRecipe(), slug: 'thin', kind: 'food' };
+  const under = (confidence) => {
+    const one = { ...r, nutrition: { ...r.nutrition, confidence } };
+    const planVerdicts = buildPlanVerdicts([one]);
+    return EATING_PLANS.filter((p) => recipeMatches(one, { q: '', filters: { plan: new Map([[p.id, 'ok']]) }, planVerdicts })).length;
+  };
+  assert.ok(under('high') > 0);
+  assert.equal(under('partial'), 0);
+  assert.equal(under('low'), 0);
+});
+
 // ── filter groups: ONE definition, for the page's filter sheet and for docs/aura.json ──
 import { filterGroups, shownFilterGroup } from '../docs/lib.js';
 

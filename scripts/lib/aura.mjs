@@ -5,8 +5,8 @@
 // A dish is { id, title, about?, picture?, serves, minutes, tags, buy, steps } and then,
 // each only when the recipe has it, what the dish's own page shows: description, note, prep,
 // cook, difficulty, course, category, protein, cuisine, methods, heat, occasions,
-// ingredients, tips, goes_with, source, added, updated, step_sections, extras. The reader ignores a field it does not
-// know, so fields are only ever added: none is renamed, removed or given a new meaning.
+// ingredients, tips, goes_with, source, added, updated, step_sections, extras. The reader
+// ignores a field it does not know, so fields are only ever added: none is renamed, removed or given a new meaning.
 //
 // Finding a dish is the page's business too, so the file carries the page's answers and a
 // reader needs no filter rules of its own:
@@ -192,15 +192,11 @@ function found(r, filters, page) {
   return Object.fromEntries(Object.entries(fields).filter(([, v]) => Object.keys(v).length));
 }
 
-export const sure = (r) => r?.nutrition?.confidence === 'high';
-
 // `hasFile(path)` says whether a picture exists beside the published file.
 export function auraFeed(recipes, hasFile) {
   const food = recipes.filter((r) => r.kind !== 'drink').slice(0, LIMITS.dishes);
   const filters = filtersFor(food);
-  // The page judges a dish against an eating plan only on a high-confidence estimate (a thin
-  // one leans every limit toward "fits"): a dish without one is under no plan here either.
-  const page = { ...SITE, planVerdicts: buildPlanVerdicts(food.filter(sure)) };
+  const page = { ...SITE, planVerdicts: buildPlanVerdicts(food) };
   const dishes = food.map((r) => {
     const about = fit(r.tagline, LIMITS.about);
     return {

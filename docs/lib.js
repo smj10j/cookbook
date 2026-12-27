@@ -994,8 +994,10 @@ export function variantTitle(v) {
 
 // slug -> { planId: verdict } for every recipe — precomputed once at boot so the
 // "Good for" filter doesn't re-evaluate plans on every keystroke.
+// High-confidence estimates only, as in the reader's fit table: a thin estimate leans every
+// limit toward "fits", so a recipe without one gets no verdicts and is under no plan.
 export function buildPlanVerdicts(recipes) {
-  return new Map(recipes.map((r) => [r.slug,
+  return new Map(recipes.filter((r) => r.nutrition?.confidence === 'high').map((r) => [r.slug,
     Object.fromEntries(evaluatePlans(r).map((e) => [e.plan.id, e.verdict]))]));
 }
 
