@@ -71,7 +71,8 @@
         },
         {
           "words": "Chicken broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Long-grain white rice",
@@ -80,7 +81,8 @@
         },
         {
           "words": "Tomato paste",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Achiote paste",
@@ -88,11 +90,13 @@
         },
         {
           "words": "Bay",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -162,31 +166,38 @@
         },
         {
           "words": "Balsamic vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cayenne pepper",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Onion powder",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -227,7 +238,8 @@
         },
         {
           "words": "Crushed red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -264,7 +276,8 @@
         },
         {
           "words": "Dried tarragon",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Mild fish fillets",
@@ -365,15 +378,18 @@
         },
         {
           "words": "Baking soda",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Vanilla extract",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -407,15 +423,18 @@
         },
         {
           "words": "Baking powder",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Baking soda",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Vanilla extract",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -460,15 +479,18 @@
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Nutmeg",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Vanilla extract",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -538,7 +560,8 @@
         },
         {
           "words": "Chicken broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Coconut milk",
@@ -551,7 +574,8 @@
         },
         {
           "words": "Tamari",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Udon noodles",
@@ -560,11 +584,13 @@
         },
         {
           "words": "Paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Turmeric",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -644,11 +670,13 @@
         },
         {
           "words": "Cayenne",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Fenugreek",
@@ -660,11 +688,13 @@
         },
         {
           "words": "Paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Turmeric",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -745,23 +775,28 @@
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Allspice",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cayenne",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Nutmeg",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -818,7 +853,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Red bell pepper",
@@ -857,7 +893,8 @@
         },
         {
           "words": "Balsamic vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Hot giardiniera",
@@ -865,7 +902,8 @@
         },
         {
           "words": "Red wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Fennel seed",
@@ -877,11 +915,13 @@
         },
         {
           "words": "Red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -966,11 +1006,13 @@
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Raspberry preserve",
@@ -978,15 +1020,18 @@
         },
         {
           "words": "Red wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Ancho chile powder",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cedar grilling plank",
@@ -1050,19 +1095,23 @@
         },
         {
           "words": "Red wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cayenne",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -1128,11 +1177,13 @@
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Low-sodium soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Sesame seeds",
@@ -1185,7 +1236,8 @@
         },
         {
           "words": "Low-sodium chicken broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Spaghetti",
@@ -1267,27 +1319,33 @@
         },
         {
           "words": "Cayenne",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Coriander",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Turmeric",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -1369,7 +1427,8 @@
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -1458,19 +1517,23 @@
         },
         {
           "words": "Fish stock",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Tomato paste",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Bay",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Saffron thread",
@@ -1590,7 +1653,8 @@
         {
           "words": "Thyme",
           "amount": "1 bunch",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Yellow onion",
@@ -1609,11 +1673,13 @@
         },
         {
           "words": "Low-sodium chicken broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Bay",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -1647,7 +1713,8 @@
         {
           "words": "Ginger",
           "amount": "1 piece",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Pie pumpkin",
@@ -1670,19 +1737,23 @@
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Nutmeg",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Ground cloves",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Vanilla extract",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -1756,7 +1827,8 @@
         },
         {
           "words": "Low-sodium chicken broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -1869,7 +1941,8 @@
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -1978,7 +2051,8 @@
         {
           "words": "White wine",
           "amount": "1 bottle",
-          "aisle": "Drinks"
+          "aisle": "Drinks",
+          "have": true
         }
       ],
       "steps": [
@@ -2024,7 +2098,8 @@
         },
         {
           "words": "Cane vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Jasmine rice",
@@ -2033,11 +2108,13 @@
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Bay",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2114,11 +2191,13 @@
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Red wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2149,7 +2228,8 @@
         {
           "words": "Ginger",
           "amount": "1 piece",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Pumpkin puree",
@@ -2167,27 +2247,33 @@
         },
         {
           "words": "Baking powder",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Baking soda",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Nutmeg",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Ground cloves",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Vanilla extract",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2240,7 +2326,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Red onion",
@@ -2254,7 +2341,8 @@
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Kalamata olives",
@@ -2268,7 +2356,8 @@
         },
         {
           "words": "Red wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2318,7 +2407,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Red onion",
@@ -2383,7 +2473,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Parsley",
@@ -2412,7 +2503,8 @@
         },
         {
           "words": "Vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2447,7 +2539,8 @@
         {
           "words": "Garlic",
           "amount": "1 bulb (≈1 clove)",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Lemons",
@@ -2465,11 +2558,13 @@
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Prepared horseradish",
@@ -2550,15 +2645,18 @@
         },
         {
           "words": "Mayonnaise",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Chili powder",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2594,7 +2692,8 @@
         },
         {
           "words": "Crushed red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2746,15 +2845,18 @@
         },
         {
           "words": "Balsamic vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Honey syrup",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Kalamata olives",
@@ -2812,7 +2914,8 @@
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2869,7 +2972,8 @@
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -2933,7 +3037,8 @@
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Walnuts",
@@ -3022,11 +3127,13 @@
         },
         {
           "words": "Maple syrup",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Roasted peanuts",
@@ -3040,7 +3147,8 @@
         },
         {
           "words": "Tamari",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Wide rice noodles",
@@ -3049,7 +3157,8 @@
         },
         {
           "words": "Cornstarch",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -3118,7 +3227,8 @@
         },
         {
           "words": "Dark soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Jasmine rice",
@@ -3127,7 +3237,8 @@
         },
         {
           "words": "Poaching broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -3181,7 +3292,8 @@
         },
         {
           "words": "Red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -3249,7 +3361,8 @@
         },
         {
           "words": "Low-sodium vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -3305,7 +3418,8 @@
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Rice",
@@ -3314,7 +3428,8 @@
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Sesame seeds",
@@ -3323,7 +3438,8 @@
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -3376,15 +3492,18 @@
         },
         {
           "words": "Mayonnaise",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Yellow mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -3510,7 +3629,8 @@
         },
         {
           "words": "Red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Dry white wine",
@@ -3547,7 +3667,8 @@
         },
         {
           "words": "Maple syrup",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Pepita",
@@ -3594,7 +3715,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Tuna steaks",
@@ -3651,7 +3773,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Parsley",
@@ -3685,7 +3808,8 @@
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -3756,7 +3880,8 @@
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Sesame seeds",
@@ -3765,7 +3890,8 @@
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "White miso paste",
@@ -3888,7 +4014,8 @@
         },
         {
           "words": "Chicken broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Couscous",
@@ -3907,19 +4034,23 @@
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Coriander",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Saffron thread",
@@ -3927,7 +4058,8 @@
         },
         {
           "words": "Turmeric",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -4006,27 +4138,33 @@
         },
         {
           "words": "Low-sodium vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cayenne",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Coriander",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Sweet paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -4215,7 +4353,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Chicken",
@@ -4229,23 +4368,28 @@
         },
         {
           "words": "Mayonnaise",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -4289,11 +4433,13 @@
         },
         {
           "words": "Aleppo pepper",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Bay",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Saffron thread",
@@ -4456,11 +4602,13 @@
         },
         {
           "words": "Low-sodium vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -4601,11 +4749,13 @@
         },
         {
           "words": "White wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cumin seed",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -4747,7 +4897,8 @@
         },
         {
           "words": "Paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -4788,11 +4939,13 @@
         },
         {
           "words": "Paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -4850,7 +5003,8 @@
         {
           "words": "Scallion",
           "amount": "1 bunch",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Beef",
@@ -4859,7 +5013,8 @@
         },
         {
           "words": "Dark soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Doubanjiang",
@@ -4867,7 +5022,8 @@
         },
         {
           "words": "Low-sodium vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Wheat noodles",
@@ -4876,11 +5032,13 @@
         },
         {
           "words": "Bay",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Chile flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Star anise",
@@ -4946,7 +5104,8 @@
         {
           "words": "Dry white wine",
           "amount": "1 bottle",
-          "aisle": "Drinks"
+          "aisle": "Drinks",
+          "have": true
         }
       ],
       "steps": [
@@ -5012,12 +5171,14 @@
         },
         {
           "words": "Apple cider vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Chipotle pepper in adobo",
           "amount": "2 cans",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Crushed tomatoes",
@@ -5026,11 +5187,13 @@
         },
         {
           "words": "Cumin",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -5099,7 +5262,8 @@
         },
         {
           "words": "Vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Dry white wine",
@@ -5149,7 +5313,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Tomato",
@@ -5188,15 +5353,18 @@
         },
         {
           "words": "Bay",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cinnamon",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Ground cloves",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -5257,12 +5425,14 @@
         },
         {
           "words": "Squeeze lemon",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Thyme",
           "amount": "1 bunch",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Chicken breasts",
@@ -5276,19 +5446,23 @@
         },
         {
           "words": "Apple cider vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Low-sodium chicken stock",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Pecans",
@@ -5365,7 +5539,8 @@
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -5427,7 +5602,8 @@
         },
         {
           "words": "Chicken broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Couscous",
@@ -5436,7 +5612,8 @@
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -5474,7 +5651,8 @@
         {
           "words": "Cherry tomatoes",
           "amount": "1 pint",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Garlic",
@@ -5499,7 +5677,8 @@
         {
           "words": "Thyme",
           "amount": "1 bunch",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Salmon fillets",
@@ -5518,11 +5697,13 @@
         },
         {
           "words": "Sherry vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -5597,11 +5778,13 @@
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Sesame seeds",
@@ -5610,11 +5793,13 @@
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -5664,19 +5849,23 @@
         },
         {
           "words": "Cayenne pepper",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Coriander",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Garlic powder",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -5725,27 +5914,33 @@
         },
         {
           "words": "Honey",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Sriracha",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cayenne",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -5791,11 +5986,13 @@
         },
         {
           "words": "Beef broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cognac",
@@ -5854,7 +6051,8 @@
         },
         {
           "words": "Balsamic vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Spaghetti",
@@ -5925,11 +6123,13 @@
         },
         {
           "words": "Ketchup",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Roasted cashews",
@@ -5938,7 +6138,8 @@
         },
         {
           "words": "Tamari",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Aleppo pepper",
@@ -6036,11 +6237,13 @@
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -6114,15 +6317,18 @@
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cornstarch",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -6187,7 +6393,8 @@
         {
           "words": "Dry white wine",
           "amount": "1 bottle",
-          "aisle": "Drinks"
+          "aisle": "Drinks",
+          "have": true
         }
       ],
       "steps": [
@@ -6306,15 +6513,18 @@
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Red pepper flake",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Shaoxing wine",
@@ -6368,7 +6578,8 @@
         },
         {
           "words": "Dried oregano",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Parsley",
@@ -6377,7 +6588,8 @@
         },
         {
           "words": "Dried thyme",
-          "aisle": "Fruit and veg"
+          "aisle": "Fruit and veg",
+          "have": true
         },
         {
           "words": "Yellow onion",
@@ -6386,7 +6598,8 @@
         },
         {
           "words": "Hot sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Long-grain white rice",
@@ -6400,19 +6613,23 @@
         },
         {
           "words": "Red wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Bay",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Cayenne pepper",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Smoked paprika",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -6482,11 +6699,13 @@
         },
         {
           "words": "Rice vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Soy sauce",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -6526,11 +6745,13 @@
         },
         {
           "words": "Dijon mustard",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Red wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         }
       ],
       "steps": [
@@ -6591,7 +6812,8 @@
         },
         {
           "words": "Vegetable broth",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Dry white wine",
@@ -6693,7 +6915,8 @@
         },
         {
           "words": "Red wine vinegar",
-          "aisle": "Cupboard"
+          "aisle": "Cupboard",
+          "have": true
         },
         {
           "words": "Sumac",
