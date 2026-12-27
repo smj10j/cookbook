@@ -994,8 +994,10 @@ export function variantTitle(v) {
 
 // slug -> { planId: verdict } for every recipe — precomputed once at boot so the
 // "Good for" filter doesn't re-evaluate plans on every keystroke.
+// High-confidence estimates only, as in the reader's fit table: a thin estimate leans every
+// limit toward "fits", so a recipe without one gets no verdicts and is under no plan.
 export function buildPlanVerdicts(recipes) {
-  return new Map(recipes.map((r) => [r.slug,
+  return new Map(recipes.filter((r) => r.nutrition?.confidence === 'high').map((r) => [r.slug,
     Object.fromEntries(evaluatePlans(r).map((e) => [e.plan.id, e.verdict]))]));
 }
 
@@ -1287,4 +1289,66 @@ export function proteinChipValues(recipes, vocabOrder = [], proteinGroups = {}) 
   const present = new Set(recipes.map((r) => r.protein));
   const groupKeys = Object.keys(proteinGroups).filter((g) => proteinGroups[g].some((p) => present.has(p)));
   return [...groupKeys, ...vocabOrder.filter((p) => present.has(p) && !groupKeys.includes(p))];
+}
+
+// ── filter groups ────────────────────────────────────────────────────────────
+// Curated flavor tags that become the Drinks "Flavor" filter (kept tight on purpose).
+export const DRINK_FLAVORS = ['citrusy', 'tropical', 'creamy', 'fruity', 'herbal', 'smoky', 'spicy', 'dessert', 'refreshing', 'boozy'];
+// Lane colour for a Protein chip (umbrella "seafood" + both sea lanes share fish blue).
+const PROTEIN_LANE = { Seafood: 'fish', seafood: 'fish', fish: 'fish', chicken: 'chicken', beef: 'beef', vegetarian: 'veg', vegan: 'veg' };
+
+// The filter groups of one section ('food' | 'drink'), in the order the sheet lists them.
+// THE one definition: the page draws its chips from it (app.js buildFilters) and the build
+// publishes the food groups in docs/aura.json (scripts/lib/aura.mjs) — so a group, chip or
+// label changed here changes in both. `data` is the recipes.json payload (vocab, meta,
+// timeBuckets, cuisineGroups, proteinGroups). Each group is
+//   { key, label, values (the chips, in order), labelFor(value) }
+// plus, where it applies: `lane(value)` (a chip's lane colour); `more` (the long-tail
+// values the sheet folds behind "More…" — they are still in `values`); `every` (the
+// chosen chips must ALL hold, where any other group takes ANY of its chosen chips);
+// `strict` (each chip has a second, stricter mode — great fits only). What a chosen chip
+// matches is recipeMatches' business; a test holds `every`/`strict` to what it does.
+export function filterGroups(recipes, data, kind = 'food') {
+  const kindRecipes = recipes.filter((r) => (r.kind || 'food') === kind);
+  const present = (vocab, pluck) => {
+    const found = new Set();
+    kindRecipes.forEach((r) => [].concat(pluck(r)).filter((v) => v != null).forEach((v) => found.add(v)));
+    return vocab.filter((v) => found.has(v));
+  };
+  const tagsPresent = new Set(kindRecipes.flatMap((r) => r.tags || []));
+  const planById = Object.fromEntries(EATING_PLANS.map((p) => [p.id, p]));
+  // "Good for" (eating plans) applies to both kinds. Tap cycle per chip:
+  // off -> great+okay -> great-only (✓) -> off. Selections AND together.
+  const planGroup = { key: 'plan', label: 'Good for', values: EATING_PLANS.map((p) => p.id), labelFor: (id) => `${planById[id].icon} ${planById[id].short}`, every: true, strict: true };
+  if (kind === 'drink') {
+    return [
+      { key: 'base', label: 'Base', values: present(data.vocab.base, (r) => r.base), labelFor: (v) => data.meta.base[v]?.label || cap(v) },
+      { key: 'family', label: 'Style', values: present(data.vocab.family, (r) => r.family), labelFor: (v) => data.meta.family[v]?.label || cap(v) },
+      { key: 'strength', label: 'Strength', values: present(data.vocab.strength, (r) => r.strength), labelFor: (v) => data.meta.strength[v]?.label || cap(v) },
+      { key: 'tags', label: 'Flavor', values: DRINK_FLAVORS.filter((f) => tagsPresent.has(f)), labelFor: cap },
+      { key: 'heat', label: 'Heat', values: present(data.vocab.heat, (r) => r.heat).filter((h) => h !== 'none'), labelFor: cap },
+      planGroup,
+    ];
+  }
+  const cuisines = splitCuisineChips(cuisineChipValues(kindRecipes, data.cuisineGroups || {}), kindRecipes, data.cuisineGroups || {});
+  return [
+    { key: 'category', label: 'Course', values: present(data.vocab.category, (r) => r.category), labelFor: cap },
+    { key: 'protein', label: 'Protein', values: proteinChipValues(kindRecipes, data.vocab.protein, data.proteinGroups || {}), labelFor: (v) => data.meta.protein[v]?.label || cap(v), lane: (v) => PROTEIN_LANE[v] },
+    { key: 'time', label: 'Time', values: data.timeBuckets.map((b) => b.key), labelFor: (k) => data.timeBuckets.find((b) => b.key === k).label },
+    { key: 'tags', label: 'Occasion', values: FOOD_OCCASIONS.filter((t) => tagsPresent.has(t)), labelFor: occasionLabel },
+    { key: 'course', label: 'Dish', values: present(data.vocab.course, (r) => r.course).filter((c) => !['main', 'side', 'dessert'].includes(c)), labelFor: cap },
+    { key: 'methods', label: 'Method', values: present(data.vocab.methods, (r) => r.methods), labelFor: (v) => data.meta.method[v]?.label || cap(v) },
+    { key: 'heat', label: 'Heat', values: present(data.vocab.heat, (r) => r.heat).filter((h) => h !== 'none'), labelFor: cap },
+    { key: 'cuisine', label: 'Cuisine', values: [...cuisines.primary, ...cuisines.more], labelFor: (v) => v, more: cuisines.more },
+    planGroup,
+  ];
+}
+
+// What the sheet shows of a group: its chips with the long tail folded away (`open` false,
+// as the sheet opens) or out, and `more` = how many are folded. null when the group is
+// not shown at all: one chip or none is no choice — but Time always shows.
+export function shownFilterGroup(g, open = false) {
+  const folded = !open && g.more?.length ? g.more : [];
+  const values = folded.length ? g.values.filter((v) => !folded.includes(v)) : g.values;
+  return values.length > 1 || g.key === 'time' ? { ...g, values, more: folded.length } : null;
 }

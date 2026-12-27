@@ -5,7 +5,7 @@ import { JSDOM } from 'jsdom';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { EATING_PLANS, evaluatePlans, buildPlanVerdicts } from '../docs/lib.js';
+import { EATING_PLANS, evaluatePlans, buildPlanVerdicts, filterGroups, shownFilterGroup } from '../docs/lib.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const html = readFileSync(join(root, 'docs/index.html'), 'utf8');
@@ -1016,4 +1016,22 @@ test('every recipe and drink renders all of its authored content in the reader',
     if (r.photo) assert.ok(!$('#spread').textContent.includes(r.photo), `${where}: the photo: hint stays off the page`);
     assert.ok(!/undefined|NaN|\[object Object\]/.test($('#spread').textContent), `${where}: no template junk`);
   }
+});
+
+test('the filter sheet draws exactly the groups lib.js defines (the ones docs/aura.json publishes), for Food and for Drinks', async () => {
+  const { $, $$ } = await boot();
+  const drawn = () => $$('.filter-group').map((g) => ({
+    key: g.dataset.group, label: g.querySelector('.filter-group-label').textContent,
+    chips: [...g.querySelectorAll('.chip:not(.chip-more)')].map((c) => [c.dataset.key, c.dataset.val, c.textContent]),
+    more: g.querySelector('.chip-more')?.textContent ?? null,
+  }));
+  const defined = (kind, open = false) => filterGroups(recipes.recipes, recipes, kind).map((g) => shownFilterGroup(g, open)).filter(Boolean).map((g) => ({
+    key: g.key, label: g.label, chips: g.values.map((v) => [g.key, v, g.labelFor(v)]), more: g.more ? `More (${g.more})…` : null,
+  }));
+  assert.deepEqual(drawn(), defined('food'));
+  assert.ok(drawn().length >= 8 && drawn().some((g) => g.more), 'Food has its groups, and a cuisine tail behind More');
+  $('.chip-more').click();
+  assert.deepEqual(drawn(), defined('food', true));
+  $$('#tabs .tab').find((t) => t.dataset.kind === 'drink').click();
+  assert.deepEqual(drawn(), defined('drink'));
 });

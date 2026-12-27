@@ -1238,3 +1238,92 @@ test('every recipe\'s copied list is buyable at ½×, 1× and 2× servings', () 
     }
   }
 });
+
+test('buildPlanVerdicts: a recipe whose page shows no verdict (a thin estimate) is under no "Good for" chip', () => {
+  const r = { ...sampleRecipe(), slug: 'thin', kind: 'food' };
+  const under = (confidence) => {
+    const one = { ...r, nutrition: { ...r.nutrition, confidence } };
+    const planVerdicts = buildPlanVerdicts([one]);
+    return EATING_PLANS.filter((p) => recipeMatches(one, { q: '', filters: { plan: new Map([[p.id, 'ok']]) }, planVerdicts })).length;
+  };
+  assert.ok(under('high') > 0);
+  assert.equal(under('partial'), 0);
+  assert.equal(under('low'), 0);
+});
+
+// ── filter groups: ONE definition, for the page's filter sheet and for docs/aura.json ──
+import { filterGroups, shownFilterGroup } from '../docs/lib.js';
+
+test('filterGroups: the food and the drink groups, in the page\'s order, under its labels', () => {
+  assert.deepEqual(filterGroups(data.recipes, data, 'food').map((g) => [g.key, g.label]), [['category', 'Course'], ['protein', 'Protein'],
+    ['time', 'Time'], ['tags', 'Occasion'], ['course', 'Dish'], ['methods', 'Method'], ['heat', 'Heat'], ['cuisine', 'Cuisine'], ['plan', 'Good for']]);
+  assert.deepEqual(filterGroups(data.recipes, data, 'drink').map((g) => [g.key, g.label]),
+    [['base', 'Base'], ['family', 'Style'], ['strength', 'Strength'], ['tags', 'Flavor'], ['heat', 'Heat'], ['plan', 'Good for']]);
+});
+
+test('filterGroups: the chips are what that section\'s recipes have, in vocabulary order, under the site\'s labels', () => {
+  const recipes = [
+    { kind: 'food', category: 'main', protein: 'fish', course: 'taco', methods: ['grill', 'stove'], heat: 'hot', cuisine: 'Thai', tags: ['quick', 'summer', 'garden'] },
+    { kind: 'food', category: 'side', protein: 'vegan', course: 'side', methods: ['no-cook'], heat: 'none', cuisine: 'Thai', tags: ['one-pan'] },
+    { category: 'main', protein: 'beef', course: 'main', methods: ['sous-vide'], heat: 'mild', cuisine: 'Burmese', tags: [] }, // no kind: food
+    { kind: 'food', category: 'main', protein: 'chicken', course: 'salad', methods: ['grill'], heat: 'mild', cuisine: 'Peruvian', tags: [] },
+    { kind: 'drink', base: 'rum', family: 'tiki', strength: 'medium', methods: ['shaken'], heat: 'none', tags: ['tropical', 'boozy', 'summer'] },
+    { kind: 'drink', base: 'gin', family: 'sour', strength: 'spirit-forward', methods: ['stirred'], heat: 'none', tags: ['citrusy'] },
+  ];
+  const chips = (kind) => Object.fromEntries(filterGroups(recipes, data, kind).map((g) => [g.key, g.values.map((v) => [v, g.labelFor(v)])]));
+  const times = [['under-30', 'Under 30 min'], ['30-45', '30–45 min'], ['45-60', '45–60 min'], ['over-60', 'Over 60 min']];
+  const plans = EATING_PLANS.map((p) => [p.id, `${p.icon} ${p.short}`]);
+  assert.deepEqual(chips('food'), {
+    category: [['main', 'Main'], ['side', 'Side']],
+    protein: [['Seafood', 'Seafood'], ['beef', 'Beef'], ['chicken', 'Chicken'], ['fish', 'Fish'], ['vegan', 'Vegan']],
+    time: times,
+    tags: [['quick', 'Quick'], ['one-pan', 'One pan'], ['summer', 'Summer']],
+    course: [['salad', 'Salad'], ['taco', 'Taco']],
+    methods: [['grill', 'Grill'], ['stove', 'Stove'], ['sous-vide', 'Sous Vide'], ['no-cook', 'No-Cook']],
+    heat: [['mild', 'Mild'], ['hot', 'Hot']],
+    cuisine: [['Asian', 'Asian'], ['Thai', 'Thai'], ['Burmese', 'Burmese'], ['Peruvian', 'Peruvian']],
+    plan: plans,
+  });
+  assert.deepEqual(chips('drink'), {
+    base: [['gin', 'Gin'], ['rum', 'Rum']], family: [['sour', 'Sour'], ['tiki', 'Tiki']],
+    strength: [['medium', 'Balanced'], ['spirit-forward', 'Spirit-Forward']],
+    tags: [['citrusy', 'Citrusy'], ['tropical', 'Tropical'], ['boozy', 'Boozy']], heat: [], plan: plans,
+  });
+  const food = Object.fromEntries(filterGroups(recipes, data, 'food').map((g) => [g.key, g]));
+  assert.deepEqual(food.protein.values.map(food.protein.lane), ['fish', 'beef', 'chicken', 'fish', 'veg']);
+  assert.equal(food.protein.labelFor('seafood'), 'Shellfish');
+  // The long tail of cuisines is named, not dropped: the sheet folds it behind "More".
+  assert.deepEqual(food.cuisine.more, ['Burmese', 'Peruvian']);
+  assert.deepEqual(Object.values(food).filter((g) => g.more || g.every || g.strict).map((g) => g.key), ['cuisine', 'plan']);
+  assert.ok(food.plan.every && food.plan.strict && !food.cuisine.every && !food.cuisine.strict);
+
+  // What the sheet shows of a group: the tail closed (as it opens) or open; nothing for a group with one chip, but always Time.
+  assert.deepEqual([shownFilterGroup(food.cuisine).values, shownFilterGroup(food.cuisine).more], [['Asian', 'Thai'], 2]);
+  assert.deepEqual([shownFilterGroup(food.cuisine, true).values, shownFilterGroup(food.cuisine, true).more], [food.cuisine.values, 0]);
+  assert.equal(shownFilterGroup(food.category).values, food.category.values);
+  assert.equal(shownFilterGroup({ key: 'heat', values: ['mild'] }), null);
+  assert.equal(shownFilterGroup({ key: 'cuisine', values: ['Asian', 'Thai', 'Burmese'], more: ['Thai', 'Burmese'] }), null);
+  assert.deepEqual(shownFilterGroup({ key: 'time', values: ['under-30'] }).values, ['under-30']);
+  assert.equal(filterGroups(recipes, data, 'drink').map((g) => shownFilterGroup(g)).filter(Boolean).some((g) => g.key === 'heat'), false);
+});
+
+test('filterGroups says how a group\'s choices combine (`every`) and that it has a stricter mode (`strict`): recipeMatches agrees', () => {
+  const planVerdicts = buildPlanVerdicts(data.recipes);
+  for (const kind of ['food', 'drink']) {
+    const recipes = data.recipes.filter((r) => (r.kind || 'food') === kind);
+    for (const g of filterGroups(data.recipes, data, kind)) {
+      const chosen = (vals, mode = 'ok') => new Set(recipes.filter((r) => recipeMatches(r, { q: '', ...data, planVerdicts,
+        filters: { [g.key]: g.key === 'plan' ? new Map(vals.map((v) => [v, mode])) : new Set(vals) } })).map((r) => r.slug));
+      const one = new Map(g.values.map((v) => [v, chosen([v])]));
+      for (const a of g.values) for (const b of g.values) {
+        const want = recipes.map((r) => r.slug).filter((s) => (g.every ? one.get(a).has(s) && one.get(b).has(s) : one.get(a).has(s) || one.get(b).has(s)));
+        assert.deepEqual([...chosen([a, b])], want, `${kind} ${g.key}: ${a} + ${b}`);
+      }
+      if (!g.strict) continue;
+      // The stricter mode only ever narrows a chip, and for some chip it really does.
+      const strict = new Map(g.values.map((v) => [v, chosen([v], 'great')]));
+      for (const v of g.values) for (const s of strict.get(v)) assert.ok(one.get(v).has(s), `${g.key} ${v}: ${s} is a strict match but not an ordinary one`);
+      assert.ok(g.values.some((v) => strict.get(v).size < one.get(v).size), `${kind} ${g.key}: strict changes nothing`);
+    }
+  }
+});

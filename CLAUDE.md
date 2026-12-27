@@ -438,6 +438,9 @@ any cuisine with ≥2 recipes up front, one-offs behind "More…"), Good for, + 
 Drinks: Base, Style (`family`), Strength, Flavor (from `tags`), Heat, Good for, + search.
 Use the existing occasion tags when they fit a new recipe (spell them exactly — e.g.
 `comfort`, not `comfort-food`); a test fails if an Occasion chip matches nothing.
+The groups, their order, chips and labels are defined once, in `filterGroups` (`docs/lib.js`):
+the page draws them and the build publishes the food ones in `docs/aura.json`, so change
+filters there and nowhere else. "Good for" counts high-confidence estimates only.
 **`gluten-free` means as written:** regular soy sauce, most gochujang, oyster/hoisin sauce,
 couscous, naan and bread contain wheat — tag those dishes `gluten-free-option` and add a
 "Gluten-free" extra saying what to swap (a test enforces this).

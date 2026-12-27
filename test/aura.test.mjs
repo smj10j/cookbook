@@ -5,10 +5,11 @@ import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { auraFeed, splitLine, AISLE_NAMES, LIMITS } from '../scripts/lib/aura.mjs';
-import { AISLES } from '../docs/lib.js';
+import { AISLES, EATING_PLANS, buildPlanVerdicts, filterGroups, recipeMatches, shownFilterGroup } from '../docs/lib.js';
 
 const docs = join(dirname(fileURLToPath(import.meta.url)), '..', 'docs');
-const { recipes } = JSON.parse(readFileSync(join(docs, 'recipes.json'), 'utf8'));
+const site = JSON.parse(readFileSync(join(docs, 'recipes.json'), 'utf8')); // what the page itself loads
+const { recipes } = site;
 const feed = auraFeed(recipes, (p) => existsSync(join(docs, p)));
 
 test('aura feed: every food recipe, no drinks, inside the size limits', () => {
@@ -26,11 +27,13 @@ const text = (s, max, where) => {
 const BASE = ['id', 'title', 'about', 'picture', 'serves', 'minutes', 'tags', 'buy', 'steps'];
 const MORE = ['description', 'note', 'prep', 'cook', 'difficulty', 'course', 'category', 'protein', 'cuisine', 'methods', 'heat',
   'occasions', 'ingredients', 'tips', 'goes_with', 'source', 'added', 'updated', 'step_sections', 'extras'];
+// And what finds a dish: the words the page's search looks through, and the filter chips it is under.
+const FIND = ['keywords', 'in', 'in_strict'];
 
 test('aura feed: every dish has the agreed shape', () => {
   const aisles = new Set(Object.values(AISLE_NAMES));
   for (const d of feed.dishes) {
-    assert.deepEqual(Object.keys(d).filter((k) => !['about', 'picture', ...MORE].includes(k)),
+    assert.deepEqual(Object.keys(d).filter((k) => !['about', 'picture', ...MORE, ...FIND].includes(k)),
       ['id', 'title', 'serves', 'minutes', 'tags', 'buy', 'steps'], d.id);
     text(d.title, LIMITS.title, d.id);
     if ('about' in d) text(d.about, LIMITS.about, d.id);
@@ -99,12 +102,13 @@ const everything = () => ({
   steps: [{ section: 'Cook', items: ['Grill.'] }], tips: ['Rest it *briefly*.', 'Serve hot.'],
   extras: [{ label: 'From the garden', note: 'Cilantro.' }, { label: 'Pairs with', note: 'A cold lager. Warm tortillas on the side.' }],
   source: { name: 'A Cookbook', url: 'https://example.com/fish' }, created: '2026-07-03T00:00:00.000Z', updated: '2026-07-06T00:00:00.000Z',
+  nutrition: { confidence: 'high', perServing: { kcal: 520, fat: 20, satfat: 5, sodium: 700, carb: 40, fiber: 7, sugar: 9, protein: 30 } },
 });
 const dish = (r) => auraFeed([r], () => false).dishes[0];
 
 test('aura feed: a recipe with everything yields every new field, after the old ones', () => {
   const d = dish(everything());
-  assert.deepEqual(Object.keys(d), BASE.filter((k) => k !== 'picture').concat(MORE));
+  assert.deepEqual(Object.keys(d), BASE.filter((k) => k !== 'picture').concat(MORE, FIND));
   assert.deepEqual(Object.fromEntries(MORE.map((k) => [k, d[k]])), {
     description: 'A long pitch, over two lines.', note: 'A closing note.', prep: 10, cook: 15, difficulty: 'Easy',
     course: 'Taco', category: 'Main', protein: 'Shellfish', cuisine: 'Mexican',
@@ -124,7 +128,8 @@ test('aura feed: a recipe with everything yields every new field, after the old 
 
 test('aura feed: a recipe with none of it yields none of the new keys', () => {
   const bare = { kind: 'food', slug: 'bare', title: 'Bare', serves: 2, times: { total: 5 }, tags: [], ingredients: [], steps: [{ items: ['Stir.'] }] };
-  assert.deepEqual(dish(bare), { id: 'bare', title: 'Bare', serves: 2, minutes: 5, tags: [], buy: [], steps: ['Stir.'] });
+  // (It takes 5 minutes, so it is under the page's "Under 30 min" chip: that much every dish has.)
+  assert.deepEqual(dish(bare), { id: 'bare', title: 'Bare', serves: 2, minutes: 5, tags: [], buy: [], steps: ['Stir.'], in: { time: ['under-30'] } });
   // Present but empty is the same as absent: no empty strings, no empty lists, no nulls, no zeros.
   const empty = { ...bare, pitch: ' ', times: { prep: 0, cook: 0, total: 5 }, difficulty: '', heat: 'none', methods: [], cuisine: '',
     ingredients: [{ section: 'Nothing', items: [] }], tips: [' '], extras: [{ label: 'Pairs with', note: '' }, { label: '', note: 'Cod.' }],
@@ -187,7 +192,7 @@ test('aura feed: every new field of every dish has the agreed type and size', ()
   for (const d of feed.dishes) {
     // The old keys come first and in the old order, then only the new ones, in theirs.
     const keys = Object.keys(d);
-    assert.deepEqual(keys, [...BASE, ...MORE].filter((k) => k in d), d.id);
+    assert.deepEqual(keys, [...BASE, ...MORE, ...FIND].filter((k) => k in d), d.id);
     for (const k of MORE) assert.ok(!(k in d) || (d[k] !== null && d[k] !== '' && d[k].length !== 0), `${d.id}: empty ${k}`);
     if ('description' in d) text(d.description, LIMITS.description, d.id);
     if ('note' in d) text(d.note, LIMITS.note, d.id);
@@ -243,4 +248,133 @@ test('aura feed: the published file stays well under what the reader accepts', (
   const MAX = 1_500_000; // the reader refuses the whole file above 2,000,000 bytes
   assert.ok(Buffer.byteLength(JSON.stringify(feed, null, 2) + '\n') < MAX);
   assert.ok(readFileSync(join(docs, 'aura.json')).length < MAX);
+});
+
+// ── the page's filter sheet and search words, for a reader with no rules of its own ──
+const plate = (slug, more) => ({ kind: 'food', slug, title: slug, serves: 2, ingredients: [], steps: [{ items: ['Stir.'] }], tags: [], times: { total: 20 }, ...more });
+const option = (key, label, more) => ({ key, label, ...(more && { more: true }) });
+const PLAN_OPTIONS = EATING_PLANS.map((p) => option(p.id, `${p.icon} ${p.short}`));
+// One chip chosen on the page, and nothing else: what recipeMatches is asked.
+const chosen = (g, key, mode = 'ok') => ({ q: '', ...site, filters: { [g.key]: g.strict ? new Map([[key, mode]]) : new Set([key]) } });
+
+test('aura feed: the filter groups a small menu would show on the page, and the chips each dish is under', () => {
+  const a = { ...everything(), slug: 'a', protein: 'fish', methods: ['grill'], times: { total: 20 }, tags: ['quick', 'al carbon', '*Garden*\n fresh'] };
+  const f = auraFeed([
+    a,
+    plate('b', { category: 'side', protein: 'vegan', course: 'side', methods: ['no-cook'], heat: 'none', cuisine: 'Mexican', tags: ['summer'], times: { total: 45 } }),
+    plate('c', { category: 'main', protein: 'beef', course: 'main', methods: ['stove'], heat: 'mild', cuisine: 'Thai', tags: ['quick'], times: { total: 90 } }),
+    { kind: 'drink', slug: 'd', base: 'rum', family: 'tiki', tags: ['tropical'] },
+  ], () => false);
+  assert.deepEqual(Object.keys(f), ['version', 'filters', 'dishes']);
+  assert.equal(f.version, 1);
+  // Dish (`course`) has one chip here, so the page would not show it: neither does the feed.
+  assert.deepEqual(f.filters, [
+    { key: 'category', label: 'Course', match: 'any', options: [option('main', 'Main'), option('side', 'Side')] },
+    { key: 'protein', label: 'Protein', match: 'any', options: [option('Seafood', 'Seafood'), option('beef', 'Beef'), option('fish', 'Fish'), option('vegan', 'Vegan')] },
+    { key: 'time', label: 'Time', match: 'any', options: [option('under-30', 'Under 30 min'), option('30-45', '30–45 min'), option('45-60', '45–60 min'), option('over-60', 'Over 60 min')] },
+    { key: 'tags', label: 'Occasion', match: 'any', options: [option('quick', 'Quick'), option('summer', 'Summer')] },
+    { key: 'methods', label: 'Method', match: 'any', options: [option('grill', 'Grill'), option('stove', 'Stove'), option('no-cook', 'No-Cook')] },
+    { key: 'heat', label: 'Heat', match: 'any', options: [option('mild', 'Mild'), option('medium', 'Medium')] },
+    { key: 'cuisine', label: 'Cuisine', match: 'any', options: [option('Asian', 'Asian'), option('Mexican', 'Mexican'), option('Thai', 'Thai', true)] },
+    { key: 'plan', label: 'Good for', match: 'all', strict: true, options: PLAN_OPTIONS },
+  ]);
+  const verdicts = buildPlanVerdicts([a]).get('a');
+  const plans = (...fits) => EATING_PLANS.map((p) => p.id).filter((id) => fits.includes(verdicts[id]));
+  assert.ok(plans('optimal').length && plans('ok').length && plans('avoid').length, 'the made-up dish is a great, an okay and a poor fit for some plan');
+  assert.deepEqual(f.dishes.map((d) => [d.id, d.keywords, d.in, d.in_strict]), [
+    ['a', ['quick', 'al carbon', 'Garden fresh'], { category: ['main'], protein: ['Seafood', 'fish'], time: ['under-30'], tags: ['quick'], methods: ['grill'],
+      heat: ['medium'], cuisine: ['Mexican'], plan: plans('optimal', 'ok') }, { plan: plans('optimal') }],
+    ['b', ['summer'], { category: ['side'], protein: ['vegan'], time: ['30-45'], tags: ['summer'], methods: ['no-cook'], cuisine: ['Mexican'] }, undefined],
+    ['c', ['quick'], { category: ['main'], protein: ['beef'], time: ['over-60'], tags: ['quick'], methods: ['stove'], heat: ['mild'], cuisine: ['Asian', 'Thai'] }, undefined],
+  ]);
+  // The same dish on a thin estimate is under no plan, as its page shows no verdict for it.
+  const thin = auraFeed([{ ...a, nutrition: { ...a.nutrition, confidence: 'medium' } }], () => false).dishes[0];
+  assert.ok(!('plan' in thin.in) && !('in_strict' in thin), JSON.stringify([thin.in, thin.in_strict]));
+});
+
+test('aura feed: a chip whose key is not a short plain word is left out, and the lists are capped', () => {
+  const pair = (i, cuisine) => [plate(`p${i}a`, { cuisine }), plate(`p${i}b`, { cuisine })];
+  const odd = ['<b>Thai</b>', 'A cuisine whose name runs on and on', 'Thai*', ' Thai', 'Tex  Mex', 'Thai\u200b'];
+  const f = auraFeed([...odd.flatMap((c, i) => pair(`odd${i}`, c)), ...pair(1, 'Tex-Mex'), ...pair(2, 'Middle Eastern'), ...pair(3, 'Yucatán'),
+    plate('wordy', { cuisine: 'Tex-Mex', tags: ['a tag that goes on for far too long to keep', ...Array.from({ length: 30 }, (_, i) => `tag-${i}`)] })], () => false);
+  const cuisine = f.filters.find((g) => g.key === 'cuisine');
+  assert.deepEqual(cuisine.options.map((o) => o.key), ['Middle Eastern', 'Tex-Mex', 'Yucatán']);
+  for (const d of f.dishes) assert.deepEqual(d.in.cuisine, /^odd/.test(d.id.slice(1)) ? undefined : [{ p1: 'Tex-Mex', p2: 'Middle Eastern', p3: 'Yucatán', wo: 'Tex-Mex' }[d.id.slice(0, 2)]], d.id);
+  const { keywords } = f.dishes.find((d) => d.id === 'wordy');
+  assert.equal(keywords.length, LIMITS.keywords);
+  assert.ok(keywords[0].length <= LIMITS.keyword && keywords[0].endsWith('…') && keywords[1] === 'tag-0', keywords[0]);
+  // More chips than a reader takes: the first ones stay, and no dish is said to be under one that was dropped.
+  const many = auraFeed(Array.from({ length: LIMITS.options + 5 }, (_, i) => pair(i, `Cuisine ${String(i).padStart(2, '0')}`)).flat(), () => false);
+  const kept = many.filters.find((g) => g.key === 'cuisine').options.map((o) => o.key);
+  assert.equal(kept.length, LIMITS.options);
+  assert.deepEqual(many.dishes.filter((d) => d.in.cuisine).map((d) => d.in.cuisine[0]), kept.flatMap((k) => [k, k]));
+  assert.ok(many.filters.length <= LIMITS.groups);
+});
+
+test('aura feed: the filter groups are the ones the page shows, under its labels, in its order', () => {
+  assert.deepEqual(Object.keys(feed), ['version', 'filters', 'dishes']);
+  // The page's own function over the page's own data (recipes.json), with the page's rule for which groups show.
+  const shown = filterGroups(site.recipes, site, 'food').filter((g) => shownFilterGroup(g));
+  assert.deepEqual(feed.filters.map((g) => [g.key, g.label, g.match, g.strict === true, g.options.map((o) => [o.key, o.label, o.more === true])]),
+    shown.map((g) => [g.key, g.label, g.every ? 'all' : 'any', !!g.strict, g.values.map((v) => [v, g.labelFor(v), !!g.more?.includes(v)])]));
+  assert.deepEqual(feed.filters.map((g) => g.key), ['category', 'protein', 'time', 'tags', 'course', 'methods', 'heat', 'cuisine', 'plan']);
+  // The cuisines the page keeps behind "More" are marked, and they come after the ones it shows.
+  const cuisines = feed.filters.find((g) => g.key === 'cuisine').options;
+  assert.ok(cuisines.some((o) => o.more) && cuisines.findIndex((o) => o.more) === cuisines.filter((o) => !o.more).length);
+  const key = (s, where) => assert.ok(typeof s === 'string' && s.length <= LIMITS.key && /^[\p{L}\p{M}\p{N}]+(?:[ _'&.-][\p{L}\p{M}\p{N}]+)*$/u.test(s), `${where}: "${s}"`);
+  assert.ok(feed.filters.length <= LIMITS.groups);
+  for (const g of feed.filters) {
+    assert.deepEqual(Object.keys(g).filter((k) => k !== 'strict'), ['key', 'label', 'match', 'options'], g.key);
+    key(g.key, 'group');
+    text(g.label, LIMITS.label, g.key);
+    assert.ok(['any', 'all'].includes(g.match) && (!('strict' in g) || g.strict === true), g.key);
+    assert.ok(g.options.length && g.options.length <= LIMITS.options, g.key);
+    assert.equal(new Set(g.options.map((o) => o.key)).size, g.options.length, `${g.key}: a key twice`);
+    for (const o of g.options) {
+      assert.deepEqual(Object.keys(o).filter((k) => k !== 'more'), ['key', 'label'], `${g.key}: ${o.key}`);
+      key(o.key, g.key);
+      text(o.label, LIMITS.label, `${g.key}: ${o.key}`);
+      assert.ok(!('more' in o) || o.more === true, `${g.key}: ${o.key}`);
+    }
+  }
+  assert.equal(new Set(feed.filters.map((g) => g.key)).size, feed.filters.length);
+});
+
+test('aura feed: a dish is under a chip exactly when the page\'s recipeMatches passes it for that chip alone', () => {
+  const food = recipes.filter((r) => r.kind !== 'drink');
+  const page = { ...site, planVerdicts: buildPlanVerdicts(food) };
+  for (const g of feed.filters) for (const o of g.options) {
+    const passes = (mode) => food.filter((r) => recipeMatches(r, { ...chosen(g, o.key, mode), planVerdicts: page.planVerdicts })).map((r) => r.slug);
+    const under = feed.dishes.filter((d) => d.in?.[g.key]?.includes(o.key)).map((d) => d.id);
+    assert.deepEqual(under, passes('ok'), `${g.key}: ${o.key}`);
+    const strictly = feed.dishes.filter((d) => d.in_strict?.[g.key]?.includes(o.key)).map((d) => d.id);
+    assert.deepEqual(strictly, g.strict ? passes('great') : [], `${g.key}: ${o.key}, strict`);
+    for (const id of strictly) assert.ok(under.includes(id), `${id}: strictly under ${o.key} but not under it`);
+  }
+  // Nothing in a dish names a group or a chip the feed does not list, and both follow the feed's order.
+  const order = new Map(feed.filters.map((g) => [g.key, g.options.map((o) => o.key)]));
+  const strict = new Set(feed.filters.filter((g) => g.strict).map((g) => g.key));
+  for (const d of feed.dishes) for (const [field, groups] of [['in', d.in], ['in_strict', d.in_strict]]) {
+    if (field === 'in') assert.ok(groups && Object.keys(groups).length, `${d.id}: under no chip at all`);
+    if (!groups) continue;
+    assert.deepEqual(Object.keys(groups), [...order.keys()].filter((k) => k in groups), `${d.id}: ${field}`);
+    for (const [k, keys] of Object.entries(groups)) {
+      assert.ok(Array.isArray(keys) && keys.length && (field === 'in' || strict.has(k)), `${d.id}: ${field}.${k}`);
+      assert.deepEqual(keys, order.get(k).filter((v) => keys.includes(v)), `${d.id}: ${field}.${k}`);
+    }
+  }
+  assert.ok(feed.dishes.some((d) => d.in_strict), 'no dish is a great fit for anything');
+});
+
+test('aura feed: `keywords` are the tags the page\'s search and autocomplete look through', () => {
+  const food = new Map(recipes.map((r) => [r.slug, r]));
+  for (const d of feed.dishes) {
+    const tags = food.get(d.id).tags.slice(0, LIMITS.keywords);
+    assert.equal((d.keywords ?? []).length, tags.length, d.id);
+    (d.keywords ?? []).forEach((k, i) => {
+      text(k, LIMITS.keyword, d.id);
+      assert.ok(k === tags[i] || tags[i].startsWith(k.replace(/…$/, '')), `${d.id}: "${k}" is not "${tags[i]}"`);
+    });
+  }
+  assert.ok(feed.dishes.filter((d) => d.keywords).length > feed.dishes.length / 2);
 });
