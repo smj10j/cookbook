@@ -5,7 +5,7 @@
 // A dish is { id, title, about?, picture?, serves, minutes, tags, buy, steps } and then,
 // each only when the recipe has it, what the dish's own page shows: description, note, prep,
 // cook, difficulty, course, category, protein, cuisine, methods, heat, occasions,
-// ingredients, tips, goes_with, source, added. The reader ignores a field it does not
+// ingredients, tips, goes_with, source, added, updated, step_sections, extras. The reader ignores a field it does not
 // know, so fields are only ever added: none is renamed, removed or given a new meaning.
 import { aisleFor, cap, FOOD_OCCASIONS, groupByAisle, occasionLabel, shopSectionsForRecipe } from '../../docs/lib.js';
 import { METHOD_META, PROTEIN_META } from './schema.mjs';
@@ -17,6 +17,7 @@ export const LIMITS = {
   dishes: 500, title: 80, about: 300, tags: 6, tag: 24, buy: 60, words: 80, amount: 40, steps: 40, step: 600,
   description: 1500, label: 24, methods: 4, occasions: 8, sections: 12, lines: 40, heading: 60, line: 160,
   tips: 12, tip: 400, goes_with: 8, goes: 160, source: 80, url: 300, note: 600,
+  extras: 12, extra: 1000,
 };
 
 // The site's aisles -> the reader's. 'Other' has no counterpart: the aisle is left out.
@@ -81,6 +82,19 @@ const link = (u) => (typeof u === 'string' && u.length <= LIMITS.url && /^https:
 // note among the recipe's extras, a sentence or two, given here a sentence at a time.
 const GOES_WITH = /^(?:pairs|serve) with$/i;
 
+// `steps` is one flat list; this says how the page groups it: each section's heading and how
+// many of the steps, in order, are its own. The counts always add up to steps.length.
+function stepSections(r) {
+  let left = LIMITS.steps;
+  const sections = r.steps.map((s) => {
+    const heading = fit(s.section, LIMITS.heading);
+    const count = Math.min(s.items.length, left);
+    left -= count;
+    return { ...(heading && { heading }), count };
+  }).filter((s) => s.count);
+  return sections.some((s) => s.heading) ? sections : [];
+}
+
 // What the dish's page shows beyond the card, under the site's own labels. The four
 // words `tags` mixes together are also given apart, so a reader can tell which is which.
 function more(r) {
@@ -110,6 +124,11 @@ function more(r) {
       .flatMap((x) => plain(x.note).split(/(?<=[.!?]) /)), LIMITS.goes_with, LIMITS.goes),
     source: name && { name, ...(url && { url }) },
     added: day(r.created),
+    updated: day(r.updated),
+    step_sections: stepSections(r),
+    // The page's "Make It Yours" box, whole: also the notes goes_with is made from.
+    extras: (r.extras ?? []).map((x) => ({ label: fit(x?.label, LIMITS.heading), note: fit(x?.note, LIMITS.extra) }))
+      .filter((x) => x.label && x.note).slice(0, LIMITS.extras),
   };
   // A field the recipe has nothing for is left out: no '', no [], no 0, no null.
   return Object.fromEntries(Object.entries(fields).filter(([, v]) => (Array.isArray(v) ? v.length : v)));

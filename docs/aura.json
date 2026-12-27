@@ -208,7 +208,48 @@
         "name": "Inspired by Fresa's Chicken al Carbon",
         "url": "https://www.fresaschicken.com/"
       },
-      "added": "2026-07-03"
+      "added": "2026-07-03",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 3
+        },
+        {
+          "heading": "Black beans",
+          "count": 2
+        },
+        {
+          "heading": "Mexican rice",
+          "count": 2
+        },
+        {
+          "heading": "Grill the chicken",
+          "count": 3
+        },
+        {
+          "heading": "Onions, jalapeños & serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Make it Yucatán (Lauren's favorite)",
+          "note": "Swap the marinade for the Yucatán spice blend Lauren loves — same technique, brighter and earthier. Blend 3 tbsp achiote paste with ¼ cup orange juice, 3 tbsp lime juice, 2 tbsp white vinegar, 4 grated garlic cloves, 1 tsp each ground allspice and oregano, ½ tsp cinnamon, and a pinch of clove. For an all-white-meat plate for Lauren, use the same rub on two bone-in, skin-on breasts and pull them at 160°F."
+        },
+        {
+          "label": "For the spicy jalapeño salsa",
+          "note": "Make the book's Creamy Jalapeño-Cilantro Salsa — the dairy-free green one inspired by Fresa's — to spoon over everything."
+        },
+        {
+          "label": "From the garden",
+          "note": "Grill garden jalapeños and serranos alongside the onions, and shower the plate with garden cilantro. A garden habanero blended into the marinade turns up the heat."
+        },
+        {
+          "label": "Make-ahead",
+          "note": "Marinate the bird up to a day ahead; the beans and rice reheat well, so this is a strong Sunday-cook-once, eat-twice plate."
+        }
+      ]
     },
     {
       "id": "blackened-steak-salad",
@@ -381,7 +422,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 3
+        },
+        {
+          "heading": "Grill",
+          "count": 3
+        },
+        {
+          "heading": "Assemble",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Use garden cherry tomatoes for blistering and stir a pinch of chopped thyme or basil into the dressing."
+        },
+        {
+          "label": "Add crunch",
+          "note": "Toasted walnuts, pecans, or pepitas; sliced avocado for creaminess; or grilled corn for sweetness."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A bold red — Zinfandel or Syrah. Serve the warm steak over the cool salad for the temperature contrast."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Use tamari (or coconut aminos) for the teaspoon of soy sauce in the marinade and the whole dish is gluten-free."
+        }
+      ]
     },
     {
       "id": "broccoli-rabe-garlic",
@@ -456,7 +530,18 @@
         "name": "Food Network — Ina Garten",
         "url": "https://www.foodnetwork.com/recipes/ina-garten/broccoli-rabe-with-garlic-recipe-2109135"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Add a little fresh chopped jalapeño or serrano with the red pepper flakes for extra garden heat."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Toss with cooked orecchiette or white beans and a splash of pasta water for a fast main."
+        }
+      ]
     },
     {
       "id": "broiled-fish-citrus-herbs",
@@ -543,7 +628,18 @@
         "name": "Whole Foods Market",
         "url": "https://www.wholefoodsmarket.com/recipes/how-cook-broiled-fish-citrus-and-herbs"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Fresh tarragon or thyme from the garden, stirred in at the end, lifts the sauce beyond the dried version."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Steamed rice or crushed potatoes and a green vegetable — the sauce ties it all together."
+        }
+      ]
     },
     {
       "id": "sea-bass-citrus-olive-caper",
@@ -637,7 +733,18 @@
       "source": {
         "name": "Epicurious — Liza Schoenfein"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-11-27",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Use fresh oregano (or a mix of oregano and basil) straight from the garden, and add a pinch of sliced serrano to the sauce for heat."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Serve over couscous, white beans, or roasted potatoes to catch the bright, briny sauce."
+        }
+      ]
     },
     {
       "id": "brown-butter-banana-bread",
@@ -756,7 +863,18 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "extras": [
+        {
+          "label": "No cream of coconut?",
+          "note": "Swap in ¼ cup sour cream or Greek yogurt — less tropical, every bit as moist."
+        },
+        {
+          "label": "Make it muffins",
+          "note": "Divide into a lined 12-cup tin and bake at 350°F for about 20–24 minutes."
+        }
+      ]
     },
     {
       "id": "brown-butter-sugar-cookies",
@@ -852,7 +970,18 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "extras": [
+        {
+          "label": "Lemon sugar cookies",
+          "note": "Rub 1 tbsp lemon zest into the sugar before creaming for a bright, citrusy version."
+        },
+        {
+          "label": "Make it ahead",
+          "note": "Freeze the sugared dough balls on a tray, then bake straight from frozen — just add a minute or two."
+        }
+      ]
     },
     {
       "id": "sweet-potato-casserole",
@@ -961,7 +1090,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Cook the sweet potatoes",
+          "count": 2
+        },
+        {
+          "heading": "Build the base",
+          "count": 2
+        },
+        {
+          "heading": "Top and bake",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Stir a pinch of chopped thyme or a few torn sage leaves into the streusel for a savory edge that cuts the sweetness."
+        },
+        {
+          "label": "Make it dairy-free",
+          "note": "Swap the butter for a plant-based stick and use full-fat coconut cream in the base — the vanilla and cinnamon carry the flavor regardless."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A natural alongside glazed rainbow carrots and roasted fingerlings; rounds out a turkey-free holiday spread."
+        }
+      ]
     },
     {
       "id": "burmese-coconut-curry-chicken-udon",
@@ -1126,7 +1284,36 @@
         "name": "Sunbasket",
         "url": "https://sunbasket.com/recipe/burmese-coconut-curry-with-chicken-and-udon-noodles"
       },
-      "added": "2026-08-14"
+      "added": "2026-08-14",
+      "updated": "2026-08-14",
+      "step_sections": [
+        {
+          "heading": "Brown the chicken",
+          "count": 2
+        },
+        {
+          "heading": "Build the curry",
+          "count": 3
+        },
+        {
+          "heading": "Assemble the bowls",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A handful of garden cilantro and a few thin serrano rings on top nod to Burmese street-stall garnishes."
+        },
+        {
+          "label": "Swap the noodles",
+          "note": "Fresh or dried udon both work; rice noodles or even spaghetti (true to the ohn no khauk swè spirit) are fair game."
+        },
+        {
+          "label": "Make it vegetarian",
+          "note": "Swap the chicken for cubed firm tofu (dredge the same way) and the fish sauce for extra tamari plus a splash of lime."
+        }
+      ]
     },
     {
       "id": "butter-chicken-murgh-makhani",
@@ -1298,7 +1485,44 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 1
+        },
+        {
+          "heading": "Sear",
+          "count": 1
+        },
+        {
+          "heading": "Sauce",
+          "count": 2
+        },
+        {
+          "heading": "Serve",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A big handful of garden cilantro, and a fresh green chile if you want more heat."
+        },
+        {
+          "label": "Make it a feast",
+          "note": "Warm naan and basmati rice, with a cucumber-yogurt raita to cool the spice."
+        },
+        {
+          "label": "Lighter swap",
+          "note": "Half-and-half stands in for the cream, or use coconut milk for a dairy-free version."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Serve it with the basmati rice rather than naan and the meal is gluten-free."
+        }
+      ]
     },
     {
       "id": "caribbean-jerk-snapper-coconut-rice-black-beans",
@@ -1467,7 +1691,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-09-15"
+      "added": "2026-09-15",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 2
+        },
+        {
+          "heading": "Coconut rice & beans",
+          "count": 2
+        },
+        {
+          "heading": "Sear & assemble",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Swap the fish",
+          "note": "Jerk loves a firm, meaty fish that stands up to the hard sear. Mahi-mahi, grouper, or snapper are the classics; cod or halibut work well if you pat them very dry first so the crust forms. Thicker fillets (over ¾ inch) need an extra minute per side or a few minutes in a 400°F oven to finish. Salmon takes jerk beautifully — sear it skin-on and expect richer results. Even boneless chicken thighs work if you want to go landward — marinate longer (1–2 hours) and cook through to 165°F. Keep the marinade the same for all of them."
+        },
+        {
+          "label": "From the garden",
+          "note": "A garden habanero or scotch-bonnet in the marinade is the real-deal jerk heat, and garden thyme is central to the paste — use both if you've got them."
+        },
+        {
+          "label": "Make it a swap for Stephen",
+          "note": "This is finfish, so it's already Stephen-friendly — but if you ever build the coconut rice as a base for shrimp instead, keep a couple of snapper or mahi fillets going alongside so both of you are covered."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Use tamari or coconut aminos in place of the soy sauce in the jerk paste — everything else is naturally gluten-free."
+        }
+      ]
     },
     {
       "id": "chicago-deep-dish-half-and-half",
@@ -1700,7 +1957,40 @@
       "source": {
         "name": "Developed with Claude for Stephen"
       },
-      "added": "2026-10-04"
+      "added": "2026-10-04",
+      "updated": "2026-10-07",
+      "step_sections": [
+        {
+          "heading": "Dough (start 3–4 hours ahead, or the day before)",
+          "count": 4
+        },
+        {
+          "heading": "Fillings (while the dough rises)",
+          "count": 6
+        },
+        {
+          "heading": "Build & bake",
+          "count": 7
+        }
+      ],
+      "extras": [
+        {
+          "label": "10-inch pan (serves 3)",
+          "note": "A 10-inch skillet is almost exactly half the area of a 14-inch, so halve everything. Use 1¾ cups plus 2 tbsp flour, 2½ tbsp cornmeal, 1 tsp yeast, 1¼ tsp sugar, ½ tsp salt, ½ cup plus 2 tbsp water, 1½ tbsp melted butter, 2½ tbsp laminating butter, and 1 tbsp oil for the pan. For the fillings, use 6 oz beef with half the spices, 10 oz mozzarella, half of each vegetable, and a 14.5-oz can of no-salt-added crushed tomatoes. Roll the dough to about 13 inches and bake 25–30 minutes."
+        },
+        {
+          "label": "From the garden",
+          "note": "In tomato season, swap the can for about 2 lb garden tomatoes, peeled, chopped, and drained well. Tear plenty of garden basil over the vegetable half, use your own thyme or rosemary for the mushrooms, and pick the jalapeño or serrano straight from the garden. Make your own giardiniera with sliced serrano or jalapeño, cauliflower, carrot, and celery pickled in vinegar and olive oil for a few days."
+        },
+        {
+          "label": "Make ahead",
+          "note": "The laminated dough keeps in the fridge overnight and gets more flavorful. The sausage mix, roasted peppers, caramelized onions, glazed mushrooms, and squeezed spinach all keep a day ahead, so dinner is just assembly and baking."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A Chianti or Montepulciano d'Abruzzo, or a cold lager. Serve a lemony arugula salad from the garden on the side to cut the richness."
+        }
+      ]
     },
     {
       "id": "cedar-plank-brown-sugar-salmon-salad",
@@ -1876,7 +2166,36 @@
         "name": "Inspired by Cafe Blue, Bee Cave/Lakeway, TX (Brown Sugar Salmon Salad)",
         "url": "https://cafebluetx.com"
       },
-      "added": "2026-07-03"
+      "added": "2026-07-03",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 3
+        },
+        {
+          "heading": "Cedar plank grill",
+          "count": 3
+        },
+        {
+          "heading": "Salad & plate",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden arugula bumps up the peppery bite in the greens, and garden cucumber and cherry tomatoes are right at home here."
+        },
+        {
+          "label": "Cafe Blue's entrée version",
+          "note": "The restaurant also plates this salmon as a main with rice pilaf and a mint-cucumber slaw under a blue crab butter sauce — an easy upgrade for a heartier night."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A dry rosé or an off-dry Riesling — enough fruit to echo the raspberry and orange without fighting the smoke."
+        }
+      ]
     },
     {
       "id": "eggplant-steaks-romesco",
@@ -2005,7 +2324,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-05",
+      "step_sections": [
+        {
+          "heading": "Char the eggplant",
+          "count": 2
+        },
+        {
+          "heading": "Romesco",
+          "count": 1
+        },
+        {
+          "heading": "Plate",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Parsley to finish, and a little fresh thyme on the eggplant before it grills."
+        },
+        {
+          "label": "Make it heartier",
+          "note": "Serve over couscous or with white beans for a fuller plate (a crumble of feta is great, if you don't need it vegan)."
+        },
+        {
+          "label": "Other \"steaks\"",
+          "note": "The same treatment works on thick portobello caps or cabbage wedges if eggplant's not the mood."
+        }
+      ]
     },
     {
       "id": "chicken-ginger-lettuce-wraps",
@@ -2142,7 +2490,22 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-11-27",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A few thin serrano rings in the drizzle, and cilantro leaves tucked into each cup."
+        },
+        {
+          "label": "Make it a rice night",
+          "note": "Spoon the filling over steamed jasmine rice instead — same flavors, chopstick format."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Cold green tea or a sessionable lager."
+        }
+      ]
     },
     {
       "id": "chicken-piccata",
@@ -2269,7 +2632,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Crispy capers & chicken",
+          "count": 2
+        },
+        {
+          "heading": "Pan sauce",
+          "count": 3
+        },
+        {
+          "heading": "Combine & serve",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Finish with a generous handful of garden parsley, and wilt a few thinly sliced garden greens or spinach into the sauce at the end for color."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Serve with garlic-sautéed broccoli — sear the florets hard, then add garlic, a pinch of chili flakes, and a squeeze of lemon."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp, unoaked white — Pinot Grigio or Sauvignon Blanc — to echo the lemon."
+        }
+      ]
     },
     {
       "id": "chicken-shawarma-toum",
@@ -2427,7 +2823,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 1
+        },
+        {
+          "heading": "Make the toum",
+          "count": 1
+        },
+        {
+          "heading": "Roast & build",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Parsley, mint, and a sliced garden tomato and cucumber for the platter."
+        },
+        {
+          "label": "Make it a bowl",
+          "note": "Skip the pita and serve over rice or greens with the toum and a spoon of tahini."
+        },
+        {
+          "label": "Heat dial",
+          "note": "A little harissa or extra cayenne in the marinade pushes the warmth."
+        }
+      ]
     },
     {
       "id": "mango-tropical-salsa",
@@ -2555,7 +2980,22 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "This is a showcase for garden serrano, jalapeño, habanero, cherry tomatoes, and basil. Use both red and green tomatoes for color and a tart-sweet contrast."
+        },
+        {
+          "label": "Serving ideas",
+          "note": "Spoon over grilled or seared fish, black-bean tacos, or seared tofu; pile into avocado halves; or scoop with salty tortilla or plantain chips."
+        },
+        {
+          "label": "Make it umami",
+          "note": "A tiny splash of soy sauce or fish sauce adds savory intrigue under the sweetness — just a few drops."
+        }
+      ]
     },
     {
       "id": "cioppino-seafood-stew",
@@ -2736,7 +3176,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Build the broth",
+          "count": 2
+        },
+        {
+          "heading": "Add the seafood",
+          "count": 2
+        },
+        {
+          "heading": "Serve",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Fennel fronds and parsley over the top; a little thyme or basil in the broth."
+        },
+        {
+          "label": "Make it a feast",
+          "note": "Double the broth and pile in a true mix — clams, mussels, crab, calamari, and two kinds of fish — for a crowd."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Lots of grilled, garlic-rubbed bread and a crisp white or rosé."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "The stew itself is gluten-free — just skip the grilled bread or use a gluten-free loaf."
+        }
+      ]
     },
     {
       "id": "salmon-asparagus-citrus",
@@ -2846,7 +3319,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Sear (stove)",
+          "count": 2
+        },
+        {
+          "heading": "Finish & serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Lemon-garlic, pan or bake",
+          "note": "To bake instead, set the oven to 400°F, brush the fillets with the citrus-garlic mix, roast salmon and asparagus on one sheet 12–15 minutes, then broil 2 minutes for a golden top."
+        },
+        {
+          "label": "Orange-glazed on the grill",
+          "note": "Swap lemon for an orange marinade and fire up the grill to medium-high (375–400°F). Grill skin-on fillets skin-side down 4–5 minutes, flip 3–4 minutes to 145°F; add oiled asparagus after 2–3 minutes so both finish together. Brush with reserved (uncontaminated) marinade for shine."
+        },
+        {
+          "label": "From the garden",
+          "note": "Stir chopped garden dill or basil into the marinade, and finish with a little fresh thyme. Garden lemon or a Meyer lemon makes the brightest glaze."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp Sauvignon Blanc or unoaked Chardonnay. Round it out with buttery mashed potatoes, wild rice, or a simple garden salad."
+        }
+      ]
     },
     {
       "id": "classic-chicken-noodle-soup",
@@ -2999,7 +3505,48 @@
       "source": {
         "name": "Tonight's Menu house recipe"
       },
-      "added": "2026-12-19"
+      "added": "2026-12-19",
+      "updated": "2026-12-19",
+      "step_sections": [
+        {
+          "heading": "Sear",
+          "count": 2
+        },
+        {
+          "heading": "Build the broth",
+          "count": 4
+        },
+        {
+          "heading": "Shred & finish",
+          "count": 4
+        },
+        {
+          "heading": "Serve",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Use garden thyme in the pot, and add a small sprig of rosemary for the last 10 minutes of simmering if you like a piney note. Don't leave it in longer or it takes over."
+        },
+        {
+          "label": "Instant Pot",
+          "note": "Sear and sweat on Sauté, add the broth, water, herbs and thighs, then cook on High Pressure for 12 minutes with a 10-minute natural release. Shred and finish as written."
+        },
+        {
+          "label": "Make-ahead & freezing",
+          "note": "The soup without noodles keeps 4 days in the fridge and 3 months in the freezer. Cook fresh noodles when you reheat it."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Crusty bread and salted butter. To drink, an unoaked Chardonnay or a crisp Chenin Blanc."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Egg noodles contain wheat. Use gluten-free egg-style noodles or 1 cup of rice cooked separately, and check that the broth is labeled gluten-free."
+        }
+      ]
     },
     {
       "id": "classic-pumpkin-pie",
@@ -3130,7 +3677,18 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "extras": [
+        {
+          "label": "Make it ahead",
+          "note": "Bake the pie a day early and refrigerate — the flavor deepens overnight and the slices cut even cleaner cold."
+        },
+        {
+          "label": "Blind-bake insurance",
+          "note": "For an extra-crisp bottom, line the crust with foil and pie weights and bake 12 minutes at 375°F before filling."
+        }
+      ]
     },
     {
       "id": "coconut-chicken-soup",
@@ -3259,7 +3817,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Build the broth",
+          "count": 2
+        },
+        {
+          "heading": "Poach & simmer",
+          "count": 2
+        },
+        {
+          "heading": "Finish",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A few thin coins of garden serrano or Thai chile floated on top bring gentle sinus-clearing heat, and a heavy handful of cilantro is essential."
+        },
+        {
+          "label": "Make it heartier",
+          "note": "Serve over jasmine rice, or add a handful of rice noodles to the pot in the last 3 minutes."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Crusty bread for dunking, or just a wedge of extra lime on the side."
+        }
+      ]
     },
     {
       "id": "creamy-jalapeno-cilantro-salsa",
@@ -3347,7 +3934,32 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "step_sections": [
+        {
+          "heading": "Char the peppers and garlic",
+          "count": 3
+        },
+        {
+          "heading": "Blend and emulsify",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Built for garden jalapeños and serranos. For a smokier, slightly sweet version, char a handful of ripe cherry tomatoes alongside the peppers and blend them in."
+        },
+        {
+          "label": "No-cook shortcut",
+          "note": "Skip the broiler and blend the peppers raw for a brighter, grassier, more aggressive heat — faster, with a more vivid green."
+        },
+        {
+          "label": "Storage",
+          "note": "Keeps in an airtight container in the fridge for up to a week. Great on tacos, grilled meats, eggs, or avocado toast."
+        }
+      ]
     },
     {
       "id": "crispy-broiled-salmon-charred-broccoli",
@@ -3480,7 +4092,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Roast the vegetables",
+          "count": 2
+        },
+        {
+          "heading": "Broil the salmon",
+          "count": 2
+        },
+        {
+          "heading": "Brown butter & plate",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden cherry tomatoes are the move here — they burst sweeter than store-bought. Finish with torn basil or parsley from the bed."
+        },
+        {
+          "label": "Make it a full plate",
+          "note": "Spoon it all over a quick herbed couscous, farro, or quinoa to soak up the brown butter."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A chilled Sauvignon Blanc or Grüner Veltliner, or a citrusy wheat beer to match the lemon."
+        }
+      ]
     },
     {
       "id": "kale-chips",
@@ -3547,7 +4192,22 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "extras": [
+        {
+          "label": "Dehydrator method",
+          "note": "You own a dehydrator — run the oiled, seasoned leaves at 125°F for 4–6 hours for the crispest, most evenly dried chips with zero risk of scorching."
+        },
+        {
+          "label": "From the garden",
+          "note": "Finish with a dusting of garden chili flakes, or toss in a little minced serrano with the oil for a slow-building heat."
+        },
+        {
+          "label": "Flavor swaps",
+          "note": "Try nutritional yeast and garlic powder for a cheesy vibe, or a pinch of cumin and lime zest for a taco-night snack."
+        }
+      ]
     },
     {
       "id": "crispy-skin-sea-bass-tomato-jalapeno-confit",
@@ -3696,7 +4356,44 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-05",
+      "step_sections": [
+        {
+          "heading": "Prep the fish",
+          "count": 1
+        },
+        {
+          "heading": "Tomato-jalapeño confit",
+          "count": 2
+        },
+        {
+          "heading": "Herbed cucumber salad",
+          "count": 1
+        },
+        {
+          "heading": "Cook the fish",
+          "count": 2
+        },
+        {
+          "heading": "Plate",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "This dish was built for the garden — use your own cherry tomatoes, jalapeños, rosemary, basil, and thyme. Sub a red serrano for the jalapeño for extra heat and a pop of color."
+        },
+        {
+          "label": "Other firm fish",
+          "note": "Halibut, mahi mahi, or drum fillets all work; for skinless fillets, sear the presentation side hard and finish gently rather than chasing crisp skin."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp, unoaked white — Vermentino, Sauvignon Blanc, or a dry rosé — keeps pace with the bright confit and herbs."
+        }
+      ]
     },
     {
       "id": "filipino-chicken-adobo",
@@ -3808,7 +4505,52 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-12-24",
+      "step_sections": [
+        {
+          "heading": "Marinate (optional)",
+          "count": 2
+        },
+        {
+          "heading": "Brown",
+          "count": 2
+        },
+        {
+          "heading": "Pressure cook",
+          "count": 2
+        },
+        {
+          "heading": "Glaze & serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "8-quart Instant Pot",
+          "note": "Bigger pots need more liquid to come to pressure — check your model's minimum, use up to 1 cup water, and give the sauce a few extra minutes to reduce."
+        },
+        {
+          "label": "No Instant Pot",
+          "note": "Use a Dutch oven and 1 cup water. Brown the thighs, simmer everything covered for 30 minutes, then uncover for 10–15 minutes to reduce the sauce."
+        },
+        {
+          "label": "From the garden",
+          "note": "A shower of garden scallion to finish, and a fresh bay leaf or two if you grow it."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Steamed jasmine rice is non-negotiable for soaking up the salty-sour glaze."
+        },
+        {
+          "label": "Swap",
+          "note": "Works just as well with drumsticks or a mix of bone-in chicken pieces."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Braise with tamari instead of soy sauce (same amount) for a fully gluten-free adobo."
+        }
+      ]
     },
     {
       "id": "crispy-salmon-panzanella",
@@ -3958,7 +4700,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-07-09"
+      "added": "2026-07-09",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Salt the tomatoes",
+          "count": 1
+        },
+        {
+          "heading": "Toast the bread",
+          "count": 1
+        },
+        {
+          "heading": "Sear the salmon, then flake it",
+          "count": 3
+        },
+        {
+          "heading": "Dress, toss & finish",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Peak-season garden tomatoes, cucumber, arugula, and a generous handful of basil are what make this sing — a little torn mint or oregano is welcome too."
+        },
+        {
+          "label": "Make it a spread",
+          "note": "Add a few torn balls of fresh mozzarella or shaved Parmesan, or a scatter of olives, to push it toward an antipasto plate."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A chilled Italian white — Vermentino or Verdicchio — or a light Chianti. Warm crusty bread on the side never hurts."
+        }
+      ]
     },
     {
       "id": "fresh-pumpkin-bread",
@@ -4099,7 +4874,18 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "extras": [
+        {
+          "label": "Make it ahead",
+          "note": "The loaf keeps wrapped at room temp for 3 days and freezes beautifully — slice first, then thaw a piece at a time."
+        },
+        {
+          "label": "Roast extra",
+          "note": "One pumpkin usually yields more than 1¾ cups; freeze the surplus purée in ¼-cup portions for pancakes or oatmeal."
+        }
+      ]
     },
     {
       "id": "greek-orzo-salad",
@@ -4234,7 +5020,32 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 3
+        },
+        {
+          "heading": "Assemble",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Lean on garden tomatoes and cucumber at their peak, and tear in fresh mint or basil for a cooling, summery lift."
+        },
+        {
+          "label": "Make-ahead",
+          "note": "Cook the orzo and mix the vinaigrette up to a day ahead, then toss with the greens and feta right before serving."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Grilled bread and a crisp rosé or a glass of Assyrtiko for a patio dinner."
+        }
+      ]
     },
     {
       "id": "greek-salad-with-salmon",
@@ -4367,7 +5178,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Dressing & prep",
+          "count": 2
+        },
+        {
+          "heading": "Sear the salmon",
+          "count": 3
+        },
+        {
+          "heading": "Assemble",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden cucumber and tomatoes shine here, and a handful of torn mint or extra dill from the bed brightens every bite."
+        },
+        {
+          "label": "Prefer the grill?",
+          "note": "Grill the oregano-rubbed fillets over medium-high, skin-side down first, about 4 minutes a side, for a smoky edge."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp Assyrtiko, dry rosé, or Sauvignon Blanc, with warm olive-oiled pita alongside."
+        }
+      ]
     },
     {
       "id": "greek-snapper-lemon-orzo-blistered-tomatoes",
@@ -4493,7 +5333,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-09-15"
+      "added": "2026-09-15",
+      "updated": "2026-09-15",
+      "step_sections": [
+        {
+          "heading": "Orzo",
+          "count": 2
+        },
+        {
+          "heading": "Tomatoes & fish",
+          "count": 2
+        },
+        {
+          "heading": "Assemble",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "Swap the fish",
+          "note": "Any Mediterranean-friendly white fish slots right in. Branzino, sea bass, cod, or halibut are naturals — thicker fillets (cod, halibut) need a minute or two longer per side, or finish them in a 400°F oven. Tilapia or sole are thin and delicate: sear briefly, 2 minutes a side, and handle gently. Salmon works too — sear it skin-on for extra crispness and expect a richer plate against the lemony orzo. Keep the oregano seasoning and the orzo exactly the same; only the sear time shifts with thickness."
+        },
+        {
+          "label": "From the garden",
+          "note": "Use garden cherry tomatoes for blistering and swap the dried oregano for fresh, plus dill or parsley straight from the bed."
+        },
+        {
+          "label": "Make it heartier",
+          "note": "Add a handful of baby spinach or arugula to the orzo off the heat so it just wilts, or fold in a spoonful of the blistered tomatoes for extra brightness."
+        }
+      ]
     },
     {
       "id": "everything-bagel-tuna-horseradish-broccolini",
@@ -4626,7 +5495,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 3
+        },
+        {
+          "heading": "Grill the sides",
+          "count": 2
+        },
+        {
+          "heading": "Grill the tuna",
+          "count": 2
+        },
+        {
+          "heading": "Serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Make it a fuller plate",
+          "note": "Round it out with sesame jasmine rice or grilled smashed potatoes; otherwise keep it lean and high-protein as written."
+        },
+        {
+          "label": "From the garden",
+          "note": "A few thin slices of garden jalapeño or serrano stirred into the horseradish cream adds a clean background heat, and torn basil over the top brightens the plate."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp New Zealand Sauvignon Blanc or a minerally Sancerre. For a cocktail, a citrus gin martini with cucumber echoes the brightness."
+        }
+      ]
     },
     {
       "id": "grilled-fish-tacos-lime-crema",
@@ -4778,7 +5680,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-05",
+      "step_sections": [
+        {
+          "heading": "Marinate & mix",
+          "count": 2
+        },
+        {
+          "heading": "Grill",
+          "count": 1
+        },
+        {
+          "heading": "Build",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A handful of garden cilantro and a sliced serrano or jalapeño for heat."
+        },
+        {
+          "label": "Salsa it up",
+          "note": "Spoon on the chunky mango-habanero or creamy jalapeño-cilantro salsa already in this book."
+        },
+        {
+          "label": "Make it a bowl",
+          "note": "Skip the tortillas and pile everything over rice or greens for a taco bowl."
+        }
+      ]
     },
     {
       "id": "leafy-greens-spicy-garlic-oil",
@@ -4854,7 +5785,18 @@
         "name": "Bon Appétit — Chris Morocco",
         "url": "https://www.bonappetit.com/recipe/leafy-greens-with-spicy-garlic-oil"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A handful of garden arugula tossed in raw at the end adds a fresh, peppery contrast to the smoky leaves."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Pile over white beans or thick yogurt with grilled bread, or serve alongside any simple fish."
+        }
+      ]
     },
     {
       "id": "grilled-lemon-herb-chicken",
@@ -4973,7 +5915,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 1
+        },
+        {
+          "heading": "Prep & heat",
+          "count": 1
+        },
+        {
+          "heading": "Grill",
+          "count": 2
+        },
+        {
+          "heading": "Serve",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Rosemary and thyme straight from the garden make the marinade; toss a sliced serrano onto the skewers if you want a little heat."
+        },
+        {
+          "label": "Swap the veg",
+          "note": "Asparagus, red onion wedges, or corn on the cob all grill beautifully in place of (or alongside) the zucchini and peppers."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A chilled white like Pinot Grigio, or sparkling water with a lot of lemon for a clean summer plate."
+        }
+      ]
     },
     {
       "id": "grilled-ny-strip-charred-corn",
@@ -5060,7 +6035,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-05",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Build the fire",
+          "count": 2
+        },
+        {
+          "heading": "Grill the steaks",
+          "count": 3
+        },
+        {
+          "heading": "Finish & serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Toss a few rosemary or thyme sprigs onto the coals while searing for aromatic smoke, and finish the corn with chopped garden cilantro."
+        },
+        {
+          "label": "Make it street-corn",
+          "note": "Brush the grilled corn with mayo, dust with chili powder and lime, and finish with cotija for an elote-style side."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp lager or a juicy Zinfandel — both stand up to char and butter on a warm night."
+        }
+      ]
     },
     {
       "id": "grilled-salmon-salad-dijon-balsamic",
@@ -5192,7 +6200,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Dressing & prep",
+          "count": 2
+        },
+        {
+          "heading": "Grill the salmon",
+          "count": 2
+        },
+        {
+          "heading": "Assemble",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden cucumber and cherry tomatoes are the backbone here; a basil or mint chiffonade torn over the top adds a fresh, herby lift."
+        },
+        {
+          "label": "No grill tonight?",
+          "note": "Pan-sear the patted-dry fillets in a hot skillet, presentation-side down, 3–4 minutes per side to 125–130°F — or bake at 400°F for 12–15 minutes and broil the last minute for color."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A chilled Sauvignon Blanc, dry rosé, or Albariño. Toast olive-oiled pita or baguette for a crisp side."
+        }
+      ]
     },
     {
       "id": "grilled-shrimp-squash-skewers",
@@ -5293,7 +6330,22 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Thread cherry tomatoes between the shrimp, and use garden basil instead of cilantro for an Italian lean."
+        },
+        {
+          "label": "Make it dinner-sized",
+          "note": "Serve over herbed couscous or the sesame rice from the eggplant recipe."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A dry rosé or sparkling water with the spare charred lime."
+        }
+      ]
     },
     {
       "id": "grilled-snapper-pineapple-jalapeno-salsa",
@@ -5403,7 +6455,26 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-11-27",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "The jalapeño and cilantro both come from the bed — swap in serrano when you want it hotter."
+        },
+        {
+          "label": "Make it a bowl",
+          "note": "Serve over cilantro-lime rice with shredded cabbage for crunch."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A cold Mexican lager with lime, or agua fresca."
+        },
+        {
+          "label": "Swap in mahi-mahi",
+          "note": "Mahi runs thicker, leaner, and denser than snapper, so a few things change. Remove the skin (mahi's is tough), then brine 15 minutes in a 5% salt solution (50g salt per liter water) for moisture insurance, pat bone-dry, and oil the fish itself, not just the grates. Sear flesh side down over medium-high, 4–5 minutes for a 1\" fillet, and don't move it — mahi's density makes it stick if you rush the crust; flip to finish. Judge doneness by firmness and a thermometer, not flake: pull at 130–135°F, since it goes from translucent to cottony fast past 140°F. Its mild sweetness loves the char even more than snapper does — a squeeze of lime and a pinch of chile into the salsa right at the end cuts through the denser flesh nicely. Zero-risk option: sous vide at 130°F for 30–40 minutes, then sear just 45 seconds a side for char."
+        }
+      ]
     },
     {
       "id": "steak-stonefruit-salad",
@@ -5537,7 +6608,36 @@
         "name": "Sunbasket",
         "url": "https://sunbasket.com/recipe/grilled-steak-and-peach-salad-with-kale-and-ginger-basil-dressing"
       },
-      "added": "2026-08-14"
+      "added": "2026-08-14",
+      "updated": "2026-08-14",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 3
+        },
+        {
+          "heading": "Grill",
+          "count": 2
+        },
+        {
+          "heading": "Assemble",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden basil is the whole dressing here — Thai basil adds an anise note, but sweet basil works beautifully too."
+        },
+        {
+          "label": "Swap the fruit",
+          "note": "Any ripe stone fruit shines — peaches, plums, pluots, or apricots. In a pinch, halved figs are gorgeous."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A chilled light red — Gamay or a cool Pinot Noir — echoes the fruit without fighting the char."
+        }
+      ]
     },
     {
       "id": "grove-spicy-ginger-noodles",
@@ -5723,7 +6823,40 @@
       "source": {
         "name": "Inspired by The Grove Wine Bar & Kitchen (Lakeway, TX)"
       },
-      "added": "2026-10-24"
+      "added": "2026-10-24",
+      "updated": "2026-10-24",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Cook",
+          "count": 4
+        },
+        {
+          "heading": "Serve",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Pile on garden cilantro and a few torn mint or basil leaves, and slice a serrano or jalapeño over the top for real heat."
+        },
+        {
+          "label": "Protein swaps",
+          "note": "Instead of tofu, use sliced seared chicken thigh, or flaked roasted salmon set on top."
+        },
+        {
+          "label": "Leftovers",
+          "note": "It's good cold the next day — loosen it with a splash of rice vinegar and a few drops of sesame oil."
+        },
+        {
+          "label": "Pairs with",
+          "note": "An off-dry Riesling or Grüner Veltliner to cool the chili crisp."
+        }
+      ]
     },
     {
       "id": "hainanese-chicken-rice",
@@ -5879,7 +7012,44 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Poach",
+          "count": 2
+        },
+        {
+          "heading": "Rice",
+          "count": 2
+        },
+        {
+          "heading": "Sauces",
+          "count": 2
+        },
+        {
+          "heading": "Serve",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden serranos or jalapeños in the chili sauce, and cilantro over everything."
+        },
+        {
+          "label": "Short on time",
+          "note": "A few bone-in chicken thighs poach faster than a whole bird and still make a rich broth."
+        },
+        {
+          "label": "Make it a spread",
+          "note": "A small bowl of the hot poaching broth with sliced scallion alongside is traditional."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Drizzle with tamari, or a dark soy labeled gluten-free — regular soy sauce is brewed with wheat."
+        }
+      ]
     },
     {
       "id": "herb-butter-swordfish",
@@ -5990,7 +7160,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Roast the sprouts",
+          "count": 2
+        },
+        {
+          "heading": "Make the herb butter",
+          "count": 1
+        },
+        {
+          "heading": "Sear the swordfish",
+          "count": 2
+        },
+        {
+          "heading": "Baste & serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Use whatever's thriving — parsley, dill, chives, even a little thyme or basil — in the compound butter, and the lemon zest from a garden Meyer lemon if you've got one."
+        },
+        {
+          "label": "Side swaps",
+          "note": "From the same source trio, a grilled corn and bell pepper salad (lime-honey vinaigrette) or a spicy corn and Brussels sprout sauté both pair beautifully if you want something brighter than the roast."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A medium-bodied white like a lightly oaked Chardonnay or a dry rosé stands up to the meaty fish and brown butter."
+        }
+      ]
     },
     {
       "id": "herbed-pilaf-green-beans-jammy-egg",
@@ -6109,7 +7312,22 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Thyme and chives from the bed; a handful of arugula wilted under the beans is excellent."
+        },
+        {
+          "label": "Make it bigger",
+          "note": "Add a second egg per plate or a spoon of toasted almonds for crunch."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A glass of unoaked Chardonnay or sparkling water with lemon."
+        }
+      ]
     },
     {
       "id": "korean-gochujang-salmon-bok-choy",
@@ -6246,7 +7464,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Glaze",
+          "count": 1
+        },
+        {
+          "heading": "Broil",
+          "count": 1
+        },
+        {
+          "heading": "Bok choy & plate",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A shower of garden scallion and a few slices of serrano amp up the fresh heat."
+        },
+        {
+          "label": "Make it a bowl",
+          "note": "Pile everything over rice with sliced cucumber and a soft egg for a gochujang salmon rice bowl."
+        },
+        {
+          "label": "Swap",
+          "note": "The glaze works on any firm fish — try it on cod or black cod."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Most gochujang and all regular soy sauce contain wheat; use a gochujang labeled gluten-free and tamari."
+        }
+      ]
     },
     {
       "id": "lemon-caper-deviled-eggs",
@@ -6351,7 +7602,18 @@
         "name": "Food Network — Katie Lee Biegel",
         "url": "https://www.foodnetwork.com/recipes/katie-lee/lemon-caper-deviled-eggs-12342896"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Swap the parsley garnish for snipped chives, dill, or fresh mint from the garden."
+        },
+        {
+          "label": "Dress it up",
+          "note": "For a fancier plate, top each with a tiny caper berry, a curl of lemon zest, or a pinch of smoked paprika."
+        }
+      ]
     },
     {
       "id": "lemongrass-chicken-noodle-bowls",
@@ -6487,7 +7749,26 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-07-06",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Mint, cilantro, basil, cucumber, and the serrano can all come from the bed — this bowl is half garden."
+        },
+        {
+          "label": "Make it Lauren's",
+          "note": "Swap the chicken for grilled shrimp in the same marinade (Stephen keeps the chicken half)."
+        },
+        {
+          "label": "Add crunch",
+          "note": "A spoon of chopped roasted peanuts on top — skip it when the kidney column is the priority."
+        },
+        {
+          "label": "Pairs with",
+          "note": "An ice-cold pilsner or limeade over crushed ice."
+        }
+      ]
     },
     {
       "id": "linguine-alle-vongole",
@@ -6595,7 +7876,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 1
+        },
+        {
+          "heading": "Steam the clams",
+          "count": 2
+        },
+        {
+          "heading": "Finish the pasta",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A big handful of garden parsley, and a pinch of fresh chile in place of the flakes."
+        },
+        {
+          "label": "Make it in rosso",
+          "note": "A handful of cherry tomatoes burst in the garlic oil turns it into a vongole in rosso."
+        },
+        {
+          "label": "Pairs with",
+          "note": "The rest of the crisp white wine and a slab of grilled bread."
+        }
+      ]
     },
     {
       "id": "pumpkin-spice-pepitas",
@@ -6667,7 +7977,18 @@
         "name": "Eating Bird Food — Brittany Mullins",
         "url": "https://www.eatingbirdfood.com/roasted-pumpkin-seeds/"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "extras": [
+        {
+          "label": "Use them everywhere",
+          "note": "Sprinkle over oatmeal, yogurt bowls, roasted squash, or a fall salad for instant crunch."
+        },
+        {
+          "label": "Make a batch",
+          "note": "Doubles or triples easily on two sheet pans — they keep in an airtight container for a couple of weeks."
+        }
+      ]
     },
     {
       "id": "mediterranean-tuna-blistered-tomatoes",
@@ -6763,7 +8084,18 @@
         "name": "SideChef — The Fit Mediterranean",
         "url": "https://www.sidechef.com/recipes/9991/fresh_tuna_fillet_with_mediterranean_sauce/"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden cherry tomatoes and a fistful of fresh basil make this sing; a little chopped oregano or thyme works too."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Serve over orzo or with crusty bread and a simple arugula salad."
+        }
+      ]
     },
     {
       "id": "mediterranean-veg",
@@ -6914,7 +8246,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-05",
+      "step_sections": [
+        {
+          "heading": "Roast the peppers",
+          "count": 2
+        },
+        {
+          "heading": "Make the filling",
+          "count": 4
+        },
+        {
+          "heading": "Stuff & bake",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Use garden cherry tomatoes and a handful of chopped fresh mint or basil in the filling; a little fresh oregano in place of dried sings here."
+        },
+        {
+          "label": "Make it vegan",
+          "note": "Swap the feta for a few spoonfuls of dairy-free feta or a dollop of seasoned cashew cream stirred through the warm filling."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A simple cucumber-yogurt sauce or tzatziki on the side, and a glass of dry rosé or a light red like Grenache."
+        }
+      ]
     },
     {
       "id": "miso-black-cod-bok-choy",
@@ -7083,7 +8444,48 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "The night before",
+          "count": 1
+        },
+        {
+          "heading": "Pickles & oil",
+          "count": 2
+        },
+        {
+          "heading": "Broil the cod",
+          "count": 2
+        },
+        {
+          "heading": "Char the bok choy",
+          "count": 1
+        },
+        {
+          "heading": "Plate",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Sea bass on the grill",
+          "note": "Sea bass is a great alternative — marinate just 10–15 minutes (it's leaner), then grill skin-side down 3–4 minutes, flip, brush with glaze, and grill 3–4 minutes more. Move it to indirect heat after searing if the honey-miso starts to scorch."
+        },
+        {
+          "label": "Regular cod swap",
+          "note": "Standard cod works too — it's leaner, so marinate no longer than 12 hours and shorten the broil to 6–8 minutes plus a 2-minute char so it stays moist."
+        },
+        {
+          "label": "Restaurant finishing drizzle",
+          "note": "For extra shine, melt 1 tbsp butter and stir in 1 tsp each soy, honey, and rice vinegar plus a pinch of grated ginger; drizzle this ginger-soy butter over the fish right before serving."
+        },
+        {
+          "label": "From the garden",
+          "note": "Finish with garden cilantro, and use a garden cucumber for the quick pickle. A pinch of jalapeño in the pickling liquid adds a gentle background heat."
+        }
+      ]
     },
     {
       "id": "miso-glazed-eggplant-sesame-rice",
@@ -7188,7 +8590,22 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A few thin serrano coins over the top cut the sweetness with clean heat."
+        },
+        {
+          "label": "Make it a spread",
+          "note": "Add a quick cucumber sunomono — the cold crunch against the hot eggplant is the point."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp lager or cold barley tea."
+        }
+      ]
     },
     {
       "id": "moroccan-chicken-tagine",
@@ -7361,7 +8778,48 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Sear",
+          "count": 2
+        },
+        {
+          "heading": "Braise",
+          "count": 3
+        },
+        {
+          "heading": "Finish",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "Chicken breast, Instant Pot",
+          "note": "Prefer white meat? Cook the breasts apart from the sauce so they never dry out. Brown 4 boneless skinless breasts (about 2 lb) on Sauté, then roast them separately at 275°F for about 50 minutes — a low oven keeps them silky. Meanwhile build the braise right in the pot: sauté the onion, garlic, ginger, coriander, and saffron, add the broth, olives, and preserved lemon, and pressure-cook on High for ~8 minutes so the liquid turns deep and glossy. Off the heat, fold the roasted breasts (whole or sliced) into the sauce for a few minutes to drink it in, then finish with the herbs. The split path is the trick — a long braise overcooks lean breast, so you develop the sauce under pressure and marry the two only at the end."
+        },
+        {
+          "label": "No preserved lemon?",
+          "note": "A 2-hour cheat gets you most of the way: toss thin lemon slices with enough fine sea salt to coat in a small bowl and let them sit about 2 hours, until the rinds soften and go translucent. Use the rind and just a little of the pulp. It won't have the month-cured funk, but it brings that bright, salt-cured lemon note the dish is built on."
+        },
+        {
+          "label": "From the garden",
+          "note": "A big handful of garden cilantro and parsley at the finish; a little thyme in the braise."
+        },
+        {
+          "label": "Scale it",
+          "note": "A forgiving braise — halve it for a dinner for two, or double it in a bigger pot for a crowd."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Buttery couscous or warm flatbread and a chopped cucumber-tomato salad."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "The braise is gluten-free; serve it over rice, quinoa, or cauliflower rice instead of couscous."
+        }
+      ]
     },
     {
       "id": "moroccan-vegetable-tagine-apricots",
@@ -7526,7 +8984,22 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Finish with torn mint and a few thin serrano rings for a fresh-hot edge."
+        },
+        {
+          "label": "Make it richer",
+          "note": "A spoon of toasted slivered almonds on top, or a dollop of plain yogurt off-plan."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Warm flatbread and sweet mint tea."
+        }
+      ]
     },
     {
       "id": "orzo-bowls-broccoli-sundried-tomato-pistou",
@@ -7658,7 +9131,36 @@
         "name": "Sunbasket (pistou adapted from Cairncrest Farm)",
         "url": "https://sunbasket.com/recipe/orzo-bowls-with-broccoli-sun-dried-tomatoes-and-pistou"
       },
-      "added": "2026-08-05"
+      "added": "2026-08-05",
+      "updated": "2026-08-05",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Make the pistou",
+          "count": 2
+        },
+        {
+          "heading": "Build the bowls",
+          "count": 5
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "This is the recipe for a big basil harvest — make a double batch of pistou and freeze half in an ice-cube tray. A little garden garlic and lemon thyme are welcome in the sauce too."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Fold in a can of drained white beans or chickpeas with the orzo for more protein, or top with a jammy soft-boiled egg. Grilled or pan-seared salmon or chicken also sits beautifully on top."
+        },
+        {
+          "label": "Swaps",
+          "note": "No pine nuts? Toasted slivered almonds or walnuts work. Feta or shaved Parmesan can stand in for the goat cheese, and cauliflower \"rice\" can replace the orzo for a lighter, low-carb bowl."
+        }
+      ]
     },
     {
       "id": "pan-seared-halibut-corn-succotash",
@@ -7786,7 +9288,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Succotash",
+          "count": 3
+        },
+        {
+          "heading": "Sear & finish",
+          "count": 4
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Stir garden basil (and a little thyme) into the succotash, and use ripe garden cherry tomatoes for blistering."
+        },
+        {
+          "label": "Off-season swap",
+          "note": "No sweet summer corn? Frozen kernels, charred hard in the dry pan first, stand in well."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp white — Sauvignon Blanc or unoaked Chardonnay — and a slab of grilled bread for the brown butter."
+        }
+      ]
     },
     {
       "id": "peruvian-pollo-a-la-brasa",
@@ -7936,7 +9467,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 2
+        },
+        {
+          "heading": "Roast",
+          "count": 1
+        },
+        {
+          "heading": "Sauce & serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden cilantro is the base of the sauce, and a garden jalapeño or serrano dials the heat."
+        },
+        {
+          "label": "Serve with",
+          "note": "Crispy potatoes or fries and a simple salad — the classic pollería plate."
+        },
+        {
+          "label": "Make it a grill night",
+          "note": "Two-zone fire, skin-side up over indirect heat with the lid down, for real charcoal char."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Use tamari in the marinade instead of soy sauce and the bird is fully gluten-free."
+        }
+      ]
     },
     {
       "id": "poached-cod-tomato-saffron",
@@ -8038,7 +9602,18 @@
       "source": {
         "name": "Epicurious / Bon Appétit — Alison Roman"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Finish with torn basil or a little chopped cilantro, and a pinch of fresh jalapeño in the broth if you want more heat."
+        },
+        {
+          "label": "Make it heartier",
+          "note": "Add a handful of chickpeas or wilt in spinach during the last few minutes for a one-bowl meal."
+        }
+      ]
     },
     {
       "id": "reverse-sear-ny-strip",
@@ -8160,7 +9735,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-05",
+      "step_sections": [
+        {
+          "heading": "Dry-brine & slow-roast",
+          "count": 3
+        },
+        {
+          "heading": "Sear & baste",
+          "count": 3
+        },
+        {
+          "heading": "Char the broccoli",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden thyme and rosemary are the heart of the baste; a few sliced cremini or oyster mushrooms sautéed in the steak butter make a rich third element."
+        },
+        {
+          "label": "Make ahead",
+          "note": "The herb butter can be mixed and refrigerated days in advance; bring to room temperature before topping the steak."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A structured red — Cabernet Sauvignon or Malbec — and a crusty bread to mop the garlic-herb butter."
+        }
+      ]
     },
     {
       "id": "roasted-fennel-olives-garlic",
@@ -8237,7 +9841,18 @@
       "source": {
         "name": "Epicurious — Molly Stevens"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Finish with chopped fresh thyme or the feathery fennel fronds, and a few torn basil leaves."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A natural alongside any roasted or broiled fish — it loves a bright, lemony main."
+        }
+      ]
     },
     {
       "id": "stuffed-poblanos-cilantro-lime-rice",
@@ -8364,7 +9979,22 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Cilantro from the bed, and a minced jalapeño folded into the rice if you want it louder."
+        },
+        {
+          "label": "Make it heartier",
+          "note": "Fold in ½ cup rinsed black beans with the corn."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A tomatillo salsa on the side, or the creamy jalapeño-cilantro salsa already in this book."
+        }
+      ]
     },
     {
       "id": "roasted-salmon-broccoli-almond-date-tapenade",
@@ -8496,7 +10126,36 @@
         "name": "Sunbasket",
         "url": "https://sunbasket.com/recipe/roasted-salmon-and-broccoli-with-almond-date-tapenade"
       },
-      "added": "2026-09-17"
+      "added": "2026-09-17",
+      "updated": "2026-09-17",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 3
+        },
+        {
+          "heading": "Roast",
+          "count": 3
+        },
+        {
+          "heading": "Serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Fresh mint from the garden is the tapenade's backbone — pick it just before chopping so it stays bright."
+        },
+        {
+          "label": "Swap the green",
+          "note": "Broccolini, cauliflower, or green beans all roast on the same timing; add a handful of cherry tomatoes to burst alongside."
+        },
+        {
+          "label": "Make it a bowl",
+          "note": "Spoon everything over warm couscous, farro, or lemony rice to stretch it into a heartier plate."
+        }
+      ]
     },
     {
       "id": "salata-baladi-cumin-vinaigrette",
@@ -8627,7 +10286,36 @@
       "source": {
         "name": "Inspired by the baladi salad at KG BBQ, Austin"
       },
-      "added": "2026-11-29"
+      "added": "2026-11-29",
+      "updated": "2026-11-29",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Cumin vinaigrette",
+          "count": 3
+        },
+        {
+          "heading": "Toss",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Use garden tomatoes, cucumber and mint, and add a finely minced garden serrano or jalapeño if you want some heat."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Spoon it over grilled chicken or fish with warm pita and tahini, or with the Chicken Shawarma with Garlic Toum."
+        },
+        {
+          "label": "Variations",
+          "note": "Add diced green bell pepper for crunch, a pinch of sumac or Aleppo pepper on top, or crumbled feta (it will no longer be vegan)."
+        }
+      ]
     },
     {
       "id": "seared-scallops-potato-puree",
@@ -8732,7 +10420,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Purée",
+          "count": 2
+        },
+        {
+          "heading": "Char & sear",
+          "count": 2
+        },
+        {
+          "heading": "Brown butter & plate",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Chives or a little tarragon stirred into the brown butter; a few thyme leaves over the top."
+        },
+        {
+          "label": "Change the bed",
+          "note": "Not in a potato mood? A silky sweet-corn or celery-root purée stands in beautifully."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A glass of Champagne or crisp Chablis — this is a special-occasion plate."
+        }
+      ]
     },
     {
       "id": "serrano-chicken-lemon-tahini-tapenade",
@@ -8896,7 +10613,44 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-08-08",
+      "step_sections": [
+        {
+          "heading": "Prep & rub",
+          "count": 1
+        },
+        {
+          "heading": "Make the tapenade",
+          "count": 2
+        },
+        {
+          "heading": "Roast the vegetables",
+          "count": 1
+        },
+        {
+          "heading": "Sear the chicken",
+          "count": 1
+        },
+        {
+          "heading": "Finish & plate",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Serrano in the rub, a little jalapeño in the tapenade, and sweet bell and banana peppers blistered on top — this dish is built for the pepper patch. Swap in whatever's ripe."
+        },
+        {
+          "label": "Starter",
+          "note": "Blister extra garden peppers and pile them over whipped goat cheese (mashed with olive oil, a splash of red wine vinegar, and salt) for a quick appetizer."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A chilled Sauvignon Blanc or Albariño cuts the tahini richness and balances the heat."
+        }
+      ]
     },
     {
       "id": "brown-sugar-paprika-salmon-broccolini",
@@ -8996,7 +10750,32 @@
       "source": {
         "name": "Adapted from Stephen's weeknight cooking notes"
       },
-      "added": "2026-09-04"
+      "added": "2026-09-04",
+      "updated": "2026-09-04",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 4
+        },
+        {
+          "heading": "Roast",
+          "count": 4
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A squeeze of lemon and a scatter of torn basil or a little minced serrano over the finished fish brightens the sweet crust."
+        },
+        {
+          "label": "Make it a plate",
+          "note": "Slide it onto rice, farro, or a smear of Greek yogurt whisked with lemon and garlic to catch the caramelized bits."
+        },
+        {
+          "label": "Dial the heat",
+          "note": "The red pepper flakes are the whole spice budget here — drop them for Lauren-mild, or double them and add a pinch of cayenne to the rub for real heat."
+        }
+      ]
     },
     {
       "id": "sichuan-beef-noodle-soup",
@@ -9191,7 +10970,44 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Sear the beef",
+          "count": 2
+        },
+        {
+          "heading": "Bloom the base",
+          "count": 3
+        },
+        {
+          "heading": "Pressure cook",
+          "count": 2
+        },
+        {
+          "heading": "Strain & separate",
+          "count": 3
+        },
+        {
+          "heading": "Build the bowls",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A handful of garden cilantro and thinly sliced serrano on top brighten the rich broth; swap bok choy for any tender Chinese greens you have on hand."
+        },
+        {
+          "label": "Leftover strategy",
+          "note": "Freeze broth in 1–2 cup containers or silicone cubes and freeze the beef separately; both keep about 3 months. Reheat broth and beef together to a strong simmer, then add fresh noodles and greens."
+        },
+        {
+          "label": "Pairs with",
+          "note": "An off-dry Junmai sake or a nigori cuts the chili heat — sweet enough to cool the mala without going dessert-sweet."
+        }
+      ]
     },
     {
       "id": "slow-roasted-cod-melted-leeks",
@@ -9289,7 +11105,22 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Add thyme sprigs to the leeks while they stew, and finish with minced chives."
+        },
+        {
+          "label": "Round it out",
+          "note": "Steamed baby potatoes or the herbed pilaf from this book — dressed with lemon, not butter."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Chablis or a dry Chenin Blanc."
+        }
+      ]
     },
     {
       "id": "chicken-tinga-tacos",
@@ -9461,7 +11292,48 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-05",
+      "step_sections": [
+        {
+          "heading": "Make the tinga sauce",
+          "count": 2
+        },
+        {
+          "heading": "Season & bag",
+          "count": 2
+        },
+        {
+          "heading": "Sous-vide",
+          "count": 1
+        },
+        {
+          "heading": "Pickle the onions",
+          "count": 1
+        },
+        {
+          "heading": "Reduce, crisp & sauce",
+          "count": 3
+        },
+        {
+          "heading": "Assemble",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Drop a thin slice of serrano or jalapeño into the pickling brine for heat, and finish the tacos with a heavy hand of garden cilantro."
+        },
+        {
+          "label": "Crema upgrade",
+          "note": "Blend ¼ cup crema or sour cream with a roasted jalapeño, lime juice, and salt for a cooling drizzle."
+        },
+        {
+          "label": "Make-ahead",
+          "note": "The tinga sauce keeps 5 days in the fridge or 3 months frozen, and tastes even better after a day as the aromatics meld."
+        }
+      ]
     },
     {
       "id": "snapper-en-papillote-fennel-couscous",
@@ -9585,7 +11457,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-09-15"
+      "added": "2026-09-15",
+      "updated": "2026-09-15",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 2
+        },
+        {
+          "heading": "Build the packets",
+          "count": 4
+        },
+        {
+          "heading": "Couscous & serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Swap the fish",
+          "note": "Almost any flaky white fish loves this method. Cod, halibut, or sea bass (thicker, ¾–1 inch) need 18–22 minutes — check for flake. Tilapia, sole, or flounder (thin) cook fast, 10–12 minutes, so pull them early. Salmon works beautifully too but is richer — skip the added olive oil in the packet and add a sprig of dill. For all of them, keep the fennel-tomato-lemon base as-is; just match the bake time to the thickness."
+        },
+        {
+          "label": "From the garden",
+          "note": "Tuck in a few sprigs of garden thyme or a little chopped basil with the tomatoes, and finish with parsley from the bed."
+        },
+        {
+          "label": "Make it a feast",
+          "note": "Swap couscous for orzo or a scoop of rice, or serve with crusty bread to mop the broth. A cold glass of the same white wine you cooked with closes the loop."
+        }
+      ]
     },
     {
       "id": "snapper-veracruz-white-rice",
@@ -9736,7 +11637,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-09-15"
+      "added": "2026-09-15",
+      "updated": "2026-09-15",
+      "step_sections": [
+        {
+          "heading": "Rice",
+          "count": 1
+        },
+        {
+          "heading": "Build the sauce",
+          "count": 2
+        },
+        {
+          "heading": "Braise the fish",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Swap the fish",
+          "note": "Veracruz sauce carries any firm-to-flaky white fish. Cod, halibut, mahi-mahi, or grouper are traditional — thicker fillets just need a couple more minutes under the lid. Tilapia, sole, or flounder are delicate: add them in the last 5 minutes and don't stir, or they'll fall apart. Sea bass is excellent. Avoid oily fish like salmon here — it fights the bright, briny sauce. Whatever you use, keep the sauce identical; only the poaching time changes with thickness."
+        },
+        {
+          "label": "From the garden",
+          "note": "Swap the pickled jalapeño for a fresh garden jalapeño or serrano (add it with the onion) for a greener, sharper heat, and finish with garden cilantro."
+        },
+        {
+          "label": "Make it a plate",
+          "note": "A side of black beans or warm corn tortillas turns this into a full spread. Leftover sauce is great over eggs the next morning."
+        }
+      ]
     },
     {
       "id": "sous-vide-chicken-marsala-brussels-sprout-salad",
@@ -9935,7 +11865,44 @@
       "source": {
         "name": "Stephen's recipe notes"
       },
-      "added": "2026-11-28"
+      "added": "2026-11-28",
+      "updated": "2026-11-29",
+      "step_sections": [
+        {
+          "heading": "Dry-brine & bath",
+          "count": 3
+        },
+        {
+          "heading": "Salad prep",
+          "count": 4
+        },
+        {
+          "heading": "Sear & sauce",
+          "count": 6
+        },
+        {
+          "heading": "Plate",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Game plan",
+          "note": "For a 7:00 dinner — brine at 4:30, heat the bath at 5:00, chicken in at 5:15, salad prep at 5:45, mise for the sauce at 6:10, sear at 6:20, sauce at 6:25 (the reduction takes a good 15 minutes), dress and plate at 6:50."
+        },
+        {
+          "label": "From the garden",
+          "note": "Garden thyme goes in the bags, the sauce, and over the plate; a handful of arugula folded into the sprout salad adds pepper."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A Pinot Noir or an oaked Chardonnay — both meet the Marsala's nutty sweetness."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Skip the teaspoon of flour (or swap ½ tsp cornstarch slurried in the stock) and check that the stock is gluten-free."
+        }
+      ]
     },
     {
       "id": "sous-vide-halibut-cucumber-herb-salad",
@@ -10050,7 +12017,22 @@
       "source": {
         "name": "Original — developed for Tonight's Menu"
       },
-      "added": "2026-07-05"
+      "added": "2026-07-05",
+      "updated": "2026-07-05",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Cucumber, dill, and mint can all come straight from the bed in summer."
+        },
+        {
+          "label": "Round it out",
+          "note": "A scoop of chilled couscous tossed in the same lemon oil, or torn flatbread."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Albariño or a dry Riesling — something with its own acidity."
+        }
+      ]
     },
     {
       "id": "sous-vide-salmon-brown-butter-citrus",
@@ -10200,7 +12182,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Bath",
+          "count": 3
+        },
+        {
+          "heading": "Sides",
+          "count": 2
+        },
+        {
+          "heading": "Glaze & finish",
+          "count": 4
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Finish the couscous with garden mint or basil, and a stir of chopped thyme into the brown butter echoes the herbs in the bag."
+        },
+        {
+          "label": "Add crunch",
+          "note": "Toast a tablespoon of pine nuts and fold them into the couscous, or scatter them over the asparagus for texture."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A chilled white with some weight — Chardonnay, Viognier, or a dry Riesling stands up to the brown butter."
+        }
+      ]
     },
     {
       "id": "sous-vide-salmon-romesco-blackened-brussels",
@@ -10366,7 +12377,44 @@
       "source": {
         "name": "Stephen's recipe notes"
       },
-      "added": "2026-11-27"
+      "added": "2026-11-27",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 3
+        },
+        {
+          "heading": "Romesco & crackling",
+          "count": 4
+        },
+        {
+          "heading": "Salmon",
+          "count": 2
+        },
+        {
+          "heading": "Sprouts & plate",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden cherry tomatoes in the romesco, thyme in the bag and over the sprouts, serrano in the brown butter, and a sliver of habanero if you like heat."
+        },
+        {
+          "label": "Weeknight version",
+          "note": "Skip the bath and the crackling. Dry-brine the fillets skin-on, sear them skin-side down in a hot skillet for 4–5 minutes, flip, baste with the thyme and zest, and pull them at 120–125°F."
+        },
+        {
+          "label": "Make ahead",
+          "note": "Double the romesco — it keeps 5 days and is better on day two (roast the garlic if you make it hours ahead), and leftovers are great over eggs or grilled chicken. The crackling keeps a day in an airtight tin."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Swap the sourdough for an extra 2 tbsp of almonds; pulse in a few more if the sauce needs body."
+        }
+      ]
     },
     {
       "id": "soy-hoisin-steak-kebabs",
@@ -10516,7 +12564,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 3
+        },
+        {
+          "heading": "Build & grill",
+          "count": 3
+        },
+        {
+          "heading": "Finish",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Add chunks of garden zucchini or cherry tomatoes to the skewers, and stir a little minced serrano or jalapeño into the marinade for a sharper kick."
+        },
+        {
+          "label": "Make ahead",
+          "note": "The steak can marinate up to 24 hours; thread the skewers in the morning and refrigerate so they're grill-ready at dinner."
+        },
+        {
+          "label": "Pairs with",
+          "note": "Steamed jasmine rice and a cucumber salad, with a chilled off-dry Riesling or a light lager."
+        }
+      ]
     },
     {
       "id": "spice-crusted-salmon-asparagus",
@@ -10637,7 +12714,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-07-09"
+      "added": "2026-07-09",
+      "updated": "2026-07-09",
+      "step_sections": [
+        {
+          "heading": "Dry-brine (up to 6 hours ahead)",
+          "count": 2
+        },
+        {
+          "heading": "Roast",
+          "count": 3
+        },
+        {
+          "heading": "Serve",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "Make it a plate",
+          "note": "A scoop of herbed rice, a smear of Greek-yogurt tzatziki, or a lemony white-bean mash rounds it into a full dinner without undoing the make-ahead ease."
+        },
+        {
+          "label": "From the garden",
+          "note": "Shower the finished fish with chopped garden dill or a little thyme, and a grate of lemon zest. A pinch of chopped serrano in the rub nudges the heat up."
+        },
+        {
+          "label": "Swap the spice lane",
+          "note": "Trade the coriander-fennel crust for a za'atar-and-sumac rub, or a chili-lime blend, using the same dry-brine method — the salt-forward base is what makes it work."
+        }
+      ]
     },
     {
       "id": "sriracha-honey-salmon-kale-chips",
@@ -10771,7 +12877,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Glaze & bath",
+          "count": 3
+        },
+        {
+          "heading": "Kale chips",
+          "count": 3
+        },
+        {
+          "heading": "Grill-finish & plate",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A squeeze of garden lime and a scatter of torn cilantro over the finished plate cut the sweetness and add a fresh, herby lift."
+        },
+        {
+          "label": "Make it gluten-free",
+          "note": "Swap the soy sauce for tamari or coconut aminos; everything else is already gluten-free."
+        },
+        {
+          "label": "Heat dial",
+          "note": "Push the cayenne and Sriracha for a serious burn, or pull both back and lean on the smoked paprika for a milder, smokier glaze."
+        }
+      ]
     },
     {
       "id": "steak-au-poivre",
@@ -10877,7 +13012,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-05",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 1
+        },
+        {
+          "heading": "Sear",
+          "count": 1
+        },
+        {
+          "heading": "Sauce",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "Pairs with",
+          "note": "Crispy frites or a pile of dressed watercress — the full bistro plate."
+        },
+        {
+          "label": "From the garden",
+          "note": "A little chopped thyme stirred into the sauce, or a tangle of garden watercress alongside."
+        },
+        {
+          "label": "Make it richer",
+          "note": "A spoonful of brined green peppercorns stirred into the sauce doubles the pepper character."
+        }
+      ]
     },
     {
       "id": "summer-pasta",
@@ -11001,7 +13165,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Balsamic glaze",
+          "count": 2
+        },
+        {
+          "heading": "Roast the vegetables",
+          "count": 3
+        },
+        {
+          "heading": "Cook the pasta",
+          "count": 1
+        },
+        {
+          "heading": "Toss & plate",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "This is peak-tomato food — use garden cherry and grape tomatoes for color and sweetness, and a generous handful of garden basil torn in at the end."
+        },
+        {
+          "label": "Make it more filling",
+          "note": "Add a spoon of ricotta stirred through, a swirl of pesto, or toasted pine nuts and pesto breadcrumbs for crunch."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp white like Vermentino or Albariño and a slab of grilled sourdough brushed with olive oil."
+        }
+      ]
     },
     {
       "id": "sweet-sour-eggplant-wraps",
@@ -11158,7 +13355,36 @@
         "name": "Sunbasket",
         "url": "https://sunbasket.com/recipe/sweet-and-sour-eggplant-wraps-with-spiced-cashews-and-bok-choy-slaw"
       },
-      "added": "2026-08-14"
+      "added": "2026-08-14",
+      "updated": "2026-08-14",
+      "step_sections": [
+        {
+          "heading": "Glaze the eggplant",
+          "count": 3
+        },
+        {
+          "heading": "Toast the cashews & make the slaw",
+          "count": 2
+        },
+        {
+          "heading": "Assemble",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden cilantro goes straight into the slaw; a few torn mint or basil leaves are lovely tucked in with the eggplant."
+        },
+        {
+          "label": "Make it heartier",
+          "note": "Add a smear of hummus or a handful of cooked rice noodles to the wrap to turn it into a bigger meal."
+        },
+        {
+          "label": "Make ahead",
+          "note": "The slaw and glazed eggplant both keep a day in the fridge; toast the cashews and roll fresh so the lavash stays soft."
+        }
+      ]
     },
     {
       "id": "thai-crying-tiger-beef-salad",
@@ -11319,7 +13545,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 2
+        },
+        {
+          "heading": "Grill",
+          "count": 2
+        },
+        {
+          "heading": "Toss & plate",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden mint and cilantro are the entire herb bill; thinly sliced serranos stand in nicely for the Thai chiles."
+        },
+        {
+          "label": "Serve with",
+          "note": "Warm sticky rice or jasmine rice to temper the heat and soak up the dressing."
+        },
+        {
+          "label": "Make it a spread",
+          "note": "Set out extra dressing as a \"jaew\" dipping sauce alongside the sliced beef."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Swap tamari for the soy sauce in the marinade; the dressing is already gluten-free."
+        }
+      ]
     },
     {
       "id": "thai-red-curry-crispy-tofu",
@@ -11458,7 +13717,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Crisp the tofu",
+          "count": 1
+        },
+        {
+          "heading": "Build the curry",
+          "count": 3
+        },
+        {
+          "heading": "Serve",
+          "count": 1
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Thai or regular basil, a sliced serrano, and whatever's coming in — eggplant, beans, peppers."
+        },
+        {
+          "label": "Make it heartier",
+          "note": "A handful of spinach or a second vegetable bulks it up; serve with extra rice."
+        },
+        {
+          "label": "Protein your way",
+          "note": "Crispy tofu, poached chicken, or firm white fish all work in the same sauce (use fish sauce in place of soy if you're not keeping it vegan)."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Use tamari for the soy sauce and check the curry paste label — then it really is naturally gluten-free."
+        }
+      ]
     },
     {
       "id": "tilapia-piccata-fettuccine-broccoli",
@@ -11594,7 +13886,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 3
+        },
+        {
+          "heading": "Pasta & broccoli",
+          "count": 2
+        },
+        {
+          "heading": "Sear & sauce",
+          "count": 4
+        },
+        {
+          "heading": "Finish",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Finish with extra chopped parsley and a little fresh thyme, and brighten the sauce with garden lemon zest grated in just before serving."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A crisp, unoaked white — Sauvignon Blanc or Pinot Grigio — echoes the wine in the sauce. Add grilled bread to mop up the extra."
+        },
+        {
+          "label": "Make it greener",
+          "note": "Swap or supplement the broccoli with broccolini or asparagus tips, charred the same way in the skillet."
+        }
+      ]
     },
     {
       "id": "italian-chicken-pasta",
@@ -11692,7 +14017,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Pasta",
+          "count": 1
+        },
+        {
+          "heading": "Chicken",
+          "count": 1
+        },
+        {
+          "heading": "Tomato sauce",
+          "count": 2
+        },
+        {
+          "heading": "Combine",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden tomatoes and a big handful of fresh basil make this dish — toss in some torn arugula at the end for a peppery edge."
+        },
+        {
+          "label": "Add veg",
+          "note": "Wilt a few handfuls of spinach or sautéed zucchini into the tomatoes for more vegetables."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A light Italian red like Chianti, or a chilled rosé for a hot evening."
+        }
+      ]
     },
     {
       "id": "vegetarian-mapo-tofu",
@@ -11828,7 +14186,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Prep",
+          "count": 1
+        },
+        {
+          "heading": "Build the sauce",
+          "count": 2
+        },
+        {
+          "heading": "Finish",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Scallion greens and a pinch of garden serrano for extra heat."
+        },
+        {
+          "label": "Make it heartier",
+          "note": "Fold in crumbled extra-firm tofu or more mushrooms and serve with garlicky greens."
+        },
+        {
+          "label": "Dial the heat",
+          "note": "Go easy on the doubanjiang and flakes for mild, or add a spoon of chili oil for a real Sichuan burn."
+        }
+      ]
     },
     {
       "id": "red-beans-and-rice",
@@ -11991,7 +14378,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Soak",
+          "count": 1
+        },
+        {
+          "heading": "Build the base",
+          "count": 2
+        },
+        {
+          "heading": "Simmer",
+          "count": 4
+        },
+        {
+          "heading": "Rice & serve",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "Add chicken sausage",
+          "note": "For a meaty version, brown 2 sliced chicken andouille or smoked chicken sausages in the pot first, remove, then build the base in the drippings and return the sausage to simmer with the beans."
+        },
+        {
+          "label": "Instant Pot",
+          "note": "Skip the soak. Sauté the trinity and spices on the Sauté setting, add the rinsed beans and broth, then cook on High Pressure 35–40 minutes with a natural release before mashing and seasoning."
+        },
+        {
+          "label": "From the garden",
+          "note": "Stir in fresh thyme from the garden and finish with chopped parsley; a diced garden serrano or jalapeño in the trinity adds fresh heat."
+        }
+      ]
     },
     {
       "id": "vietnamese-shaking-beef",
@@ -12136,7 +14556,40 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-11-27",
+      "step_sections": [
+        {
+          "heading": "Marinate",
+          "count": 2
+        },
+        {
+          "heading": "Sear",
+          "count": 3
+        },
+        {
+          "heading": "Plate",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Swap in arugula for the watercress for the same peppery bite, and add torn cilantro or mint from the garden over the top."
+        },
+        {
+          "label": "Make it a spread",
+          "note": "Serve with a fried egg and rice for cơm bò lúc lắc, or pile into lettuce cups for a hand-held version."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A juicy red — Côtes du Rhône or a Loire Cabernet Franc — or an ice-cold lager to match the high-heat sear."
+        },
+        {
+          "label": "Gluten-free",
+          "note": "Use tamari for the soy sauce and a gluten-free oyster sauce (most contain wheat)."
+        }
+      ]
     },
     {
       "id": "watercress-salad-mustard-vinaigrette",
@@ -12214,7 +14667,18 @@
         "name": "Bon Appétit",
         "url": "https://www.bonappetit.com/recipe/watercress-salad-with-mustard-vinaigrette"
       },
-      "added": "2026-06-19"
+      "added": "2026-06-19",
+      "updated": "2026-06-19",
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "A handful of garden arugula or thinly sliced cucumber rounds out the peppery greens beautifully."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Add shaved Parmesan, toasted nuts, or segments of orange and grapefruit for a more substantial salad."
+        }
+      ]
     },
     {
       "id": "wild-mushroom-risotto",
@@ -12338,7 +14802,36 @@
       "source": {
         "name": "Adapted from Stephen's ChatGPT recipe notes"
       },
-      "added": "2026-06-20"
+      "added": "2026-06-20",
+      "updated": "2026-07-06",
+      "step_sections": [
+        {
+          "heading": "Sear the mushrooms",
+          "count": 1
+        },
+        {
+          "heading": "Build the risotto",
+          "count": 2
+        },
+        {
+          "heading": "Finish",
+          "count": 2
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Garden thyme and parsley, and a little rosemary seared with the mushrooms."
+        },
+        {
+          "label": "Make it luxe",
+          "note": "A few rehydrated dried porcini — and their soaking liquid — deepen the flavor enormously."
+        },
+        {
+          "label": "Pairs with",
+          "note": "A simple arugula salad and the rest of the white wine."
+        }
+      ]
     },
     {
       "id": "zaatar-fattoush-salad",
@@ -12529,7 +15022,40 @@
         "name": "Inspired by Za'atar (San Francisco)",
         "url": "https://www.zaatarsf.com/menu"
       },
-      "added": "2026-07-09"
+      "added": "2026-07-09",
+      "updated": "2026-07-09",
+      "step_sections": [
+        {
+          "heading": "Pita chips",
+          "count": 2
+        },
+        {
+          "heading": "Pickle the radishes",
+          "count": 1
+        },
+        {
+          "heading": "Dressing & sumac yogurt",
+          "count": 2
+        },
+        {
+          "heading": "Assemble",
+          "count": 3
+        }
+      ],
+      "extras": [
+        {
+          "label": "From the garden",
+          "note": "Fresh mint and parsley are the backbone here — pull them straight from the bed, and toss in a handful of arugula if it's growing. A little chopped garden cucumber never hurts."
+        },
+        {
+          "label": "Make it a meal",
+          "note": "Add a scoop of chickpeas or a sliced grilled chicken breast for protein, or serve alongside grilled halloumi to keep it vegetarian."
+        },
+        {
+          "label": "Make-ahead",
+          "note": "The pickled radishes keep a week in the fridge and the dressing holds for days; bake the pita chips the morning of. Assemble and dress only at the table."
+        }
+      ]
     }
   ]
 }
