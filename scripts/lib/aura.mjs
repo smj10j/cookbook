@@ -32,7 +32,9 @@ export function splitLine(line) {
 }
 
 // Basics everyone has (salt, oil, water…) and optional extras stay off, as on the site's
-// list. Pantry items ("probably have, double-check") stay on.
+// list. Pantry items ("probably have, double-check") stay on, marked `have: true`: the
+// reader starts them unchecked, as the site's list does. A line is marked only when no
+// ingredient merged into it is one to buy — the same rule the site's checkbox uses.
 function toBuy(recipe) {
   const rows = shopSectionsForRecipe(recipe, recipe.serves).flatMap((s) => s.items)
     .filter((it) => it.cat !== 'core' && !it.optional)
@@ -40,7 +42,8 @@ function toBuy(recipe) {
   return groupByAisle(rows).aisles.flatMap(({ items }) => items).slice(0, LIMITS.buy).map((it) => {
     const { words, amount } = splitLine(it.line);
     const aisle = AISLE_NAMES[aisleFor(it.display)];
-    return { words: fit(words, LIMITS.words), ...(amount && { amount: fit(amount, LIMITS.amount) }), ...(aisle && { aisle }) };
+    const have = !it.cats.includes('buy');
+    return { words: fit(words, LIMITS.words), ...(amount && { amount: fit(amount, LIMITS.amount) }), ...(aisle && { aisle }), ...(have && { have: true }) };
   });
 }
 

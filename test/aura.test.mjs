@@ -71,3 +71,16 @@ test('aura feed: long text is cut at a word, emphasis and missing extras are dro
   assert.deepEqual(d.buy, [{ words: 'Limes', amount: '2', aisle: 'Fruit and veg' }]);
   assert.deepEqual(d.steps, ['Stir, gently.']);
 });
+
+test('aura feed: what the shopping list leaves unchecked is marked `have`, and nothing else is', () => {
+  const [d] = auraFeed([{
+    kind: 'food', slug: 'y', title: 'Tacos', category: 'main', course: 'main', protein: 'fish', cuisine: 'Mexican',
+    serves: 2, times: { total: 5 }, tags: [],
+    ingredients: [{ items: ['2 limes', '1 tsp ground cumin', '1 tbsp soy sauce', '1 tbsp tahini', '1 tsp salt'] }], steps: [{ items: ['Stir.'] }],
+  }], () => false).dishes;
+  const have = Object.fromEntries(d.buy.map((b) => [b.words, b.have]));
+  assert.deepEqual(have, { Limes: undefined, Cumin: true, 'Soy sauce': true, Tahini: undefined });
+  // Every dish in the real feed: `have` is true or absent, and what is marked is what classify() calls pantry.
+  for (const dish of feed.dishes) for (const b of dish.buy) assert.ok(b.have === undefined || b.have === true, `${dish.id}: ${b.words}`);
+  assert.ok(feed.dishes.some((dish) => dish.buy.some((b) => b.have)), 'no dish has a staple');
+});
